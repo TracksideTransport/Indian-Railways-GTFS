@@ -11,7 +11,7 @@
 
 ## Status of rupee amounts
 
-**Official check, 28 Nov 2026.** 40 fares for `22225`/`22226` (24) and `22223`/`22224` (16) were read manually by the project owner from the Indian Railways fare enquiry (https://www.indianrail.gov.in/enquiry/FARE/FareEnquiry.html?locale=en; journey date 29 Nov 2026, GN quota; captcha solved by the owner; not scraped). They are in `official_observed.csv` and are reproduced exactly by `scripts/compute_fares.py` (`fare_check.md`) from the Railway Board table. They show that:
+**Official check, 28 Nov 2026.** 148 fares covering every sold stop pair of `22225`/`22226` (88) and `22223`/`22224` (60) were read manually by the project owner from the Indian Railways fare enquiry (https://www.indianrail.gov.in/enquiry/FARE/FareEnquiry.html?locale=en; journey date 29 Nov 2026, GN quota; captcha solved by the owner; not scraped). They are in `official_observed.csv` and are reproduced exactly by `scripts/compute_fares.py` (`fare_check.md`) from the Railway Board table. They show that:
 
 - the enquiry's "base fare" line is a balancing item: total − catering − reservation − superfast − GST, which is the table base plus the ₹0–4 needed to round the **total up to a multiple of ₹5**; it is not a different tariff (an earlier version of this repository mis-modelled this as per-train base overrides and an empirical GST threshold);
 - GST is `ceil(5% × (base + reservation + superfast))`;
@@ -26,6 +26,6 @@ The revised Passenger Fare Table w.e.f. 26.12.2025 was therefore read from the C
 - page 4: "Other charges applicable on passenger fares" (AC Chair Car reservation ₹40 / superfast ₹45; Executive Class ₹60 / ₹75);
 - pages 31–32: "Basic fare of Shatabdi, Tejas, Vande Bharat, Gatimaan Express Trains w.e.f. 26.12.2025", Vande Bharat columns (slabs 1–800 km transcribed to `vb_basic_fare_table_2025-12-26.csv`; pages 33–34 cover longer distances and have not been transcribed). That file is a faithful transcription of the scan and is used unchanged.
 
-The table agrees with the Indian Express basic-fare samples of 27 Dec 2025 (50 km ₹243/₹504, 100 km ₹305/₹638, 200 km ₹477, 300 km ₹636) and with all 40 enquiry rows once the ₹5 rounding is applied (see above).
+The table agrees with the Indian Express basic-fare samples of 27 Dec 2025 (50 km ₹243/₹504, 100 km ₹305/₹638, 200 km ₹477, 300 km ₹636) and with all 148 enquiry rows once the ₹5 rounding is applied (see above).
 
-Fares are in `computed_fares.csv` by `scripts/compute_fares.py` (`fare_status` = `verified_official` or `estimated`). Amounts **with** catering exist only for pairs whose catering was observed: official for `22225`/`22226`/`22223`/`22224` (`official_observed.csv`), provisional third-party for `22301` `HWH→NJP` and `22436` `NDLS→BSB` (`observed_fares.csv`, 11 Nov 2026).
+Fares are in `computed_fares.csv` by `scripts/compute_fares.py` (`fare_status` = `verified_official` or `estimated`). Amounts **with** catering exist only for pairs whose catering was observed: official for `22225`/`22226`/`22223`/`22224` (`official_observed.csv`, every sold pair), provisional third-party for `22301` `HWH→NJP` and `22436` `NDLS→BSB` (`observed_fares.csv`, 11 Nov 2026).

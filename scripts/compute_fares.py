@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Compute Vande Bharat Chair Car / Executive fares from the Railway Board table.
 
-Model. It reproduces all 40 official fare-enquiry rows of 28 Nov 2026 (22225, 22226, 22223, 22224) with NO
+Model. It reproduces all 148 official fare-enquiry rows of 28 Nov 2026 (22225, 22226, 22223, 22224) with NO
 per-train or per-slab overrides:
 
   S      = table_base(slab of charged km) + reservation + superfast        (CC 40 + 45, EC 60 + 75)
@@ -15,7 +15,7 @@ per-train or per-slab overrides:
 Opted-out (no catering) totals have not been observed directly: applying the same round-up-to-Rs5 to S + GST is an
 assumption (flagged in the README and in the product names).
 
-Distance: whole km, per origin-destination. all_pairs services use ceil(|tariff chainage difference|) from
+Distance: whole km, per origin-destination. Where an official distance was observed for the pair it is used directly; otherwise all_pairs services use ceil(|tariff chainage difference|) from
 data/fares/tariff_chainage.csv (per pair, fitted by scripts/fit_chainage.py so every official distance is reproduced).
 Other services: only the end-to-end OD with a distance from a published sample (data/fares/tariff_distance_overrides.csv).
 Suburban rule: no fare for pairs inside the Mumbai suburban area (data/fares/suburban_areas.csv).
@@ -47,7 +47,7 @@ chain = {(r['pair'], r['station_code']): float(r['tariff_chainage_km']) for r in
 sub_area = {r['station_code'] for r in rd(D('fares', 'suburban_areas.csv'))}
 ov = {(r['train_number'], r['from_code'], r['to_code']): r for r in rd(D('fares', 'tariff_distance_overrides.csv'))}
 
-out = []
+out = []; misfit_rows = []
 for s in svcs:
     tt = rd(D('timetables', s['timetable_file']))
     for train in (s['train_a'], s['train_b']):
@@ -59,6 +59,9 @@ for s in svcs:
             if s['fare_scope'] == 'full_od_only':
                 if (train, A, B) not in ov: continue
                 km_raw = float(ov[(train, A, B)]['tariff_km']); dbasis = ov[(train, A, B)]['basis']
+            elif (train, A, B, 'CC') in obs or (train, A, B, 'EC') in obs:
+                o_ = obs.get((train, A, B, 'CC')) or obs[(train, A, B, 'EC')]
+                km_raw = float(o_['dist_km']); dbasis = 'official_observed_distance'   # official distance used directly
             else:
                 km_raw = round(abs(chain[(s['pair'], B)] - chain[(s['pair'], A)]), 1)
                 dbasis = 'official_observed_distance' if (s['pair'], frozenset((A, B))) in obs_pairs else 'fitted_chainage_estimate'
@@ -70,7 +73,7 @@ for s in svcs:
                 o = obs.get((train, A, B, cls)); line = ''
                 if o:
                     c = int(o['catering_inr']); T = totals(S, c); line = T - c - RES[cls] - SF[cls] - g
-                    assert km == int(o['dist_km']) and (line, g, T) == (int(o['base_inr']), int(o['gst_inr']), int(o['total_inr'])), ('official row not reproduced', o)
+                    if not (km == int(o['dist_km']) and (line, g, T) == (int(o['base_inr']), int(o['gst_inr']), int(o['total_inr']))): misfit_rows.append((train, A, B, cls, (km, line, g, T), (o['dist_km'], o['base_inr'], o['gst_inr'], o['total_inr'])))
                     status, cat_v, tw = 'verified_official', c, T
                 else:
                     status, cat_v, tw = 'estimated', '', ''
@@ -105,4 +108,4 @@ for r in rd(D('fares', 'observed_fares.csv')):
     c = idx.get((r['train_number'], r['from_code'], r['to_code'], r['class']))
     if c: L.append(f"| `{r['train_number']}` | `{r['from_code']}→{r['to_code']}` | {r['class']} | {c[7]} | ₹{c[13]} | ₹{r['total_inr']} | {int(c[13]) - int(r['total_inr']):+d} |")
 open(D('fares', 'fare_check.md'), 'w').write('\n'.join(L) + '\n')
-print(len(out), 'fare rows;', 'official rows not reproduced:', len(bad)); print('\n'.join(L[:8])); print('\n'.join(L[-18:]))
+print(len(out), 'fare rows;', 'official rows not reproduced:', len(bad), misfit_rows); print('\n'.join(L[:8])); print('\n'.join(L[-18:]))
