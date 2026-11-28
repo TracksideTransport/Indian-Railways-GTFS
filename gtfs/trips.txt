@@ -5,3 +5,5 @@ VB_22435_22436,except_thursday,22435,New Delhi,22435,0,shp_22435
 VB_22435_22436,except_thursday,22436,Varanasi Junction,22436,1,shp_22436
 VB_22225_22226,except_wednesday,22225,Solapur,22225,0,shp_22225
 VB_22225_22226,except_thursday,22226,Mumbai CSMT,22226,1,shp_22226
+VB_22223_22224,except_tuesday,22223,Sainagar Shirdi,22223,0,shp_22223
+VB_22223_22224,except_tuesday,22224,Mumbai CSMT,22224,1,shp_22224

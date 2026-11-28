@@ -2,3 +2,4 @@ pair,train_a,train_b,route_long_name,operating_zone,runs_except_a,runs_except_b,
 22301_22302,22301,22302,Howrah Junction – New Jalpaiguri Junction Vande Bharat Express,ER,Wednesday,Wednesday,Howrah–New Jalpaiguri Vande Bharat Express,1387091400,22301_22302.csv,7,full_od_only,irctc_sample
 22435_22436,22435,22436,Varanasi Junction – New Delhi Vande Bharat Express,NR,Thursday,Thursday,New Delhi – Varanasi Vande Bharat Express,1388041114,22435_22436.csv,1,full_od_only,irctc_sample
 22225_22226,22225,22226,Mumbai CSMT – Solapur Vande Bharat Express,CR,Wednesday,Thursday,Mumbai CSMT–Solapur Vande Bharat Express,1387725930,22225_22226.csv,10,all_pairs,timetable_km
+22223_22224,22223,22224,Mumbai CSMT – Sainagar Shirdi Vande Bharat Express,CR,Tuesday,Tuesday,Mumbai CSMT–Sainagar Shirdi Vande Bharat Express,1388209969,22223_22224.csv,9,all_pairs,official_fare_enquiry

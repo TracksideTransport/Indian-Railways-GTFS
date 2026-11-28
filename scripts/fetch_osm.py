@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Read-only OpenStreetMap downloads via the Overpass API (no edits).
 
-Usage: python3 scripts/fetch_osm.py
+Usage: python3 scripts/fetch_osm.py   (skips services whose file exists; FORCE=1 refetches)
 Writes data/osm/rail_<pair>.json.gz (all railway=rail ways incl. service track, in a bbox around each
 pilot service's stations) (station coordinates are curated in data/stations.csv).
 Data © OpenStreetMap contributors, ODbL 1.0.
@@ -25,6 +25,9 @@ def overpass(q, path):
 
 st = {r['station_code']: r for r in csv.DictReader(open(os.path.join(ROOT, 'data', 'stations.csv')))}
 for svc in csv.DictReader(open(os.path.join(ROOT, 'data', 'feed_services.csv'))):
+    out_path = os.path.join(ROOT, 'data', 'osm', f"rail_{svc['pair']}.json.gz")
+    if os.path.exists(out_path) and not os.environ.get('FORCE'):
+        print('exists, skipping (set FORCE=1 to refetch)', svc['pair']); continue
     codes = {r['station_code'] for r in csv.DictReader(open(os.path.join(ROOT, 'data', 'timetables', svc['timetable_file'])))}
     lats = [float(st[c]['lat']) for c in codes]; lons = [float(st[c]['lon']) for c in codes]
     pad = 0.25

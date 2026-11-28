@@ -73,7 +73,8 @@ def leg(f, pid): legs.append([f"vb_{pair_of[f['train_number']]}", f['from_code']
 for f in comp:
     ver = f['fare_status'] == 'verified_official'
     pid = f"{f['train_number']}_{f['from_code']}_{f['to_code']}_{f['class']}_no_meal"
-    how = 'verified against IR fare enquiry 28 Nov 2026' if ver else f"ESTIMATE, not observed: {BASIS.get(f['distance_basis'], f['distance_basis'])}, base from {f['base_source']}"
+    how = ('base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed)' if ver
+           else f"ESTIMATE, not observed: {BASIS.get(f['distance_basis'], f['distance_basis'])}; table fare + GST, total rounded up to Rs5 (model fits all official observations)")
     products.append([pid, f"{CLASS[f['class']]} {MEAL['no_meal']}, {f['from_code']}-{f['to_code']} ({how})", f"{int(f['total_without_catering_inr']):.2f}", 'INR'])
     leg(f, pid)
     if f['catering_official_inr'] != '':
@@ -95,7 +96,7 @@ wr('feed_info.txt', ['feed_publisher_name', 'feed_publisher_url', 'feed_lang', '
 wr('attributions.txt', ['attribution_id', 'organization_name', 'is_producer', 'is_operator', 'is_authority', 'attribution_url'],
    [['osm', '© OpenStreetMap contributors, ODbL 1.0 (shapes.txt, stop coordinates)', 1, 0, 0, 'https://www.openstreetmap.org/copyright'],
     ['wikipedia', 'Wikipedia contributors, CC BY-SA 4.0 (timetables; see README for article revisions)', 1, 0, 0, 'https://en.wikipedia.org/wiki/Vande_Bharat_Express'],
-    ['ir', 'Indian Railways (operator; fare rules per Railway Board commercial circulars)', 0, 1, 1, 'https://indianrailways.gov.in/'],
+    ['ir', 'Indian Railways (operator; fare rules per Railway Board commercial circulars; 22223/22224 timetable and 22223-22226 sample fares from official Indian Railways enquiry pages)', 0, 1, 1, 'https://indianrailways.gov.in/'],
     ['ttx', 'Indian-Railways-GTFS contributors (unofficial compilation)', 1, 0, 0, REPO]])
 
 zp = os.path.join(REL, 'indian-railways-gtfs-vb.zip')

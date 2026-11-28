@@ -11,9 +11,12 @@ KNE,Kishanganj
 KWV,Kurduvadi Junction
 KYN,Kalyan Junction
 MLDT,Malda Town
+MMR,Manmad Junction
 NDLS,New Delhi
 NJP,New Jalpaiguri Junction
+NK,Nashik Road
 PRYJ,Prayagraj Junction
 PUNE,Pune Junction
+SNSI,Sainagar Shirdi
 SUR,Solapur
 TNA,Thane

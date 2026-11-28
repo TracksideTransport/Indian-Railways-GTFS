@@ -4,3 +4,5 @@
 22436: OSM route 758.2 km (simplified 758.1 km, 213 pts); timetable km 759.0; OSM base 2026-11-28T05:49:45Z
 22225: OSM route 452.4 km (simplified 452.2 km, 744 pts); timetable km 454.0; OSM base 2026-11-28T05:49:45Z
 22226: OSM route 452.4 km (simplified 452.2 km, 744 pts); timetable km 454.0; OSM base 2026-11-28T05:49:45Z
+22223: OSM route 340.7 km (simplified 340.5 km, 652 pts); timetable km 343; OSM base 2026-11-28T16:16:07Z
+22224: OSM route 340.7 km (simplified 340.5 km, 652 pts); timetable km 343; OSM base 2026-11-28T16:16:07Z

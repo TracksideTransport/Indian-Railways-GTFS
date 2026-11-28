@@ -13,6 +13,6 @@ Checked by hand on 28 Nov 2026. Covers the conflicts in `services_conflicts.md` 
 ## Mumbai-terminus expansion (28 Nov 2026)
 
 - **22225/22226 Mumbai CSMT–Solapur**: Wikipedia rev 1387725930 lacks Daund Jn, lists a Khandala stop in 22226 only, and has 22225 Kalyan / Kurduvadi times 3 and 8 minutes later than the cross-check source. Resolved in `data/timetables/22225_22226.sources.md`. The article text says "except Wednesdays" for the pair; the Railway Board table (Mar 2025) says 22225 except Wednesday and 22226 except Thursday.
-- **Other five Mumbai-terminus pairs**: Wikipedia timetables were removed in Sept 2025 (WP:NOT/WP:RS); the archived revisions disagree with the Railway Board table (e.g. 22229/22230 Madgaon times) and with later reports (Manmad stop added for 22223/22224 on 27 Nov 2026). Not published; see `data/mumbai_services.csv`.
+- **Other four Mumbai-terminus pairs**: Wikipedia timetables were removed in Sept 2025 (WP:NOT/WP:RS); the archived revisions disagree with the Railway Board table (e.g. 22229/22230 Madgaon times). Not published; see `data/mumbai_services.csv`. (22223/22224 was added on 28 Nov 2026 from the official Reserved Train Schedule, which includes the Manmad halt added in Nov 2026.)
 - **20705/20706**: PIB names it Nanded–CSMT; the Railway Board Mar 2025 table has it as Jalna–CSMT (extended to Nanded from 27 Aug 2025).
 - **Distances**: CSMT–Solapur is 454.0 km in Wikipedia, 455 km on the cross-check page; the OSM-routed shape is 452.2 km.
