@@ -80,7 +80,7 @@ def simplify(pts, tol_km=0.01):
 
 st = {r['station_code']: r for r in csv.DictReader(open(os.path.join(ROOT, 'data', 'stations.csv')))}
 shapes_out, stopdist_out, report = [], [], []
-for svc in csv.DictReader(open(os.path.join(ROOT, 'data', 'pilot_services.csv'))):
+for svc in csv.DictReader(open(os.path.join(ROOT, 'data', 'feed_services.csv'))):
     coord, adj, main, ts = load_graph(os.path.join(ROOT, 'data', 'osm', f"rail_{svc['pair']}.json.gz"))
     rows = list(csv.DictReader(open(os.path.join(ROOT, 'data', 'timetables', svc['timetable_file']))))
     for train in (svc['train_a'], svc['train_b']):

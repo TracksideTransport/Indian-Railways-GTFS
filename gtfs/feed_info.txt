@@ -1,2 +1,2 @@
 feed_publisher_name,feed_publisher_url,feed_lang,feed_start_date,feed_end_date,feed_version,feed_contact_url
-"Indian-Railways-GTFS contributors (UNOFFICIAL, not affiliated with Indian Railways/CRIS/IRCTC). Shapes and stop locations © OpenStreetMap contributors, ODbL 1.0",https://github.com/TracksideTransport/Indian-Railways-GTFS,en,20261128,20271127,vb-pilot-20261128,https://github.com/TracksideTransport/Indian-Railways-GTFS
+"Indian-Railways-GTFS contributors (UNOFFICIAL, not affiliated with Indian Railways/CRIS/IRCTC). Shapes and stop locations © OpenStreetMap contributors, ODbL 1.0",https://github.com/TracksideTransport/Indian-Railways-GTFS,en,20261128,20271127,vb-20261128,https://github.com/TracksideTransport/Indian-Railways-GTFS

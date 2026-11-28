@@ -24,7 +24,7 @@ def overpass(q, path):
     raise SystemExit('Overpass failed for ' + path)
 
 st = {r['station_code']: r for r in csv.DictReader(open(os.path.join(ROOT, 'data', 'stations.csv')))}
-for svc in csv.DictReader(open(os.path.join(ROOT, 'data', 'pilot_services.csv'))):
+for svc in csv.DictReader(open(os.path.join(ROOT, 'data', 'feed_services.csv'))):
     codes = {r['station_code'] for r in csv.DictReader(open(os.path.join(ROOT, 'data', 'timetables', svc['timetable_file'])))}
     lats = [float(st[c]['lat']) for c in codes]; lons = [float(st[c]['lon']) for c in codes]
     pad = 0.25

@@ -3,9 +3,17 @@ BHP,Bolpur Shantiniketan
 BOE,Barsoi Junction
 BSB,Varanasi Junction
 CNB,Kanpur Central
+CSMT,Mumbai CSMT
+DD,Daund Junction
+DR,Dadar Central
 HWH,Howrah Junction
 KNE,Kishanganj
+KWV,Kurduvadi Junction
+KYN,Kalyan Junction
 MLDT,Malda Town
 NDLS,New Delhi
 NJP,New Jalpaiguri Junction
 PRYJ,Prayagraj Junction
+PUNE,Pune Junction
+SUR,Solapur
+TNA,Thane

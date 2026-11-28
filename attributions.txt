@@ -1,6 +1,6 @@
 Map data and railway geometry (shapes.txt, stop coordinates): © OpenStreetMap contributors, ODbL 1.0 — https://www.openstreetmap.org/copyright
 Timetables and service list: Wikipedia contributors, CC BY-SA 4.0 — https://en.wikipedia.org/wiki/Vande_Bharat_Express (revision 1388324122) and route articles listed in README.md
 Service counts: Press Information Bureau, Government of India, PRID 2288381 (23 Jul 2026) and PRID 2226596 (11 Feb 2026)
-Fare rules: Railway Board Commercial Circulars 08/2019, 19/2019, 24/2025, 05/2026, 06/2026 (Ministry of Railways, Government of India)
-Provisional fare amounts: IRCTC fare enquiry results as recorded by vandebharatexpress.info (observed 11 Nov 2026)
+Fare rules and basic fare table: Railway Board Commercial Circulars 08/2019, 19/2019, 24/2025 (with the enclosed revised Passenger Fare Table w.e.f. 26.12.2025), 05/2026, 06/2026 (Ministry of Railways, Government of India)
+Provisional with-catering fare amounts and cross-check of 22225/22226 stops: IRCTC fare enquiry results as recorded by vandebharatexpress.info (observed 11-12 Nov 2026)
 This feed is UNOFFICIAL and is not produced, endorsed or verified by Indian Railways, CRIS or IRCTC.

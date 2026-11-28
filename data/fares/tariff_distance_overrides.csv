@@ -1,0 +1,5 @@
+train_number,from_code,to_code,tariff_km,basis,source
+22301,HWH,NJP,561,irctc_sample,IRCTC fare enquiry as recorded by vandebharatexpress.info (11 Nov 2026); 561 km
+22302,NJP,HWH,561,irctc_sample_mirrored,Assumed equal to 22301 HWH-NJP (tariff distance is symmetric); not independently observed
+22436,NDLS,BSB,771,irctc_sample,IRCTC fare enquiry as recorded by vandebharatexpress.info (11 Nov 2026); 771 km (timetable km is 759)
+22435,BSB,NDLS,771,irctc_sample_mirrored,Assumed equal to 22436 NDLS-BSB; not independently observed

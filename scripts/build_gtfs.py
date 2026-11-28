@@ -3,7 +3,7 @@
 
 Inputs: data/pilot_services.csv, data/timetables/*.csv, data/stations.csv,
 data/shapes.csv + data/stop_shape_dist.csv (from build_shapes.py), data/fares/observed_fares.csv.
-Outputs: gtfs/*.txt and release/indian-railways-gtfs-vb-pilot.zip
+Outputs: gtfs/*.txt and release/indian-railways-gtfs-vb.zip
 """
 import csv, datetime, os, zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -12,7 +12,7 @@ OUT = os.path.join(ROOT, 'gtfs'); os.makedirs(OUT, exist_ok=True)
 REL = os.path.join(ROOT, 'release'); os.makedirs(REL, exist_ok=True)
 REPO = 'https://github.com/TracksideTransport/Indian-Railways-GTFS'
 START = os.environ.get('FEED_START', '20261128'); END = os.environ.get('FEED_END', '20271127')
-VERSION = os.environ.get('FEED_VERSION', 'vb-pilot-' + datetime.date.today().strftime('%Y%m%d'))
+VERSION = os.environ.get('FEED_VERSION', 'vb-' + datetime.date.today().strftime('%Y%m%d'))
 DAYS = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday']
 CLASS = {'CC': 'Chair Car (CC)', 'EC': 'Executive Chair Car (EC)'}
 MEAL = {'with_meal': 'with catering', 'no_meal': 'without catering (opted out)'}
@@ -22,7 +22,7 @@ def wr(name, header, rows):
     with open(os.path.join(OUT, name), 'w', newline='', encoding='utf-8') as f:
         w = csv.writer(f, lineterminator='\n'); w.writerow(header); w.writerows(rows)
 
-svcs = rd(D('pilot_services.csv')); st = {r['station_code']: r for r in rd(D('stations.csv'))}
+svcs = rd(D('feed_services.csv')); st = {r['station_code']: r for r in rd(D('stations.csv'))}
 sdist = {(r['train_number'], r['stop_sequence']): r['dist_km'] for r in rd(D('stop_shape_dist.csv'))}
 
 wr('agency.txt', ['agency_id', 'agency_name', 'agency_url', 'agency_timezone', 'agency_lang'],
@@ -32,11 +32,11 @@ routes, trips, stop_times, cal, used = [], [], [], [], set()
 for s in svcs:
     rid = f"VB_{s['pair']}"
     routes.append([rid, 'IR', f"{s['train_a']}/{s['train_b']}", s['route_long_name'], 2, '', f"vb_{s['pair']}"])
-    sid = 'except_' + s['runs_except'].lower()
-    if sid not in {c[0] for c in cal}:
-        cal.append([sid] + [0 if d == s['runs_except'].lower() else 1 for d in DAYS] + [START, END])
     tt = rd(D('timetables', s['timetable_file']))
-    for di, train in enumerate((s['train_a'], s['train_b'])):
+    for di, (train, exc) in enumerate(((s['train_a'], s['runs_except_a']), (s['train_b'], s['runs_except_b']))):
+        sid = 'except_' + exc.lower()
+        if sid not in {c[0] for c in cal}:
+            cal.append([sid] + [0 if d == exc.lower() else 1 for d in DAYS] + [START, END])
         rows = [r for r in tt if r['train_number'] == train]
         trips.append([rid, sid, train, st[rows[-1]['station_code']]['stop_name'], train, di, f'shp_{train}'])
         for r in rows:
@@ -60,21 +60,25 @@ wr('shapes.txt', ['shape_id', 'shape_pt_sequence', 'shape_pt_lat', 'shape_pt_lon
    [[r['shape_id'], r['seq'], r['lat'], r['lon'], r['dist_km']] for r in rd(D('shapes.csv'))])
 
 # --- GTFS Fares v2 ---
-fares = rd(D('fares', 'observed_fares.csv'))
+# no_meal products: computed from the Railway Board table (scripts/compute_fares.py).
+# with_meal products: only where an IRCTC with-catering total has been observed (provisional).
+comp = rd(D('fares', 'computed_fares.csv')); obs = [f for f in rd(D('fares', 'observed_fares.csv')) if f['meal'] == 'with_meal']
+pair_of = {}
+for s in svcs: pair_of[s['train_a']] = pair_of[s['train_b']] = s['pair']
 products, legs = [], []
-for f in fares:
-    pid = f"{f['train_number']}_{f['from_code']}_{f['to_code']}_{f['class']}_{f['meal']}"
-    products.append([pid, f"{CLASS[f['class']]} {MEAL[f['meal']]}, {f['from_code']}-{f['to_code']} (provisional {f['observed_on']})", f"{int(f['total_inr']):.2f}", 'INR'])
-    pair = next(s['pair'] for s in svcs if f['train_number'] in (s['train_a'], s['train_b']))
-    legs.append([f"vb_{pair}", f['from_code'], f['to_code'], pid, f"leg_{f['train_number']}_{f['from_code']}_{f['to_code']}"])
+BASIS = {'timetable_km': 'distance from timetable km', 'irctc_sample': 'distance from IRCTC sample', 'irctc_sample_mirrored': 'distance mirrored from IRCTC sample'}
+for f in comp:
+    pid = f"{f['train_number']}_{f['from_code']}_{f['to_code']}_{f['class']}_no_meal"
+    products.append([pid, f"{CLASS[f['class']]} {MEAL['no_meal']}, {f['from_code']}-{f['to_code']} (computed from Railway Board table w.e.f. 26.12.2025; {BASIS[f['distance_basis']]})", f"{int(f['total_without_catering_inr']):.2f}", 'INR'])
+    legs.append([f"vb_{pair_of[f['train_number']]}", f['from_code'], f['to_code'], pid, f"leg_{f['train_number']}_{f['from_code']}_{f['to_code']}"])
+for f in obs:
+    pid = f"{f['train_number']}_{f['from_code']}_{f['to_code']}_{f['class']}_with_meal"
+    products.append([pid, f"{CLASS[f['class']]} {MEAL['with_meal']}, {f['from_code']}-{f['to_code']} (provisional IRCTC total observed {f['observed_on']})", f"{int(f['total_inr']):.2f}", 'INR'])
+    legs.append([f"vb_{pair_of[f['train_number']]}", f['from_code'], f['to_code'], pid, f"leg_{f['train_number']}_{f['from_code']}_{f['to_code']}"])
 wr('fare_products.txt', ['fare_product_id', 'fare_product_name', 'amount', 'currency'], products)
 wr('areas.txt', ['area_id', 'area_name'], [[c, st[c]['stop_name']] for c in sorted(used)])
 wr('stop_areas.txt', ['area_id', 'stop_id'], [[c, c] for c in sorted(used)])
-wr('networks.txt', ['network_id', 'network_name'], [[f"vb_{s['pair']}", f"Vande Bharat {s['train_a']}/{s['train_b']}"] for s in svcs])
-# networks.txt and routes.network_id are mutually exclusive in the spec; keep routes.network_id only.
-os.remove(os.path.join(OUT, 'networks.txt'))
-wr('fare_leg_rules.txt', ['network_id', 'from_area_id', 'to_area_id', 'fare_product_id', 'leg_group_id'],
-   [[l[0], l[1], l[2], l[3], l[4]] for l in legs])
+wr('fare_leg_rules.txt', ['network_id', 'from_area_id', 'to_area_id', 'fare_product_id', 'leg_group_id'], legs)
 
 wr('feed_info.txt', ['feed_publisher_name', 'feed_publisher_url', 'feed_lang', 'feed_start_date', 'feed_end_date', 'feed_version', 'feed_contact_url'],
    [['Indian-Railways-GTFS contributors (UNOFFICIAL, not affiliated with Indian Railways/CRIS/IRCTC). Shapes and stop locations © OpenStreetMap contributors, ODbL 1.0',
@@ -85,7 +89,7 @@ wr('attributions.txt', ['attribution_id', 'organization_name', 'is_producer', 'i
     ['ir', 'Indian Railways (operator; fare rules per Railway Board commercial circulars)', 0, 1, 1, 'https://indianrailways.gov.in/'],
     ['ttx', 'Indian-Railways-GTFS contributors (unofficial compilation)', 1, 0, 0, REPO]])
 
-zp = os.path.join(REL, 'indian-railways-gtfs-vb-pilot.zip')
+zp = os.path.join(REL, 'indian-railways-gtfs-vb.zip')
 with zipfile.ZipFile(zp, 'w', zipfile.ZIP_DEFLATED) as z:
     for n in sorted(os.listdir(OUT)):
         if n.endswith('.txt'): z.write(os.path.join(OUT, n), n)

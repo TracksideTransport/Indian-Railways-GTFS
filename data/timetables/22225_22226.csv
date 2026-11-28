@@ -1,0 +1,17 @@
+train_number,stop_sequence,station_code,station_name,arrival,departure,day,distance_km
+22225,1,CSMT,Mumbai CSMT,,16:05,1,0
+22225,2,DR,Dadar Central,16:15,16:17,1,9.0
+22225,3,TNA,Thane,16:33,16:35,1,33.3
+22225,4,KYN,Kalyan Junction,16:48,16:50,1,53.5
+22225,5,PUNE,Pune Junction,19:10,19:15,1,191.6
+22225,6,DD,Daund Junction,20:13,20:15,1,267.0
+22225,7,KWV,Kurduvadi Junction,21:28,21:30,1,375.2
+22225,8,SUR,Solapur,22:40,,1,454.0
+22226,1,SUR,Solapur,,06:05,1,0
+22226,2,KWV,Kurduvadi Junction,06:53,06:55,1,78.8
+22226,3,DD,Daund Junction,08:08,08:10,1,187.0
+22226,4,PUNE,Pune Junction,09:15,09:20,1,262.4
+22226,5,KYN,Kalyan Junction,11:33,11:35,1,400.5
+22226,6,TNA,Thane,11:50,11:52,1,420.7
+22226,7,DR,Dadar Central,12:12,12:14,1,445.0
+22226,8,CSMT,Mumbai CSMT,12:35,,1,454.0

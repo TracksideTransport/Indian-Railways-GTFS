@@ -11,6 +11,13 @@
 
 ## Status of rupee amounts
 
-The current (w.e.f. 26 Dec 2025) Vande Bharat basic fare table is part of the Railway Board's revised Passenger Fare Table. It was **not retrievable** while building this pilot (rb.indianrailways.gov.in refused connections from the build host and timed out via a fetch proxy on 28 Nov 2026). The 2019 table enclosed with CC 08 of 2019 cannot be brought forward exactly with the published per-km increments (checked against IRCTC samples), so it is **not** used to compute fares.
+The Railway Board and zonal sites could not be reached from the build host on 28 Nov 2026 (headless Chrome via Playwright: `ERR_CONNECTION_CLOSED`; curl: no response; fetch proxy: 504). The Wayback Machine has no snapshot of the 2025–26 fare PDFs.
 
-Pilot fare amounts in `observed_fares.csv` are IRCTC fare-enquiry totals as recorded by a third-party site on 11 Nov 2026. They are **provisional** and must be re-verified against IRCTC fare enquiry (manually, not by scraping) or replaced once the official table is obtained.
+The revised Passenger Fare Table w.e.f. 26.12.2025 was instead read from the CommercialPedia-hosted scan of Commercial Circular 24 of 2025 (61 pages, https://pdfs.commercialpedia.in/downloads/railway-letters/2025-commercial-circular-24-passenger-basic-fare-rationalization.pdf):
+
+- page 4: "Other charges applicable on passenger fares" (AC Chair Car reservation ₹40 / superfast ₹45; Executive Class ₹60 / ₹75);
+- pages 31–32: "Basic fare of Shatabdi, Tejas, Vande Bharat, Gatimaan Express Trains w.e.f. 26.12.2025", Vande Bharat columns (slabs 1–800 km transcribed to `vb_basic_fare_table_2025-12-26.csv`; pages 33–34 cover longer distances and have not been transcribed).
+
+The scan was read by OCR plus visual checking. Independent OCR passes saw both values in 100 of 101 rows; the remaining row (51–55 km: ₹293 / ₹607) was confirmed by eye and by a published summary. The table agrees with the Indian Express basic-fare samples of 27 Dec 2025 (50 km ₹243/₹504, 100 km ₹305/₹638, 200 km ₹477, 300 km ₹636) and, with 5% GST rounded up, with 3 of 4 IRCTC totals recorded by a third-party site (the fourth is ₹1 off; see `fare_check.md`). Re-verify against the official PDF when it is reachable.
+
+Fares **without** catering are computed in `computed_fares.csv` by `scripts/compute_fares.py`. Amounts **with** catering exist only as provisional observed IRCTC totals in `observed_fares.csv` (third-party record, 11–12 Nov 2026); no official per-origin–destination catering table was available.
