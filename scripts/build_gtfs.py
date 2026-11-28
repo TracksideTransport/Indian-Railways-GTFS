@@ -60,31 +60,18 @@ wr('shapes.txt', ['shape_id', 'shape_pt_sequence', 'shape_pt_lat', 'shape_pt_lon
    [[r['shape_id'], r['seq'], r['lat'], r['lon'], r['dist_km']] for r in rd(D('shapes.csv'))])
 
 # --- GTFS Fares v2 ---
-# no_meal products: computed by scripts/compute_fares.py (Railway Board table calibrated to official observations).
-# with_meal products: only where a with-catering total has been observed: official (IR enquiry, 28 Nov 2026) rows from
-# computed_fares.csv, plus third-party pilot rows from observed_fares.csv (provisional). No catering is ever extrapolated.
-comp = rd(D('fares', 'computed_fares.csv')); obs = [f for f in rd(D('fares', 'observed_fares.csv')) if f['meal'] == 'with_meal']
+# Fares in the feed = ONLY officially observed bookable fares: the with-catering totals quoted by the Indian Railways fare
+# enquiry (data/fares/official_observed.csv, via computed_fares.csv rows with fare_status verified_official). Catering
+# opt-out exists at booking but its price is not published, so no opted-out, estimated or third-party fares are emitted.
+comp = [f for f in rd(D('fares', 'computed_fares.csv')) if f['fare_status'] == 'verified_official' and f['catering_official_inr'] != '']
 pair_of = {}
 for s in svcs: pair_of[s['train_a']] = pair_of[s['train_b']] = s['pair']
 products, legs = [], []
-BASIS = {'timetable_km': 'distance from timetable km', 'irctc_sample': 'distance from IRCTC sample', 'irctc_sample_mirrored': 'distance mirrored from IRCTC sample',
-         'official_observed_distance': 'official chargeable distance', 'fitted_chainage_estimate': 'estimated chargeable distance'}
-def leg(f, pid): legs.append([f"vb_{pair_of[f['train_number']]}", f['from_code'], f['to_code'], pid, f"leg_{f['train_number']}_{f['from_code']}_{f['to_code']}"])
+PNAME = {'CC': 'AC Chair Car (incl. catering)', 'EC': 'Executive Chair Car (incl. catering)'}
 for f in comp:
-    ver = f['fare_status'] == 'verified_official'
-    pid = f"{f['train_number']}_{f['from_code']}_{f['to_code']}_{f['class']}_no_meal"
-    how = ('base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed)' if ver
-           else f"ESTIMATE, not observed: {BASIS.get(f['distance_basis'], f['distance_basis'])}; table fare + GST, total rounded up to Rs5 (model fits all official observations)")
-    products.append([pid, f"{CLASS[f['class']]} {MEAL['no_meal']}, {f['from_code']}-{f['to_code']} ({how})", f"{int(f['total_without_catering_inr']):.2f}", 'INR'])
-    leg(f, pid)
-    if f['catering_official_inr'] != '':
-        pid = f"{f['train_number']}_{f['from_code']}_{f['to_code']}_{f['class']}_with_meal"
-        products.append([pid, f"{CLASS[f['class']]} {MEAL['with_meal']}, {f['from_code']}-{f['to_code']} (official IR fare enquiry 28 Nov 2026, catering Rs{f['catering_official_inr']} included)", f"{int(f['total_with_catering_official_inr']):.2f}", 'INR'])
-        leg(f, pid)
-for f in obs:
-    pid = f"{f['train_number']}_{f['from_code']}_{f['to_code']}_{f['class']}_with_meal"
-    products.append([pid, f"{CLASS[f['class']]} {MEAL['with_meal']}, {f['from_code']}-{f['to_code']} (provisional third-party record of IRCTC total, {f['observed_on']}; unverified)", f"{int(f['total_inr']):.2f}", 'INR'])
-    leg(f, pid)
+    pid = f"{f['train_number']}_{f['from_code']}_{f['to_code']}_{f['class']}"
+    products.append([pid, PNAME[f['class']], f"{int(f['total_with_catering_official_inr']):.2f}", 'INR'])
+    legs.append([f"vb_{pair_of[f['train_number']]}", f['from_code'], f['to_code'], pid, f"leg_{f['train_number']}_{f['from_code']}_{f['to_code']}"])
 wr('fare_products.txt', ['fare_product_id', 'fare_product_name', 'amount', 'currency'], products)
 wr('areas.txt', ['area_id', 'area_name'], [[c, st[c]['stop_name']] for c in sorted(used)])
 wr('stop_areas.txt', ['area_id', 'stop_id'], [[c, c] for c in sorted(used)])

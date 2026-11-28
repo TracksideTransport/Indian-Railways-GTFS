@@ -3,5 +3,5 @@ Timetables and service list: Wikipedia contributors, CC BY-SA 4.0 — https://en
 Service counts: Press Information Bureau, Government of India, PRID 2288381 (23 Jul 2026) and PRID 2226596 (11 Feb 2026)
 Fare rules and basic fare table: Railway Board Commercial Circulars 08/2019, 19/2019, 24/2025 (with the enclosed revised Passenger Fare Table w.e.f. 26.12.2025), 05/2026, 06/2026 (Ministry of Railways, Government of India)
 Official fares for 22225/22226 and 22223/22224 (40 rows) and the 22223/22224 timetable: Indian Railways fare enquiry and Reserved Train Schedule (indianrail.gov.in), read manually on 28 Nov 2026 by the project owner
-Provisional with-catering fare amounts for 22301/22436 and cross-check of 22225/22226 stops: IRCTC fare enquiry results as recorded by vandebharatexpress.info (observed 11-12 Nov 2026)
+Cross-check of 22225/22226 stops: IRCTC fare enquiry results as recorded by vandebharatexpress.info (observed 11-12 Nov 2026)
 This feed is UNOFFICIAL and is not produced, endorsed or verified by Indian Railways, CRIS or IRCTC.

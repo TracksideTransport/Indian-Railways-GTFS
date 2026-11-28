@@ -1,309 +1,149 @@
 fare_product_id,fare_product_name,amount,currency
-22301_HWH_NJP_CC_no_meal,"Chair Car (CC) without catering (opted out), HWH-NJP (ESTIMATE, not observed: distance from IRCTC sample; table fare + GST, total rounded up to Rs5 (model fits all official observations))",1210.00,INR
-22301_HWH_NJP_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), HWH-NJP (ESTIMATE, not observed: distance from IRCTC sample; table fare + GST, total rounded up to Rs5 (model fits all official observations))",2415.00,INR
-22302_NJP_HWH_CC_no_meal,"Chair Car (CC) without catering (opted out), NJP-HWH (ESTIMATE, not observed: distance mirrored from IRCTC sample; table fare + GST, total rounded up to Rs5 (model fits all official observations))",1210.00,INR
-22302_NJP_HWH_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), NJP-HWH (ESTIMATE, not observed: distance mirrored from IRCTC sample; table fare + GST, total rounded up to Rs5 (model fits all official observations))",2415.00,INR
-22435_BSB_NDLS_CC_no_meal,"Chair Car (CC) without catering (opted out), BSB-NDLS (ESTIMATE, not observed: distance mirrored from IRCTC sample; table fare + GST, total rounded up to Rs5 (model fits all official observations))",1475.00,INR
-22435_BSB_NDLS_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), BSB-NDLS (ESTIMATE, not observed: distance mirrored from IRCTC sample; table fare + GST, total rounded up to Rs5 (model fits all official observations))",2970.00,INR
-22436_NDLS_BSB_CC_no_meal,"Chair Car (CC) without catering (opted out), NDLS-BSB (ESTIMATE, not observed: distance from IRCTC sample; table fare + GST, total rounded up to Rs5 (model fits all official observations))",1475.00,INR
-22436_NDLS_BSB_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), NDLS-BSB (ESTIMATE, not observed: distance from IRCTC sample; table fare + GST, total rounded up to Rs5 (model fits all official observations))",2970.00,INR
-22225_CSMT_PUNE_CC_no_meal,"Chair Car (CC) without catering (opted out), CSMT-PUNE (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",580.00,INR
-22225_CSMT_PUNE_CC_with_meal,"Chair Car (CC) with catering, CSMT-PUNE (official IR fare enquiry 28 Nov 2026, catering Rs85 included)",665.00,INR
-22225_CSMT_PUNE_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), CSMT-PUNE (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1155.00,INR
-22225_CSMT_PUNE_EC_with_meal,"Executive Chair Car (EC) with catering, CSMT-PUNE (official IR fare enquiry 28 Nov 2026, catering Rs124 included)",1280.00,INR
-22225_CSMT_DD_CC_no_meal,"Chair Car (CC) without catering (opted out), CSMT-DD (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",710.00,INR
-22225_CSMT_DD_CC_with_meal,"Chair Car (CC) with catering, CSMT-DD (official IR fare enquiry 28 Nov 2026, catering Rs307 included)",1020.00,INR
-22225_CSMT_DD_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), CSMT-DD (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1410.00,INR
-22225_CSMT_DD_EC_with_meal,"Executive Chair Car (EC) with catering, CSMT-DD (official IR fare enquiry 28 Nov 2026, catering Rs368 included)",1780.00,INR
-22225_CSMT_KWV_CC_no_meal,"Chair Car (CC) without catering (opted out), CSMT-KWV (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",885.00,INR
-22225_CSMT_KWV_CC_with_meal,"Chair Car (CC) with catering, CSMT-KWV (official IR fare enquiry 28 Nov 2026, catering Rs307 included)",1190.00,INR
-22225_CSMT_KWV_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), CSMT-KWV (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1760.00,INR
-22225_CSMT_KWV_EC_with_meal,"Executive Chair Car (EC) with catering, CSMT-KWV (official IR fare enquiry 28 Nov 2026, catering Rs368 included)",2125.00,INR
-22225_CSMT_SUR_CC_no_meal,"Chair Car (CC) without catering (opted out), CSMT-SUR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1010.00,INR
-22225_CSMT_SUR_CC_with_meal,"Chair Car (CC) with catering, CSMT-SUR (official IR fare enquiry 28 Nov 2026, catering Rs307 included)",1315.00,INR
-22225_CSMT_SUR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), CSMT-SUR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",2015.00,INR
-22225_CSMT_SUR_EC_with_meal,"Executive Chair Car (EC) with catering, CSMT-SUR (official IR fare enquiry 28 Nov 2026, catering Rs368 included)",2380.00,INR
-22225_DR_PUNE_CC_no_meal,"Chair Car (CC) without catering (opted out), DR-PUNE (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",565.00,INR
-22225_DR_PUNE_CC_with_meal,"Chair Car (CC) with catering, DR-PUNE (official IR fare enquiry 28 Nov 2026, catering Rs85 included)",650.00,INR
-22225_DR_PUNE_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DR-PUNE (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1115.00,INR
-22225_DR_PUNE_EC_with_meal,"Executive Chair Car (EC) with catering, DR-PUNE (official IR fare enquiry 28 Nov 2026, catering Rs124 included)",1235.00,INR
-22225_DR_DD_CC_no_meal,"Chair Car (CC) without catering (opted out), DR-DD (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",695.00,INR
-22225_DR_DD_CC_with_meal,"Chair Car (CC) with catering, DR-DD (official IR fare enquiry 28 Nov 2026, catering Rs307 included)",1000.00,INR
-22225_DR_DD_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DR-DD (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1380.00,INR
-22225_DR_DD_EC_with_meal,"Executive Chair Car (EC) with catering, DR-DD (official IR fare enquiry 28 Nov 2026, catering Rs368 included)",1745.00,INR
-22225_DR_KWV_CC_no_meal,"Chair Car (CC) without catering (opted out), DR-KWV (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",870.00,INR
-22225_DR_KWV_CC_with_meal,"Chair Car (CC) with catering, DR-KWV (official IR fare enquiry 28 Nov 2026, catering Rs307 included)",1175.00,INR
-22225_DR_KWV_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DR-KWV (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1725.00,INR
-22225_DR_KWV_EC_with_meal,"Executive Chair Car (EC) with catering, DR-KWV (official IR fare enquiry 28 Nov 2026, catering Rs368 included)",2090.00,INR
-22225_DR_SUR_CC_no_meal,"Chair Car (CC) without catering (opted out), DR-SUR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",995.00,INR
-22225_DR_SUR_CC_with_meal,"Chair Car (CC) with catering, DR-SUR (official IR fare enquiry 28 Nov 2026, catering Rs307 included)",1300.00,INR
-22225_DR_SUR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DR-SUR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1975.00,INR
-22225_DR_SUR_EC_with_meal,"Executive Chair Car (EC) with catering, DR-SUR (official IR fare enquiry 28 Nov 2026, catering Rs368 included)",2345.00,INR
-22225_TNA_PUNE_CC_no_meal,"Chair Car (CC) without catering (opted out), TNA-PUNE (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",520.00,INR
-22225_TNA_PUNE_CC_with_meal,"Chair Car (CC) with catering, TNA-PUNE (official IR fare enquiry 28 Nov 2026, catering Rs85 included)",605.00,INR
-22225_TNA_PUNE_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), TNA-PUNE (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1025.00,INR
-22225_TNA_PUNE_EC_with_meal,"Executive Chair Car (EC) with catering, TNA-PUNE (official IR fare enquiry 28 Nov 2026, catering Rs124 included)",1150.00,INR
-22225_TNA_DD_CC_no_meal,"Chair Car (CC) without catering (opted out), TNA-DD (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",650.00,INR
-22225_TNA_DD_CC_with_meal,"Chair Car (CC) with catering, TNA-DD (official IR fare enquiry 28 Nov 2026, catering Rs307 included)",960.00,INR
-22225_TNA_DD_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), TNA-DD (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1295.00,INR
-22225_TNA_DD_EC_with_meal,"Executive Chair Car (EC) with catering, TNA-DD (official IR fare enquiry 28 Nov 2026, catering Rs368 included)",1665.00,INR
-22225_TNA_KWV_CC_no_meal,"Chair Car (CC) without catering (opted out), TNA-KWV (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",835.00,INR
-22225_TNA_KWV_CC_with_meal,"Chair Car (CC) with catering, TNA-KWV (official IR fare enquiry 28 Nov 2026, catering Rs307 included)",1140.00,INR
-22225_TNA_KWV_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), TNA-KWV (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1665.00,INR
-22225_TNA_KWV_EC_with_meal,"Executive Chair Car (EC) with catering, TNA-KWV (official IR fare enquiry 28 Nov 2026, catering Rs368 included)",2035.00,INR
-22225_TNA_SUR_CC_no_meal,"Chair Car (CC) without catering (opted out), TNA-SUR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",960.00,INR
-22225_TNA_SUR_CC_with_meal,"Chair Car (CC) with catering, TNA-SUR (official IR fare enquiry 28 Nov 2026, catering Rs307 included)",1270.00,INR
-22225_TNA_SUR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), TNA-SUR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1920.00,INR
-22225_TNA_SUR_EC_with_meal,"Executive Chair Car (EC) with catering, TNA-SUR (official IR fare enquiry 28 Nov 2026, catering Rs368 included)",2290.00,INR
-22225_KYN_PUNE_CC_no_meal,"Chair Car (CC) without catering (opted out), KYN-PUNE (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",485.00,INR
-22225_KYN_PUNE_CC_with_meal,"Chair Car (CC) with catering, KYN-PUNE (official IR fare enquiry 28 Nov 2026, catering Rs85 included)",570.00,INR
-22225_KYN_PUNE_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KYN-PUNE (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",955.00,INR
-22225_KYN_PUNE_EC_with_meal,"Executive Chair Car (EC) with catering, KYN-PUNE (official IR fare enquiry 28 Nov 2026, catering Rs124 included)",1080.00,INR
-22225_KYN_DD_CC_no_meal,"Chair Car (CC) without catering (opted out), KYN-DD (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",615.00,INR
-22225_KYN_DD_CC_with_meal,"Chair Car (CC) with catering, KYN-DD (official IR fare enquiry 28 Nov 2026, catering Rs307 included)",920.00,INR
-22225_KYN_DD_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KYN-DD (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1220.00,INR
-22225_KYN_DD_EC_with_meal,"Executive Chair Car (EC) with catering, KYN-DD (official IR fare enquiry 28 Nov 2026, catering Rs368 included)",1590.00,INR
-22225_KYN_KWV_CC_no_meal,"Chair Car (CC) without catering (opted out), KYN-KWV (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",810.00,INR
-22225_KYN_KWV_CC_with_meal,"Chair Car (CC) with catering, KYN-KWV (official IR fare enquiry 28 Nov 2026, catering Rs307 included)",1115.00,INR
-22225_KYN_KWV_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KYN-KWV (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1600.00,INR
-22225_KYN_KWV_EC_with_meal,"Executive Chair Car (EC) with catering, KYN-KWV (official IR fare enquiry 28 Nov 2026, catering Rs368 included)",1970.00,INR
-22225_KYN_SUR_CC_no_meal,"Chair Car (CC) without catering (opted out), KYN-SUR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",935.00,INR
-22225_KYN_SUR_CC_with_meal,"Chair Car (CC) with catering, KYN-SUR (official IR fare enquiry 28 Nov 2026, catering Rs307 included)",1245.00,INR
-22225_KYN_SUR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KYN-SUR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1855.00,INR
-22225_KYN_SUR_EC_with_meal,"Executive Chair Car (EC) with catering, KYN-SUR (official IR fare enquiry 28 Nov 2026, catering Rs368 included)",2220.00,INR
-22225_PUNE_DD_CC_no_meal,"Chair Car (CC) without catering (opted out), PUNE-DD (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",405.00,INR
-22225_PUNE_DD_CC_with_meal,"Chair Car (CC) with catering, PUNE-DD (official IR fare enquiry 28 Nov 2026, catering Rs241 included)",650.00,INR
-22225_PUNE_DD_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), PUNE-DD (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",800.00,INR
-22225_PUNE_DD_EC_with_meal,"Executive Chair Car (EC) with catering, PUNE-DD (official IR fare enquiry 28 Nov 2026, catering Rs263 included)",1065.00,INR
-22225_PUNE_KWV_CC_no_meal,"Chair Car (CC) without catering (opted out), PUNE-KWV (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",565.00,INR
-22225_PUNE_KWV_CC_with_meal,"Chair Car (CC) with catering, PUNE-KWV (official IR fare enquiry 28 Nov 2026, catering Rs241 included)",805.00,INR
-22225_PUNE_KWV_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), PUNE-KWV (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1115.00,INR
-22225_PUNE_KWV_EC_with_meal,"Executive Chair Car (EC) with catering, PUNE-KWV (official IR fare enquiry 28 Nov 2026, catering Rs263 included)",1375.00,INR
-22225_PUNE_SUR_CC_no_meal,"Chair Car (CC) without catering (opted out), PUNE-SUR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",700.00,INR
-22225_PUNE_SUR_CC_with_meal,"Chair Car (CC) with catering, PUNE-SUR (official IR fare enquiry 28 Nov 2026, catering Rs241 included)",940.00,INR
-22225_PUNE_SUR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), PUNE-SUR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1395.00,INR
-22225_PUNE_SUR_EC_with_meal,"Executive Chair Car (EC) with catering, PUNE-SUR (official IR fare enquiry 28 Nov 2026, catering Rs263 included)",1655.00,INR
-22225_DD_KWV_CC_no_meal,"Chair Car (CC) without catering (opted out), DD-KWV (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",440.00,INR
-22225_DD_KWV_CC_with_meal,"Chair Car (CC) with catering, DD-KWV (official IR fare enquiry 28 Nov 2026, catering Rs241 included)",680.00,INR
-22225_DD_KWV_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DD-KWV (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",870.00,INR
-22225_DD_KWV_EC_with_meal,"Executive Chair Car (EC) with catering, DD-KWV (official IR fare enquiry 28 Nov 2026, catering Rs263 included)",1135.00,INR
-22225_DD_SUR_CC_no_meal,"Chair Car (CC) without catering (opted out), DD-SUR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",570.00,INR
-22225_DD_SUR_CC_with_meal,"Chair Car (CC) with catering, DD-SUR (official IR fare enquiry 28 Nov 2026, catering Rs241 included)",815.00,INR
-22225_DD_SUR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DD-SUR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1130.00,INR
-22225_DD_SUR_EC_with_meal,"Executive Chair Car (EC) with catering, DD-SUR (official IR fare enquiry 28 Nov 2026, catering Rs263 included)",1395.00,INR
-22225_KWV_SUR_CC_no_meal,"Chair Car (CC) without catering (opted out), KWV-SUR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",405.00,INR
-22225_KWV_SUR_CC_with_meal,"Chair Car (CC) with catering, KWV-SUR (official IR fare enquiry 28 Nov 2026, catering Rs241 included)",650.00,INR
-22225_KWV_SUR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KWV-SUR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",800.00,INR
-22225_KWV_SUR_EC_with_meal,"Executive Chair Car (EC) with catering, KWV-SUR (official IR fare enquiry 28 Nov 2026, catering Rs263 included)",1065.00,INR
-22226_SUR_KWV_CC_no_meal,"Chair Car (CC) without catering (opted out), SUR-KWV (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",405.00,INR
-22226_SUR_KWV_CC_with_meal,"Chair Car (CC) with catering, SUR-KWV (official IR fare enquiry 28 Nov 2026, catering Rs34 included)",440.00,INR
-22226_SUR_KWV_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SUR-KWV (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",800.00,INR
-22226_SUR_KWV_EC_with_meal,"Executive Chair Car (EC) with catering, SUR-KWV (official IR fare enquiry 28 Nov 2026, catering Rs34 included)",835.00,INR
-22226_SUR_DD_CC_no_meal,"Chair Car (CC) without catering (opted out), SUR-DD (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",570.00,INR
-22226_SUR_DD_CC_with_meal,"Chair Car (CC) with catering, SUR-DD (official IR fare enquiry 28 Nov 2026, catering Rs156 included)",730.00,INR
-22226_SUR_DD_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SUR-DD (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1130.00,INR
-22226_SUR_DD_EC_with_meal,"Executive Chair Car (EC) with catering, SUR-DD (official IR fare enquiry 28 Nov 2026, catering Rs189 included)",1320.00,INR
-22226_SUR_PUNE_CC_no_meal,"Chair Car (CC) without catering (opted out), SUR-PUNE (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",700.00,INR
-22226_SUR_PUNE_CC_with_meal,"Chair Car (CC) with catering, SUR-PUNE (official IR fare enquiry 28 Nov 2026, catering Rs156 included)",855.00,INR
-22226_SUR_PUNE_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SUR-PUNE (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1395.00,INR
-22226_SUR_PUNE_EC_with_meal,"Executive Chair Car (EC) with catering, SUR-PUNE (official IR fare enquiry 28 Nov 2026, catering Rs189 included)",1585.00,INR
-22226_SUR_KYN_CC_no_meal,"Chair Car (CC) without catering (opted out), SUR-KYN (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",935.00,INR
-22226_SUR_KYN_CC_with_meal,"Chair Car (CC) with catering, SUR-KYN (official IR fare enquiry 28 Nov 2026, catering Rs156 included)",1090.00,INR
-22226_SUR_KYN_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SUR-KYN (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1855.00,INR
-22226_SUR_KYN_EC_with_meal,"Executive Chair Car (EC) with catering, SUR-KYN (official IR fare enquiry 28 Nov 2026, catering Rs189 included)",2045.00,INR
-22226_SUR_TNA_CC_no_meal,"Chair Car (CC) without catering (opted out), SUR-TNA (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",960.00,INR
-22226_SUR_TNA_CC_with_meal,"Chair Car (CC) with catering, SUR-TNA (official IR fare enquiry 28 Nov 2026, catering Rs156 included)",1120.00,INR
-22226_SUR_TNA_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SUR-TNA (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1920.00,INR
-22226_SUR_TNA_EC_with_meal,"Executive Chair Car (EC) with catering, SUR-TNA (official IR fare enquiry 28 Nov 2026, catering Rs189 included)",2110.00,INR
-22226_SUR_DR_CC_no_meal,"Chair Car (CC) without catering (opted out), SUR-DR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",995.00,INR
-22226_SUR_DR_CC_with_meal,"Chair Car (CC) with catering, SUR-DR (official IR fare enquiry 28 Nov 2026, catering Rs156 included)",1150.00,INR
-22226_SUR_DR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SUR-DR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1975.00,INR
-22226_SUR_DR_EC_with_meal,"Executive Chair Car (EC) with catering, SUR-DR (official IR fare enquiry 28 Nov 2026, catering Rs189 included)",2165.00,INR
-22226_SUR_CSMT_CC_no_meal,"Chair Car (CC) without catering (opted out), SUR-CSMT (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1010.00,INR
-22226_SUR_CSMT_CC_with_meal,"Chair Car (CC) with catering, SUR-CSMT (official IR fare enquiry 28 Nov 2026, catering Rs156 included)",1165.00,INR
-22226_SUR_CSMT_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SUR-CSMT (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",2015.00,INR
-22226_SUR_CSMT_EC_with_meal,"Executive Chair Car (EC) with catering, SUR-CSMT (official IR fare enquiry 28 Nov 2026, catering Rs189 included)",2205.00,INR
-22226_KWV_DD_CC_no_meal,"Chair Car (CC) without catering (opted out), KWV-DD (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",440.00,INR
-22226_KWV_DD_CC_with_meal,"Chair Car (CC) with catering, KWV-DD (official IR fare enquiry 28 Nov 2026, catering Rs141 included)",580.00,INR
-22226_KWV_DD_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KWV-DD (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",870.00,INR
-22226_KWV_DD_EC_with_meal,"Executive Chair Car (EC) with catering, KWV-DD (official IR fare enquiry 28 Nov 2026, catering Rs174 included)",1045.00,INR
-22226_KWV_PUNE_CC_no_meal,"Chair Car (CC) without catering (opted out), KWV-PUNE (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",565.00,INR
-22226_KWV_PUNE_CC_with_meal,"Chair Car (CC) with catering, KWV-PUNE (official IR fare enquiry 28 Nov 2026, catering Rs141 included)",705.00,INR
-22226_KWV_PUNE_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KWV-PUNE (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1115.00,INR
-22226_KWV_PUNE_EC_with_meal,"Executive Chair Car (EC) with catering, KWV-PUNE (official IR fare enquiry 28 Nov 2026, catering Rs174 included)",1285.00,INR
-22226_KWV_KYN_CC_no_meal,"Chair Car (CC) without catering (opted out), KWV-KYN (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",810.00,INR
-22226_KWV_KYN_CC_with_meal,"Chair Car (CC) with catering, KWV-KYN (official IR fare enquiry 28 Nov 2026, catering Rs141 included)",950.00,INR
-22226_KWV_KYN_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KWV-KYN (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1600.00,INR
-22226_KWV_KYN_EC_with_meal,"Executive Chair Car (EC) with catering, KWV-KYN (official IR fare enquiry 28 Nov 2026, catering Rs174 included)",1775.00,INR
-22226_KWV_TNA_CC_no_meal,"Chair Car (CC) without catering (opted out), KWV-TNA (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",835.00,INR
-22226_KWV_TNA_CC_with_meal,"Chair Car (CC) with catering, KWV-TNA (official IR fare enquiry 28 Nov 2026, catering Rs141 included)",975.00,INR
-22226_KWV_TNA_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KWV-TNA (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1665.00,INR
-22226_KWV_TNA_EC_with_meal,"Executive Chair Car (EC) with catering, KWV-TNA (official IR fare enquiry 28 Nov 2026, catering Rs174 included)",1840.00,INR
-22226_KWV_DR_CC_no_meal,"Chair Car (CC) without catering (opted out), KWV-DR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",870.00,INR
-22226_KWV_DR_CC_with_meal,"Chair Car (CC) with catering, KWV-DR (official IR fare enquiry 28 Nov 2026, catering Rs141 included)",1010.00,INR
-22226_KWV_DR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KWV-DR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1725.00,INR
-22226_KWV_DR_EC_with_meal,"Executive Chair Car (EC) with catering, KWV-DR (official IR fare enquiry 28 Nov 2026, catering Rs174 included)",1895.00,INR
-22226_KWV_CSMT_CC_no_meal,"Chair Car (CC) without catering (opted out), KWV-CSMT (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",885.00,INR
-22226_KWV_CSMT_CC_with_meal,"Chair Car (CC) with catering, KWV-CSMT (official IR fare enquiry 28 Nov 2026, catering Rs141 included)",1025.00,INR
-22226_KWV_CSMT_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KWV-CSMT (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1760.00,INR
-22226_KWV_CSMT_EC_with_meal,"Executive Chair Car (EC) with catering, KWV-CSMT (official IR fare enquiry 28 Nov 2026, catering Rs174 included)",1935.00,INR
-22226_DD_PUNE_CC_no_meal,"Chair Car (CC) without catering (opted out), DD-PUNE (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",405.00,INR
-22226_DD_PUNE_CC_with_meal,"Chair Car (CC) with catering, DD-PUNE (official IR fare enquiry 28 Nov 2026, catering Rs141 included)",550.00,INR
-22226_DD_PUNE_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DD-PUNE (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",800.00,INR
-22226_DD_PUNE_EC_with_meal,"Executive Chair Car (EC) with catering, DD-PUNE (official IR fare enquiry 28 Nov 2026, catering Rs174 included)",975.00,INR
-22226_DD_KYN_CC_no_meal,"Chair Car (CC) without catering (opted out), DD-KYN (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",615.00,INR
-22226_DD_KYN_CC_with_meal,"Chair Car (CC) with catering, DD-KYN (official IR fare enquiry 28 Nov 2026, catering Rs141 included)",755.00,INR
-22226_DD_KYN_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DD-KYN (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1220.00,INR
-22226_DD_KYN_EC_with_meal,"Executive Chair Car (EC) with catering, DD-KYN (official IR fare enquiry 28 Nov 2026, catering Rs174 included)",1395.00,INR
-22226_DD_TNA_CC_no_meal,"Chair Car (CC) without catering (opted out), DD-TNA (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",650.00,INR
-22226_DD_TNA_CC_with_meal,"Chair Car (CC) with catering, DD-TNA (official IR fare enquiry 28 Nov 2026, catering Rs141 included)",795.00,INR
-22226_DD_TNA_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DD-TNA (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1295.00,INR
-22226_DD_TNA_EC_with_meal,"Executive Chair Car (EC) with catering, DD-TNA (official IR fare enquiry 28 Nov 2026, catering Rs174 included)",1470.00,INR
-22226_DD_DR_CC_no_meal,"Chair Car (CC) without catering (opted out), DD-DR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",695.00,INR
-22226_DD_DR_CC_with_meal,"Chair Car (CC) with catering, DD-DR (official IR fare enquiry 28 Nov 2026, catering Rs141 included)",835.00,INR
-22226_DD_DR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DD-DR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1380.00,INR
-22226_DD_DR_EC_with_meal,"Executive Chair Car (EC) with catering, DD-DR (official IR fare enquiry 28 Nov 2026, catering Rs174 included)",1550.00,INR
-22226_DD_CSMT_CC_no_meal,"Chair Car (CC) without catering (opted out), DD-CSMT (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",710.00,INR
-22226_DD_CSMT_CC_with_meal,"Chair Car (CC) with catering, DD-CSMT (official IR fare enquiry 28 Nov 2026, catering Rs141 included)",855.00,INR
-22226_DD_CSMT_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DD-CSMT (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1410.00,INR
-22226_DD_CSMT_EC_with_meal,"Executive Chair Car (EC) with catering, DD-CSMT (official IR fare enquiry 28 Nov 2026, catering Rs174 included)",1585.00,INR
-22226_PUNE_KYN_CC_no_meal,"Chair Car (CC) without catering (opted out), PUNE-KYN (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",485.00,INR
-22226_PUNE_KYN_CC_with_meal,"Chair Car (CC) with catering, PUNE-KYN (official IR fare enquiry 28 Nov 2026, catering Rs141 included)",625.00,INR
-22226_PUNE_KYN_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), PUNE-KYN (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",955.00,INR
-22226_PUNE_KYN_EC_with_meal,"Executive Chair Car (EC) with catering, PUNE-KYN (official IR fare enquiry 28 Nov 2026, catering Rs174 included)",1130.00,INR
-22226_PUNE_TNA_CC_no_meal,"Chair Car (CC) without catering (opted out), PUNE-TNA (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",520.00,INR
-22226_PUNE_TNA_CC_with_meal,"Chair Car (CC) with catering, PUNE-TNA (official IR fare enquiry 28 Nov 2026, catering Rs141 included)",660.00,INR
-22226_PUNE_TNA_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), PUNE-TNA (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1025.00,INR
-22226_PUNE_TNA_EC_with_meal,"Executive Chair Car (EC) with catering, PUNE-TNA (official IR fare enquiry 28 Nov 2026, catering Rs174 included)",1200.00,INR
-22226_PUNE_DR_CC_no_meal,"Chair Car (CC) without catering (opted out), PUNE-DR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",565.00,INR
-22226_PUNE_DR_CC_with_meal,"Chair Car (CC) with catering, PUNE-DR (official IR fare enquiry 28 Nov 2026, catering Rs141 included)",705.00,INR
-22226_PUNE_DR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), PUNE-DR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1115.00,INR
-22226_PUNE_DR_EC_with_meal,"Executive Chair Car (EC) with catering, PUNE-DR (official IR fare enquiry 28 Nov 2026, catering Rs174 included)",1285.00,INR
-22226_PUNE_CSMT_CC_no_meal,"Chair Car (CC) without catering (opted out), PUNE-CSMT (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",580.00,INR
-22226_PUNE_CSMT_CC_with_meal,"Chair Car (CC) with catering, PUNE-CSMT (official IR fare enquiry 28 Nov 2026, catering Rs141 included)",720.00,INR
-22226_PUNE_CSMT_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), PUNE-CSMT (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1155.00,INR
-22226_PUNE_CSMT_EC_with_meal,"Executive Chair Car (EC) with catering, PUNE-CSMT (official IR fare enquiry 28 Nov 2026, catering Rs174 included)",1330.00,INR
-22223_CSMT_NK_CC_no_meal,"Chair Car (CC) without catering (opted out), CSMT-NK (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",570.00,INR
-22223_CSMT_NK_CC_with_meal,"Chair Car (CC) with catering, CSMT-NK (official IR fare enquiry 28 Nov 2026, catering Rs156 included)",730.00,INR
-22223_CSMT_NK_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), CSMT-NK (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1130.00,INR
-22223_CSMT_NK_EC_with_meal,"Executive Chair Car (EC) with catering, CSMT-NK (official IR fare enquiry 28 Nov 2026, catering Rs189 included)",1320.00,INR
-22223_CSMT_MMR_CC_no_meal,"Chair Car (CC) without catering (opted out), CSMT-MMR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",700.00,INR
-22223_CSMT_MMR_CC_with_meal,"Chair Car (CC) with catering, CSMT-MMR (official IR fare enquiry 28 Nov 2026, catering Rs156 included)",855.00,INR
-22223_CSMT_MMR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), CSMT-MMR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1395.00,INR
-22223_CSMT_MMR_EC_with_meal,"Executive Chair Car (EC) with catering, CSMT-MMR (official IR fare enquiry 28 Nov 2026, catering Rs189 included)",1585.00,INR
-22223_CSMT_SNSI_CC_no_meal,"Chair Car (CC) without catering (opted out), CSMT-SNSI (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",835.00,INR
-22223_CSMT_SNSI_CC_with_meal,"Chair Car (CC) with catering, CSMT-SNSI (official IR fare enquiry 28 Nov 2026, catering Rs156 included)",990.00,INR
-22223_CSMT_SNSI_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), CSMT-SNSI (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1665.00,INR
-22223_CSMT_SNSI_EC_with_meal,"Executive Chair Car (EC) with catering, CSMT-SNSI (official IR fare enquiry 28 Nov 2026, catering Rs189 included)",1855.00,INR
-22223_DR_NK_CC_no_meal,"Chair Car (CC) without catering (opted out), DR-NK (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",555.00,INR
-22223_DR_NK_CC_with_meal,"Chair Car (CC) with catering, DR-NK (official IR fare enquiry 28 Nov 2026, catering Rs156 included)",710.00,INR
-22223_DR_NK_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DR-NK (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1100.00,INR
-22223_DR_NK_EC_with_meal,"Executive Chair Car (EC) with catering, DR-NK (official IR fare enquiry 28 Nov 2026, catering Rs189 included)",1290.00,INR
-22223_DR_MMR_CC_no_meal,"Chair Car (CC) without catering (opted out), DR-MMR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",690.00,INR
-22223_DR_MMR_CC_with_meal,"Chair Car (CC) with catering, DR-MMR (official IR fare enquiry 28 Nov 2026, catering Rs156 included)",845.00,INR
-22223_DR_MMR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DR-MMR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1360.00,INR
-22223_DR_MMR_EC_with_meal,"Executive Chair Car (EC) with catering, DR-MMR (official IR fare enquiry 28 Nov 2026, catering Rs189 included)",1550.00,INR
-22223_DR_SNSI_CC_no_meal,"Chair Car (CC) without catering (opted out), DR-SNSI (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",825.00,INR
-22223_DR_SNSI_CC_with_meal,"Chair Car (CC) with catering, DR-SNSI (official IR fare enquiry 28 Nov 2026, catering Rs156 included)",980.00,INR
-22223_DR_SNSI_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DR-SNSI (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1630.00,INR
-22223_DR_SNSI_EC_with_meal,"Executive Chair Car (EC) with catering, DR-SNSI (official IR fare enquiry 28 Nov 2026, catering Rs189 included)",1820.00,INR
-22223_TNA_NK_CC_no_meal,"Chair Car (CC) without catering (opted out), TNA-NK (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",510.00,INR
-22223_TNA_NK_CC_with_meal,"Chair Car (CC) with catering, TNA-NK (official IR fare enquiry 28 Nov 2026, catering Rs156 included)",665.00,INR
-22223_TNA_NK_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), TNA-NK (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1005.00,INR
-22223_TNA_NK_EC_with_meal,"Executive Chair Car (EC) with catering, TNA-NK (official IR fare enquiry 28 Nov 2026, catering Rs189 included)",1195.00,INR
-22223_TNA_MMR_CC_no_meal,"Chair Car (CC) without catering (opted out), TNA-MMR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",645.00,INR
-22223_TNA_MMR_CC_with_meal,"Chair Car (CC) with catering, TNA-MMR (official IR fare enquiry 28 Nov 2026, catering Rs156 included)",800.00,INR
-22223_TNA_MMR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), TNA-MMR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1275.00,INR
-22223_TNA_MMR_EC_with_meal,"Executive Chair Car (EC) with catering, TNA-MMR (official IR fare enquiry 28 Nov 2026, catering Rs189 included)",1465.00,INR
-22223_TNA_SNSI_CC_no_meal,"Chair Car (CC) without catering (opted out), TNA-SNSI (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",770.00,INR
-22223_TNA_SNSI_CC_with_meal,"Chair Car (CC) with catering, TNA-SNSI (official IR fare enquiry 28 Nov 2026, catering Rs156 included)",925.00,INR
-22223_TNA_SNSI_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), TNA-SNSI (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1535.00,INR
-22223_TNA_SNSI_EC_with_meal,"Executive Chair Car (EC) with catering, TNA-SNSI (official IR fare enquiry 28 Nov 2026, catering Rs189 included)",1725.00,INR
-22223_KYN_NK_CC_no_meal,"Chair Car (CC) without catering (opted out), KYN-NK (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",475.00,INR
-22223_KYN_NK_CC_with_meal,"Chair Car (CC) with catering, KYN-NK (official IR fare enquiry 28 Nov 2026, catering Rs141 included)",615.00,INR
-22223_KYN_NK_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KYN-NK (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",940.00,INR
-22223_KYN_NK_EC_with_meal,"Executive Chair Car (EC) with catering, KYN-NK (official IR fare enquiry 28 Nov 2026, catering Rs174 included)",1115.00,INR
-22223_KYN_MMR_CC_no_meal,"Chair Car (CC) without catering (opted out), KYN-MMR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",605.00,INR
-22223_KYN_MMR_CC_with_meal,"Chair Car (CC) with catering, KYN-MMR (official IR fare enquiry 28 Nov 2026, catering Rs141 included)",750.00,INR
-22223_KYN_MMR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KYN-MMR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1205.00,INR
-22223_KYN_MMR_EC_with_meal,"Executive Chair Car (EC) with catering, KYN-MMR (official IR fare enquiry 28 Nov 2026, catering Rs174 included)",1380.00,INR
-22223_KYN_SNSI_CC_no_meal,"Chair Car (CC) without catering (opted out), KYN-SNSI (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",745.00,INR
-22223_KYN_SNSI_CC_with_meal,"Chair Car (CC) with catering, KYN-SNSI (official IR fare enquiry 28 Nov 2026, catering Rs141 included)",890.00,INR
-22223_KYN_SNSI_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KYN-SNSI (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1475.00,INR
-22223_KYN_SNSI_EC_with_meal,"Executive Chair Car (EC) with catering, KYN-SNSI (official IR fare enquiry 28 Nov 2026, catering Rs174 included)",1650.00,INR
-22223_NK_MMR_CC_no_meal,"Chair Car (CC) without catering (opted out), NK-MMR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",405.00,INR
-22223_NK_MMR_CC_with_meal,"Chair Car (CC) with catering, NK-MMR (official IR fare enquiry 28 Nov 2026, catering Rs34 included)",440.00,INR
-22223_NK_MMR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), NK-MMR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",800.00,INR
-22223_NK_MMR_EC_with_meal,"Executive Chair Car (EC) with catering, NK-MMR (official IR fare enquiry 28 Nov 2026, catering Rs34 included)",830.00,INR
-22223_NK_SNSI_CC_no_meal,"Chair Car (CC) without catering (opted out), NK-SNSI (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",520.00,INR
-22223_NK_SNSI_CC_with_meal,"Chair Car (CC) with catering, NK-SNSI (official IR fare enquiry 28 Nov 2026, catering Rs141 included)",660.00,INR
-22223_NK_SNSI_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), NK-SNSI (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1025.00,INR
-22223_NK_SNSI_EC_with_meal,"Executive Chair Car (EC) with catering, NK-SNSI (official IR fare enquiry 28 Nov 2026, catering Rs174 included)",1200.00,INR
-22223_MMR_SNSI_CC_no_meal,"Chair Car (CC) without catering (opted out), MMR-SNSI (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",410.00,INR
-22223_MMR_SNSI_CC_with_meal,"Chair Car (CC) with catering, MMR-SNSI (official IR fare enquiry 28 Nov 2026, catering Rs141 included)",550.00,INR
-22223_MMR_SNSI_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), MMR-SNSI (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",805.00,INR
-22223_MMR_SNSI_EC_with_meal,"Executive Chair Car (EC) with catering, MMR-SNSI (official IR fare enquiry 28 Nov 2026, catering Rs174 included)",975.00,INR
-22224_SNSI_MMR_CC_no_meal,"Chair Car (CC) without catering (opted out), SNSI-MMR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",410.00,INR
-22224_SNSI_MMR_CC_with_meal,"Chair Car (CC) with catering, SNSI-MMR (official IR fare enquiry 28 Nov 2026, catering Rs85 included)",495.00,INR
-22224_SNSI_MMR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SNSI-MMR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",805.00,INR
-22224_SNSI_MMR_EC_with_meal,"Executive Chair Car (EC) with catering, SNSI-MMR (official IR fare enquiry 28 Nov 2026, catering Rs124 included)",925.00,INR
-22224_SNSI_NK_CC_no_meal,"Chair Car (CC) without catering (opted out), SNSI-NK (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",520.00,INR
-22224_SNSI_NK_CC_with_meal,"Chair Car (CC) with catering, SNSI-NK (official IR fare enquiry 28 Nov 2026, catering Rs85 included)",605.00,INR
-22224_SNSI_NK_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SNSI-NK (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1025.00,INR
-22224_SNSI_NK_EC_with_meal,"Executive Chair Car (EC) with catering, SNSI-NK (official IR fare enquiry 28 Nov 2026, catering Rs124 included)",1150.00,INR
-22224_SNSI_KYN_CC_no_meal,"Chair Car (CC) without catering (opted out), SNSI-KYN (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",745.00,INR
-22224_SNSI_KYN_CC_with_meal,"Chair Car (CC) with catering, SNSI-KYN (official IR fare enquiry 28 Nov 2026, catering Rs307 included)",1055.00,INR
-22224_SNSI_KYN_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SNSI-KYN (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1475.00,INR
-22224_SNSI_KYN_EC_with_meal,"Executive Chair Car (EC) with catering, SNSI-KYN (official IR fare enquiry 28 Nov 2026, catering Rs368 included)",1845.00,INR
-22224_SNSI_TNA_CC_no_meal,"Chair Car (CC) without catering (opted out), SNSI-TNA (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",770.00,INR
-22224_SNSI_TNA_CC_with_meal,"Chair Car (CC) with catering, SNSI-TNA (official IR fare enquiry 28 Nov 2026, catering Rs307 included)",1075.00,INR
-22224_SNSI_TNA_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SNSI-TNA (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1535.00,INR
-22224_SNSI_TNA_EC_with_meal,"Executive Chair Car (EC) with catering, SNSI-TNA (official IR fare enquiry 28 Nov 2026, catering Rs368 included)",1900.00,INR
-22224_SNSI_DR_CC_no_meal,"Chair Car (CC) without catering (opted out), SNSI-DR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",825.00,INR
-22224_SNSI_DR_CC_with_meal,"Chair Car (CC) with catering, SNSI-DR (official IR fare enquiry 28 Nov 2026, catering Rs307 included)",1135.00,INR
-22224_SNSI_DR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SNSI-DR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1630.00,INR
-22224_SNSI_DR_EC_with_meal,"Executive Chair Car (EC) with catering, SNSI-DR (official IR fare enquiry 28 Nov 2026, catering Rs368 included)",2000.00,INR
-22224_SNSI_CSMT_CC_no_meal,"Chair Car (CC) without catering (opted out), SNSI-CSMT (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",835.00,INR
-22224_SNSI_CSMT_CC_with_meal,"Chair Car (CC) with catering, SNSI-CSMT (official IR fare enquiry 28 Nov 2026, catering Rs307 included)",1140.00,INR
-22224_SNSI_CSMT_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SNSI-CSMT (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1665.00,INR
-22224_SNSI_CSMT_EC_with_meal,"Executive Chair Car (EC) with catering, SNSI-CSMT (official IR fare enquiry 28 Nov 2026, catering Rs368 included)",2035.00,INR
-22224_MMR_NK_CC_no_meal,"Chair Car (CC) without catering (opted out), MMR-NK (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",405.00,INR
-22224_MMR_NK_CC_with_meal,"Chair Car (CC) with catering, MMR-NK (official IR fare enquiry 28 Nov 2026, catering Rs34 included)",440.00,INR
-22224_MMR_NK_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), MMR-NK (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",800.00,INR
-22224_MMR_NK_EC_with_meal,"Executive Chair Car (EC) with catering, MMR-NK (official IR fare enquiry 28 Nov 2026, catering Rs34 included)",830.00,INR
-22224_MMR_KYN_CC_no_meal,"Chair Car (CC) without catering (opted out), MMR-KYN (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",605.00,INR
-22224_MMR_KYN_CC_with_meal,"Chair Car (CC) with catering, MMR-KYN (official IR fare enquiry 28 Nov 2026, catering Rs241 included)",850.00,INR
-22224_MMR_KYN_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), MMR-KYN (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1205.00,INR
-22224_MMR_KYN_EC_with_meal,"Executive Chair Car (EC) with catering, MMR-KYN (official IR fare enquiry 28 Nov 2026, catering Rs263 included)",1465.00,INR
-22224_MMR_TNA_CC_no_meal,"Chair Car (CC) without catering (opted out), MMR-TNA (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",645.00,INR
-22224_MMR_TNA_CC_with_meal,"Chair Car (CC) with catering, MMR-TNA (official IR fare enquiry 28 Nov 2026, catering Rs241 included)",885.00,INR
-22224_MMR_TNA_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), MMR-TNA (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1275.00,INR
-22224_MMR_TNA_EC_with_meal,"Executive Chair Car (EC) with catering, MMR-TNA (official IR fare enquiry 28 Nov 2026, catering Rs263 included)",1535.00,INR
-22224_MMR_DR_CC_no_meal,"Chair Car (CC) without catering (opted out), MMR-DR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",690.00,INR
-22224_MMR_DR_CC_with_meal,"Chair Car (CC) with catering, MMR-DR (official IR fare enquiry 28 Nov 2026, catering Rs241 included)",930.00,INR
-22224_MMR_DR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), MMR-DR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1360.00,INR
-22224_MMR_DR_EC_with_meal,"Executive Chair Car (EC) with catering, MMR-DR (official IR fare enquiry 28 Nov 2026, catering Rs263 included)",1625.00,INR
-22224_MMR_CSMT_CC_no_meal,"Chair Car (CC) without catering (opted out), MMR-CSMT (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",700.00,INR
-22224_MMR_CSMT_CC_with_meal,"Chair Car (CC) with catering, MMR-CSMT (official IR fare enquiry 28 Nov 2026, catering Rs241 included)",940.00,INR
-22224_MMR_CSMT_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), MMR-CSMT (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1395.00,INR
-22224_MMR_CSMT_EC_with_meal,"Executive Chair Car (EC) with catering, MMR-CSMT (official IR fare enquiry 28 Nov 2026, catering Rs263 included)",1655.00,INR
-22224_NK_KYN_CC_no_meal,"Chair Car (CC) without catering (opted out), NK-KYN (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",475.00,INR
-22224_NK_KYN_CC_with_meal,"Chair Car (CC) with catering, NK-KYN (official IR fare enquiry 28 Nov 2026, catering Rs241 included)",715.00,INR
-22224_NK_KYN_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), NK-KYN (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",940.00,INR
-22224_NK_KYN_EC_with_meal,"Executive Chair Car (EC) with catering, NK-KYN (official IR fare enquiry 28 Nov 2026, catering Rs263 included)",1200.00,INR
-22224_NK_TNA_CC_no_meal,"Chair Car (CC) without catering (opted out), NK-TNA (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",510.00,INR
-22224_NK_TNA_CC_with_meal,"Chair Car (CC) with catering, NK-TNA (official IR fare enquiry 28 Nov 2026, catering Rs241 included)",750.00,INR
-22224_NK_TNA_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), NK-TNA (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1005.00,INR
-22224_NK_TNA_EC_with_meal,"Executive Chair Car (EC) with catering, NK-TNA (official IR fare enquiry 28 Nov 2026, catering Rs263 included)",1270.00,INR
-22224_NK_DR_CC_no_meal,"Chair Car (CC) without catering (opted out), NK-DR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",555.00,INR
-22224_NK_DR_CC_with_meal,"Chair Car (CC) with catering, NK-DR (official IR fare enquiry 28 Nov 2026, catering Rs241 included)",795.00,INR
-22224_NK_DR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), NK-DR (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1100.00,INR
-22224_NK_DR_EC_with_meal,"Executive Chair Car (EC) with catering, NK-DR (official IR fare enquiry 28 Nov 2026, catering Rs263 included)",1360.00,INR
-22224_NK_CSMT_CC_no_meal,"Chair Car (CC) without catering (opted out), NK-CSMT (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",570.00,INR
-22224_NK_CSMT_CC_with_meal,"Chair Car (CC) with catering, NK-CSMT (official IR fare enquiry 28 Nov 2026, catering Rs241 included)",815.00,INR
-22224_NK_CSMT_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), NK-CSMT (base fare and distance verified against IR fare enquiry 28 Nov 2026; opted-out total derived, rounded up to Rs5 (not directly observed))",1130.00,INR
-22224_NK_CSMT_EC_with_meal,"Executive Chair Car (EC) with catering, NK-CSMT (official IR fare enquiry 28 Nov 2026, catering Rs263 included)",1395.00,INR
-22301_HWH_NJP_CC_with_meal,"Chair Car (CC) with catering, HWH-NJP (provisional third-party record of IRCTC total, 2026-11-11; unverified)",1585.00,INR
-22301_HWH_NJP_EC_with_meal,"Executive Chair Car (EC) with catering, HWH-NJP (provisional third-party record of IRCTC total, 2026-11-11; unverified)",2845.00,INR
-22436_NDLS_BSB_CC_with_meal,"Chair Car (CC) with catering, NDLS-BSB (provisional third-party record of IRCTC total, 2026-11-11; unverified)",1835.00,INR
-22436_NDLS_BSB_EC_with_meal,"Executive Chair Car (EC) with catering, NDLS-BSB (provisional third-party record of IRCTC total, 2026-11-11; unverified)",3385.00,INR
+22225_CSMT_PUNE_CC,AC Chair Car (incl. catering),665.00,INR
+22225_CSMT_PUNE_EC,Executive Chair Car (incl. catering),1280.00,INR
+22225_CSMT_DD_CC,AC Chair Car (incl. catering),1020.00,INR
+22225_CSMT_DD_EC,Executive Chair Car (incl. catering),1780.00,INR
+22225_CSMT_KWV_CC,AC Chair Car (incl. catering),1190.00,INR
+22225_CSMT_KWV_EC,Executive Chair Car (incl. catering),2125.00,INR
+22225_CSMT_SUR_CC,AC Chair Car (incl. catering),1315.00,INR
+22225_CSMT_SUR_EC,Executive Chair Car (incl. catering),2380.00,INR
+22225_DR_PUNE_CC,AC Chair Car (incl. catering),650.00,INR
+22225_DR_PUNE_EC,Executive Chair Car (incl. catering),1235.00,INR
+22225_DR_DD_CC,AC Chair Car (incl. catering),1000.00,INR
+22225_DR_DD_EC,Executive Chair Car (incl. catering),1745.00,INR
+22225_DR_KWV_CC,AC Chair Car (incl. catering),1175.00,INR
+22225_DR_KWV_EC,Executive Chair Car (incl. catering),2090.00,INR
+22225_DR_SUR_CC,AC Chair Car (incl. catering),1300.00,INR
+22225_DR_SUR_EC,Executive Chair Car (incl. catering),2345.00,INR
+22225_TNA_PUNE_CC,AC Chair Car (incl. catering),605.00,INR
+22225_TNA_PUNE_EC,Executive Chair Car (incl. catering),1150.00,INR
+22225_TNA_DD_CC,AC Chair Car (incl. catering),960.00,INR
+22225_TNA_DD_EC,Executive Chair Car (incl. catering),1665.00,INR
+22225_TNA_KWV_CC,AC Chair Car (incl. catering),1140.00,INR
+22225_TNA_KWV_EC,Executive Chair Car (incl. catering),2035.00,INR
+22225_TNA_SUR_CC,AC Chair Car (incl. catering),1270.00,INR
+22225_TNA_SUR_EC,Executive Chair Car (incl. catering),2290.00,INR
+22225_KYN_PUNE_CC,AC Chair Car (incl. catering),570.00,INR
+22225_KYN_PUNE_EC,Executive Chair Car (incl. catering),1080.00,INR
+22225_KYN_DD_CC,AC Chair Car (incl. catering),920.00,INR
+22225_KYN_DD_EC,Executive Chair Car (incl. catering),1590.00,INR
+22225_KYN_KWV_CC,AC Chair Car (incl. catering),1115.00,INR
+22225_KYN_KWV_EC,Executive Chair Car (incl. catering),1970.00,INR
+22225_KYN_SUR_CC,AC Chair Car (incl. catering),1245.00,INR
+22225_KYN_SUR_EC,Executive Chair Car (incl. catering),2220.00,INR
+22225_PUNE_DD_CC,AC Chair Car (incl. catering),650.00,INR
+22225_PUNE_DD_EC,Executive Chair Car (incl. catering),1065.00,INR
+22225_PUNE_KWV_CC,AC Chair Car (incl. catering),805.00,INR
+22225_PUNE_KWV_EC,Executive Chair Car (incl. catering),1375.00,INR
+22225_PUNE_SUR_CC,AC Chair Car (incl. catering),940.00,INR
+22225_PUNE_SUR_EC,Executive Chair Car (incl. catering),1655.00,INR
+22225_DD_KWV_CC,AC Chair Car (incl. catering),680.00,INR
+22225_DD_KWV_EC,Executive Chair Car (incl. catering),1135.00,INR
+22225_DD_SUR_CC,AC Chair Car (incl. catering),815.00,INR
+22225_DD_SUR_EC,Executive Chair Car (incl. catering),1395.00,INR
+22225_KWV_SUR_CC,AC Chair Car (incl. catering),650.00,INR
+22225_KWV_SUR_EC,Executive Chair Car (incl. catering),1065.00,INR
+22226_SUR_KWV_CC,AC Chair Car (incl. catering),440.00,INR
+22226_SUR_KWV_EC,Executive Chair Car (incl. catering),835.00,INR
+22226_SUR_DD_CC,AC Chair Car (incl. catering),730.00,INR
+22226_SUR_DD_EC,Executive Chair Car (incl. catering),1320.00,INR
+22226_SUR_PUNE_CC,AC Chair Car (incl. catering),855.00,INR
+22226_SUR_PUNE_EC,Executive Chair Car (incl. catering),1585.00,INR
+22226_SUR_KYN_CC,AC Chair Car (incl. catering),1090.00,INR
+22226_SUR_KYN_EC,Executive Chair Car (incl. catering),2045.00,INR
+22226_SUR_TNA_CC,AC Chair Car (incl. catering),1120.00,INR
+22226_SUR_TNA_EC,Executive Chair Car (incl. catering),2110.00,INR
+22226_SUR_DR_CC,AC Chair Car (incl. catering),1150.00,INR
+22226_SUR_DR_EC,Executive Chair Car (incl. catering),2165.00,INR
+22226_SUR_CSMT_CC,AC Chair Car (incl. catering),1165.00,INR
+22226_SUR_CSMT_EC,Executive Chair Car (incl. catering),2205.00,INR
+22226_KWV_DD_CC,AC Chair Car (incl. catering),580.00,INR
+22226_KWV_DD_EC,Executive Chair Car (incl. catering),1045.00,INR
+22226_KWV_PUNE_CC,AC Chair Car (incl. catering),705.00,INR
+22226_KWV_PUNE_EC,Executive Chair Car (incl. catering),1285.00,INR
+22226_KWV_KYN_CC,AC Chair Car (incl. catering),950.00,INR
+22226_KWV_KYN_EC,Executive Chair Car (incl. catering),1775.00,INR
+22226_KWV_TNA_CC,AC Chair Car (incl. catering),975.00,INR
+22226_KWV_TNA_EC,Executive Chair Car (incl. catering),1840.00,INR
+22226_KWV_DR_CC,AC Chair Car (incl. catering),1010.00,INR
+22226_KWV_DR_EC,Executive Chair Car (incl. catering),1895.00,INR
+22226_KWV_CSMT_CC,AC Chair Car (incl. catering),1025.00,INR
+22226_KWV_CSMT_EC,Executive Chair Car (incl. catering),1935.00,INR
+22226_DD_PUNE_CC,AC Chair Car (incl. catering),550.00,INR
+22226_DD_PUNE_EC,Executive Chair Car (incl. catering),975.00,INR
+22226_DD_KYN_CC,AC Chair Car (incl. catering),755.00,INR
+22226_DD_KYN_EC,Executive Chair Car (incl. catering),1395.00,INR
+22226_DD_TNA_CC,AC Chair Car (incl. catering),795.00,INR
+22226_DD_TNA_EC,Executive Chair Car (incl. catering),1470.00,INR
+22226_DD_DR_CC,AC Chair Car (incl. catering),835.00,INR
+22226_DD_DR_EC,Executive Chair Car (incl. catering),1550.00,INR
+22226_DD_CSMT_CC,AC Chair Car (incl. catering),855.00,INR
+22226_DD_CSMT_EC,Executive Chair Car (incl. catering),1585.00,INR
+22226_PUNE_KYN_CC,AC Chair Car (incl. catering),625.00,INR
+22226_PUNE_KYN_EC,Executive Chair Car (incl. catering),1130.00,INR
+22226_PUNE_TNA_CC,AC Chair Car (incl. catering),660.00,INR
+22226_PUNE_TNA_EC,Executive Chair Car (incl. catering),1200.00,INR
+22226_PUNE_DR_CC,AC Chair Car (incl. catering),705.00,INR
+22226_PUNE_DR_EC,Executive Chair Car (incl. catering),1285.00,INR
+22226_PUNE_CSMT_CC,AC Chair Car (incl. catering),720.00,INR
+22226_PUNE_CSMT_EC,Executive Chair Car (incl. catering),1330.00,INR
+22223_CSMT_NK_CC,AC Chair Car (incl. catering),730.00,INR
+22223_CSMT_NK_EC,Executive Chair Car (incl. catering),1320.00,INR
+22223_CSMT_MMR_CC,AC Chair Car (incl. catering),855.00,INR
+22223_CSMT_MMR_EC,Executive Chair Car (incl. catering),1585.00,INR
+22223_CSMT_SNSI_CC,AC Chair Car (incl. catering),990.00,INR
+22223_CSMT_SNSI_EC,Executive Chair Car (incl. catering),1855.00,INR
+22223_DR_NK_CC,AC Chair Car (incl. catering),710.00,INR
+22223_DR_NK_EC,Executive Chair Car (incl. catering),1290.00,INR
+22223_DR_MMR_CC,AC Chair Car (incl. catering),845.00,INR
+22223_DR_MMR_EC,Executive Chair Car (incl. catering),1550.00,INR
+22223_DR_SNSI_CC,AC Chair Car (incl. catering),980.00,INR
+22223_DR_SNSI_EC,Executive Chair Car (incl. catering),1820.00,INR
+22223_TNA_NK_CC,AC Chair Car (incl. catering),665.00,INR
+22223_TNA_NK_EC,Executive Chair Car (incl. catering),1195.00,INR
+22223_TNA_MMR_CC,AC Chair Car (incl. catering),800.00,INR
+22223_TNA_MMR_EC,Executive Chair Car (incl. catering),1465.00,INR
+22223_TNA_SNSI_CC,AC Chair Car (incl. catering),925.00,INR
+22223_TNA_SNSI_EC,Executive Chair Car (incl. catering),1725.00,INR
+22223_KYN_NK_CC,AC Chair Car (incl. catering),615.00,INR
+22223_KYN_NK_EC,Executive Chair Car (incl. catering),1115.00,INR
+22223_KYN_MMR_CC,AC Chair Car (incl. catering),750.00,INR
+22223_KYN_MMR_EC,Executive Chair Car (incl. catering),1380.00,INR
+22223_KYN_SNSI_CC,AC Chair Car (incl. catering),890.00,INR
+22223_KYN_SNSI_EC,Executive Chair Car (incl. catering),1650.00,INR
+22223_NK_MMR_CC,AC Chair Car (incl. catering),440.00,INR
+22223_NK_MMR_EC,Executive Chair Car (incl. catering),830.00,INR
+22223_NK_SNSI_CC,AC Chair Car (incl. catering),660.00,INR
+22223_NK_SNSI_EC,Executive Chair Car (incl. catering),1200.00,INR
+22223_MMR_SNSI_CC,AC Chair Car (incl. catering),550.00,INR
+22223_MMR_SNSI_EC,Executive Chair Car (incl. catering),975.00,INR
+22224_SNSI_MMR_CC,AC Chair Car (incl. catering),495.00,INR
+22224_SNSI_MMR_EC,Executive Chair Car (incl. catering),925.00,INR
+22224_SNSI_NK_CC,AC Chair Car (incl. catering),605.00,INR
+22224_SNSI_NK_EC,Executive Chair Car (incl. catering),1150.00,INR
+22224_SNSI_KYN_CC,AC Chair Car (incl. catering),1055.00,INR
+22224_SNSI_KYN_EC,Executive Chair Car (incl. catering),1845.00,INR
+22224_SNSI_TNA_CC,AC Chair Car (incl. catering),1075.00,INR
+22224_SNSI_TNA_EC,Executive Chair Car (incl. catering),1900.00,INR
+22224_SNSI_DR_CC,AC Chair Car (incl. catering),1135.00,INR
+22224_SNSI_DR_EC,Executive Chair Car (incl. catering),2000.00,INR
+22224_SNSI_CSMT_CC,AC Chair Car (incl. catering),1140.00,INR
+22224_SNSI_CSMT_EC,Executive Chair Car (incl. catering),2035.00,INR
+22224_MMR_NK_CC,AC Chair Car (incl. catering),440.00,INR
+22224_MMR_NK_EC,Executive Chair Car (incl. catering),830.00,INR
+22224_MMR_KYN_CC,AC Chair Car (incl. catering),850.00,INR
+22224_MMR_KYN_EC,Executive Chair Car (incl. catering),1465.00,INR
+22224_MMR_TNA_CC,AC Chair Car (incl. catering),885.00,INR
+22224_MMR_TNA_EC,Executive Chair Car (incl. catering),1535.00,INR
+22224_MMR_DR_CC,AC Chair Car (incl. catering),930.00,INR
+22224_MMR_DR_EC,Executive Chair Car (incl. catering),1625.00,INR
+22224_MMR_CSMT_CC,AC Chair Car (incl. catering),940.00,INR
+22224_MMR_CSMT_EC,Executive Chair Car (incl. catering),1655.00,INR
+22224_NK_KYN_CC,AC Chair Car (incl. catering),715.00,INR
+22224_NK_KYN_EC,Executive Chair Car (incl. catering),1200.00,INR
+22224_NK_TNA_CC,AC Chair Car (incl. catering),750.00,INR
+22224_NK_TNA_EC,Executive Chair Car (incl. catering),1270.00,INR
+22224_NK_DR_CC,AC Chair Car (incl. catering),795.00,INR
+22224_NK_DR_EC,Executive Chair Car (incl. catering),1360.00,INR
+22224_NK_CSMT_CC,AC Chair Car (incl. catering),815.00,INR
+22224_NK_CSMT_EC,Executive Chair Car (incl. catering),1395.00,INR

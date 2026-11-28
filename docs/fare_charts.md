@@ -2,10 +2,10 @@
 
 > **UNOFFICIAL.** Always confirm fares on IRCTC / the official fare enquiry before buying a ticket. Fares are for adults, General quota, as shown by the Indian Railways fare enquiry for a journey on 29 Nov 2026 (observed 28 Nov 2026 by the project owner). Rates can change.
 
-**How to read these tables.** Rows are the boarding station and columns the destination, in the train's stop order. Each cell is `A / B` in rupees: **A** = ticket **without catering** (opted out), **B** = ticket **with catering** (the total the enquiry showed). `n/s` = **not sold**: no ticket is sold between `CSMT`, `DR`, `TNA` and `KYN` (same Mumbai suburban area). `–` = the train does not run that way.
+**How to read these tables.** Rows are the boarding station and columns the destination, in the train's stop order. Each cell is `A / B` in rupees: **A** = indicative ticket **without catering** (opted out; not in the GTFS), **B** = ticket **with catering** (the total the enquiry showed). `n/s` = **not sold**: no ticket is sold between `CSMT`, `DR`, `TNA` and `KYN` (same Mumbai suburban area). `–` = the train does not run that way.
 
 - **B is an official observed total** for every pair in these tables.
-- **A is computed**, not observed. The model reproduces all 148 observed fares exactly: table base + reservation + superfast, GST = ceil(5%), and the total rounded up to the next ₹5 (catering included in the rounding for B). A applies the same rounding without catering, which is an **assumption**: no opted-out fare has been observed.
+- **A is INDICATIVE ONLY and is NOT in the GTFS feed** (the feed carries only the official with-catering fares, B). A is computed, not observed; no opted-out price is published. The model reproduces all 148 observed fares exactly: table base + reservation + superfast, GST = ceil(5%), and the total rounded up to the next ₹5 (catering included in the rounding for B). A applies the same rounding without catering, which is an **assumption**: no opted-out fare has been observed. Catering opt-out exists at booking, so the real opted-out price may differ.
 - Catering differs by direction and segment, so the difference B − A is not constant.
 - Machine-readable copies are in `data/fares/charts/` (one CSV per train, class and kind). Method and data: [`data/fares/fare_check.md`](../data/fares/fare_check.md), [`data/fares/official_observed.csv`](../data/fares/official_observed.csv).
 
@@ -13,7 +13,7 @@
 
 Stations: `CSMT` Mumbai CSMT; `DR` Dadar Central; `TNA` Thane; `KYN` Kalyan Junction; `PUNE` Pune Junction; `DD` Daund Junction; `KWV` Kurduvadi Junction; `SUR` Solapur
 
-### 22225 Chair Car (`CC`): without catering / with catering, ₹
+### 22225 Chair Car (`CC`): indicative without catering (not in GTFS) / official with catering, ₹
 
 | from \ to | `CSMT` | `DR` | `TNA` | `KYN` | `PUNE` | `DD` | `KWV` | `SUR` |
 |---|---|---|---|---|---|---|---|---|
@@ -26,7 +26,7 @@ Stations: `CSMT` Mumbai CSMT; `DR` Dadar Central; `TNA` Thane; `KYN` Kalyan Junc
 | `KWV` | – | – | – | – | – | – | – | 405 / 650 |
 | `SUR` | – | – | – | – | – | – | – | – |
 
-### 22225 Executive Chair Car (`EC`): without catering / with catering, ₹
+### 22225 Executive Chair Car (`EC`): indicative without catering (not in GTFS) / official with catering, ₹
 
 | from \ to | `CSMT` | `DR` | `TNA` | `KYN` | `PUNE` | `DD` | `KWV` | `SUR` |
 |---|---|---|---|---|---|---|---|---|
@@ -56,7 +56,7 @@ Stations: `CSMT` Mumbai CSMT; `DR` Dadar Central; `TNA` Thane; `KYN` Kalyan Junc
 
 Stations: `SUR` Solapur; `KWV` Kurduvadi Junction; `DD` Daund Junction; `PUNE` Pune Junction; `KYN` Kalyan Junction; `TNA` Thane; `DR` Dadar Central; `CSMT` Mumbai CSMT
 
-### 22226 Chair Car (`CC`): without catering / with catering, ₹
+### 22226 Chair Car (`CC`): indicative without catering (not in GTFS) / official with catering, ₹
 
 | from \ to | `SUR` | `KWV` | `DD` | `PUNE` | `KYN` | `TNA` | `DR` | `CSMT` |
 |---|---|---|---|---|---|---|---|---|
@@ -69,7 +69,7 @@ Stations: `SUR` Solapur; `KWV` Kurduvadi Junction; `DD` Daund Junction; `PUNE` P
 | `DR` | – | – | – | – | – | – | – | n/s |
 | `CSMT` | – | – | – | – | – | – | – | – |
 
-### 22226 Executive Chair Car (`EC`): without catering / with catering, ₹
+### 22226 Executive Chair Car (`EC`): indicative without catering (not in GTFS) / official with catering, ₹
 
 | from \ to | `SUR` | `KWV` | `DD` | `PUNE` | `KYN` | `TNA` | `DR` | `CSMT` |
 |---|---|---|---|---|---|---|---|---|
@@ -99,7 +99,7 @@ Stations: `SUR` Solapur; `KWV` Kurduvadi Junction; `DD` Daund Junction; `PUNE` P
 
 Stations: `CSMT` Mumbai CSMT; `DR` Dadar Central; `TNA` Thane; `KYN` Kalyan Junction; `NK` Nashik Road; `MMR` Manmad Junction; `SNSI` Sainagar Shirdi
 
-### 22223 Chair Car (`CC`): without catering / with catering, ₹
+### 22223 Chair Car (`CC`): indicative without catering (not in GTFS) / official with catering, ₹
 
 | from \ to | `CSMT` | `DR` | `TNA` | `KYN` | `NK` | `MMR` | `SNSI` |
 |---|---|---|---|---|---|---|---|
@@ -111,7 +111,7 @@ Stations: `CSMT` Mumbai CSMT; `DR` Dadar Central; `TNA` Thane; `KYN` Kalyan Junc
 | `MMR` | – | – | – | – | – | – | 410 / 550 |
 | `SNSI` | – | – | – | – | – | – | – |
 
-### 22223 Executive Chair Car (`EC`): without catering / with catering, ₹
+### 22223 Executive Chair Car (`EC`): indicative without catering (not in GTFS) / official with catering, ₹
 
 | from \ to | `CSMT` | `DR` | `TNA` | `KYN` | `NK` | `MMR` | `SNSI` |
 |---|---|---|---|---|---|---|---|
@@ -139,7 +139,7 @@ Stations: `CSMT` Mumbai CSMT; `DR` Dadar Central; `TNA` Thane; `KYN` Kalyan Junc
 
 Stations: `SNSI` Sainagar Shirdi; `MMR` Manmad Junction; `NK` Nashik Road; `KYN` Kalyan Junction; `TNA` Thane; `DR` Dadar Central; `CSMT` Mumbai CSMT
 
-### 22224 Chair Car (`CC`): without catering / with catering, ₹
+### 22224 Chair Car (`CC`): indicative without catering (not in GTFS) / official with catering, ₹
 
 | from \ to | `SNSI` | `MMR` | `NK` | `KYN` | `TNA` | `DR` | `CSMT` |
 |---|---|---|---|---|---|---|---|
@@ -151,7 +151,7 @@ Stations: `SNSI` Sainagar Shirdi; `MMR` Manmad Junction; `NK` Nashik Road; `KYN`
 | `DR` | – | – | – | – | – | – | n/s |
 | `CSMT` | – | – | – | – | – | – | – |
 
-### 22224 Executive Chair Car (`EC`): without catering / with catering, ₹
+### 22224 Executive Chair Car (`EC`): indicative without catering (not in GTFS) / official with catering, ₹
 
 | from \ to | `SNSI` | `MMR` | `NK` | `KYN` | `TNA` | `DR` | `CSMT` |
 |---|---|---|---|---|---|---|---|
