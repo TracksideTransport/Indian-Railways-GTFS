@@ -1,131 +1,125 @@
 fare_product_id,fare_product_name,amount,currency
-22301_HWH_NJP_CC_no_meal,"Chair Car (CC) without catering (opted out), HWH-NJP (computed from Railway Board table w.e.f. 26.12.2025; distance from IRCTC sample)",1207.00,INR
-22301_HWH_NJP_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), HWH-NJP (computed from Railway Board table w.e.f. 26.12.2025; distance from IRCTC sample)",2412.00,INR
-22302_NJP_HWH_CC_no_meal,"Chair Car (CC) without catering (opted out), NJP-HWH (computed from Railway Board table w.e.f. 26.12.2025; distance mirrored from IRCTC sample)",1207.00,INR
-22302_NJP_HWH_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), NJP-HWH (computed from Railway Board table w.e.f. 26.12.2025; distance mirrored from IRCTC sample)",2412.00,INR
-22435_BSB_NDLS_CC_no_meal,"Chair Car (CC) without catering (opted out), BSB-NDLS (computed from Railway Board table w.e.f. 26.12.2025; distance mirrored from IRCTC sample)",1472.00,INR
-22435_BSB_NDLS_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), BSB-NDLS (computed from Railway Board table w.e.f. 26.12.2025; distance mirrored from IRCTC sample)",2966.00,INR
-22436_NDLS_BSB_CC_no_meal,"Chair Car (CC) without catering (opted out), NDLS-BSB (computed from Railway Board table w.e.f. 26.12.2025; distance from IRCTC sample)",1472.00,INR
-22436_NDLS_BSB_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), NDLS-BSB (computed from Railway Board table w.e.f. 26.12.2025; distance from IRCTC sample)",2966.00,INR
-22225_CSMT_DR_CC_no_meal,"Chair Car (CC) without catering (opted out), CSMT-DR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",345.00,INR
-22225_CSMT_DR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), CSMT-DR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",671.00,INR
-22225_CSMT_TNA_CC_no_meal,"Chair Car (CC) without catering (opted out), CSMT-TNA (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",345.00,INR
-22225_CSMT_TNA_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), CSMT-TNA (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",671.00,INR
-22225_CSMT_KYN_CC_no_meal,"Chair Car (CC) without catering (opted out), CSMT-KYN (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",397.00,INR
-22225_CSMT_KYN_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), CSMT-KYN (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",780.00,INR
-22225_CSMT_PUNE_CC_no_meal,"Chair Car (CC) without catering (opted out), CSMT-PUNE (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",579.00,INR
-22225_CSMT_PUNE_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), CSMT-PUNE (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1152.00,INR
-22225_CSMT_DD_CC_no_meal,"Chair Car (CC) without catering (opted out), CSMT-DD (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",710.00,INR
-22225_CSMT_DD_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), CSMT-DD (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1409.00,INR
-22225_CSMT_KWV_CC_no_meal,"Chair Car (CC) without catering (opted out), CSMT-KWV (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",882.00,INR
-22225_CSMT_KWV_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), CSMT-KWV (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1757.00,INR
-22225_CSMT_SUR_CC_no_meal,"Chair Car (CC) without catering (opted out), CSMT-SUR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1008.00,INR
-22225_CSMT_SUR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), CSMT-SUR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",2012.00,INR
-22225_DR_TNA_CC_no_meal,"Chair Car (CC) without catering (opted out), DR-TNA (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",345.00,INR
-22225_DR_TNA_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DR-TNA (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",671.00,INR
-22225_DR_KYN_CC_no_meal,"Chair Car (CC) without catering (opted out), DR-KYN (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",345.00,INR
-22225_DR_KYN_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DR-KYN (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",671.00,INR
-22225_DR_PUNE_CC_no_meal,"Chair Car (CC) without catering (opted out), DR-PUNE (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",561.00,INR
-22225_DR_PUNE_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DR-PUNE (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1111.00,INR
-22225_DR_DD_CC_no_meal,"Chair Car (CC) without catering (opted out), DR-DD (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",692.00,INR
-22225_DR_DD_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DR-DD (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1376.00,INR
-22225_DR_KWV_CC_no_meal,"Chair Car (CC) without catering (opted out), DR-KWV (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",868.00,INR
-22225_DR_KWV_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DR-KWV (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1721.00,INR
-22225_DR_SUR_CC_no_meal,"Chair Car (CC) without catering (opted out), DR-SUR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",991.00,INR
-22225_DR_SUR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DR-SUR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1973.00,INR
-22225_TNA_KYN_CC_no_meal,"Chair Car (CC) without catering (opted out), TNA-KYN (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",345.00,INR
-22225_TNA_KYN_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), TNA-KYN (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",671.00,INR
-22225_TNA_PUNE_CC_no_meal,"Chair Car (CC) without catering (opted out), TNA-PUNE (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",516.00,INR
-22225_TNA_PUNE_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), TNA-PUNE (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1022.00,INR
-22225_TNA_DD_CC_no_meal,"Chair Car (CC) without catering (opted out), TNA-DD (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",650.00,INR
-22225_TNA_DD_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), TNA-DD (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1293.00,INR
-22225_TNA_KWV_CC_no_meal,"Chair Car (CC) without catering (opted out), TNA-KWV (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",833.00,INR
-22225_TNA_KWV_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), TNA-KWV (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1663.00,INR
-22225_TNA_SUR_CC_no_meal,"Chair Car (CC) without catering (opted out), TNA-SUR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",960.00,INR
-22225_TNA_SUR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), TNA-SUR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1919.00,INR
-22225_KYN_PUNE_CC_no_meal,"Chair Car (CC) without catering (opted out), KYN-PUNE (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",482.00,INR
-22225_KYN_PUNE_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KYN-PUNE (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",955.00,INR
-22225_KYN_DD_CC_no_meal,"Chair Car (CC) without catering (opted out), KYN-DD (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",613.00,INR
-22225_KYN_DD_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KYN-DD (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1220.00,INR
-22225_KYN_KWV_CC_no_meal,"Chair Car (CC) without catering (opted out), KYN-KWV (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",807.00,INR
-22225_KYN_KWV_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KYN-KWV (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1598.00,INR
-22225_KYN_SUR_CC_no_meal,"Chair Car (CC) without catering (opted out), KYN-SUR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",934.00,INR
-22225_KYN_SUR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KYN-SUR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1852.00,INR
-22225_PUNE_DD_CC_no_meal,"Chair Car (CC) without catering (opted out), PUNE-DD (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",405.00,INR
-22225_PUNE_DD_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), PUNE-DD (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",800.00,INR
-22225_PUNE_KWV_CC_no_meal,"Chair Car (CC) without catering (opted out), PUNE-KWV (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",561.00,INR
-22225_PUNE_KWV_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), PUNE-KWV (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1111.00,INR
-22225_PUNE_SUR_CC_no_meal,"Chair Car (CC) without catering (opted out), PUNE-SUR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",699.00,INR
-22225_PUNE_SUR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), PUNE-SUR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1392.00,INR
-22225_DD_KWV_CC_no_meal,"Chair Car (CC) without catering (opted out), DD-KWV (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",436.00,INR
-22225_DD_KWV_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DD-KWV (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",869.00,INR
-22225_DD_SUR_CC_no_meal,"Chair Car (CC) without catering (opted out), DD-SUR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",570.00,INR
-22225_DD_SUR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DD-SUR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1130.00,INR
-22225_KWV_SUR_CC_no_meal,"Chair Car (CC) without catering (opted out), KWV-SUR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",405.00,INR
-22225_KWV_SUR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KWV-SUR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",800.00,INR
-22226_SUR_KWV_CC_no_meal,"Chair Car (CC) without catering (opted out), SUR-KWV (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",405.00,INR
-22226_SUR_KWV_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SUR-KWV (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",800.00,INR
-22226_SUR_DD_CC_no_meal,"Chair Car (CC) without catering (opted out), SUR-DD (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",570.00,INR
-22226_SUR_DD_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SUR-DD (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1130.00,INR
-22226_SUR_PUNE_CC_no_meal,"Chair Car (CC) without catering (opted out), SUR-PUNE (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",699.00,INR
-22226_SUR_PUNE_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SUR-PUNE (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1392.00,INR
-22226_SUR_KYN_CC_no_meal,"Chair Car (CC) without catering (opted out), SUR-KYN (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",934.00,INR
-22226_SUR_KYN_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SUR-KYN (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1852.00,INR
-22226_SUR_TNA_CC_no_meal,"Chair Car (CC) without catering (opted out), SUR-TNA (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",960.00,INR
-22226_SUR_TNA_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SUR-TNA (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1919.00,INR
-22226_SUR_DR_CC_no_meal,"Chair Car (CC) without catering (opted out), SUR-DR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",991.00,INR
-22226_SUR_DR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SUR-DR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1973.00,INR
-22226_SUR_CSMT_CC_no_meal,"Chair Car (CC) without catering (opted out), SUR-CSMT (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1008.00,INR
-22226_SUR_CSMT_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SUR-CSMT (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",2012.00,INR
-22226_KWV_DD_CC_no_meal,"Chair Car (CC) without catering (opted out), KWV-DD (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",436.00,INR
-22226_KWV_DD_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KWV-DD (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",869.00,INR
-22226_KWV_PUNE_CC_no_meal,"Chair Car (CC) without catering (opted out), KWV-PUNE (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",561.00,INR
-22226_KWV_PUNE_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KWV-PUNE (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1111.00,INR
-22226_KWV_KYN_CC_no_meal,"Chair Car (CC) without catering (opted out), KWV-KYN (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",807.00,INR
-22226_KWV_KYN_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KWV-KYN (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1598.00,INR
-22226_KWV_TNA_CC_no_meal,"Chair Car (CC) without catering (opted out), KWV-TNA (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",833.00,INR
-22226_KWV_TNA_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KWV-TNA (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1663.00,INR
-22226_KWV_DR_CC_no_meal,"Chair Car (CC) without catering (opted out), KWV-DR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",868.00,INR
-22226_KWV_DR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KWV-DR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1721.00,INR
-22226_KWV_CSMT_CC_no_meal,"Chair Car (CC) without catering (opted out), KWV-CSMT (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",882.00,INR
-22226_KWV_CSMT_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KWV-CSMT (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1757.00,INR
-22226_DD_PUNE_CC_no_meal,"Chair Car (CC) without catering (opted out), DD-PUNE (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",405.00,INR
-22226_DD_PUNE_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DD-PUNE (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",800.00,INR
-22226_DD_KYN_CC_no_meal,"Chair Car (CC) without catering (opted out), DD-KYN (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",613.00,INR
-22226_DD_KYN_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DD-KYN (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1220.00,INR
-22226_DD_TNA_CC_no_meal,"Chair Car (CC) without catering (opted out), DD-TNA (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",650.00,INR
-22226_DD_TNA_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DD-TNA (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1293.00,INR
-22226_DD_DR_CC_no_meal,"Chair Car (CC) without catering (opted out), DD-DR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",692.00,INR
-22226_DD_DR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DD-DR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1376.00,INR
-22226_DD_CSMT_CC_no_meal,"Chair Car (CC) without catering (opted out), DD-CSMT (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",710.00,INR
-22226_DD_CSMT_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DD-CSMT (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1409.00,INR
-22226_PUNE_KYN_CC_no_meal,"Chair Car (CC) without catering (opted out), PUNE-KYN (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",482.00,INR
-22226_PUNE_KYN_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), PUNE-KYN (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",955.00,INR
-22226_PUNE_TNA_CC_no_meal,"Chair Car (CC) without catering (opted out), PUNE-TNA (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",516.00,INR
-22226_PUNE_TNA_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), PUNE-TNA (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1022.00,INR
-22226_PUNE_DR_CC_no_meal,"Chair Car (CC) without catering (opted out), PUNE-DR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",561.00,INR
-22226_PUNE_DR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), PUNE-DR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1111.00,INR
-22226_PUNE_CSMT_CC_no_meal,"Chair Car (CC) without catering (opted out), PUNE-CSMT (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",579.00,INR
-22226_PUNE_CSMT_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), PUNE-CSMT (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",1152.00,INR
-22226_KYN_TNA_CC_no_meal,"Chair Car (CC) without catering (opted out), KYN-TNA (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",345.00,INR
-22226_KYN_TNA_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KYN-TNA (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",671.00,INR
-22226_KYN_DR_CC_no_meal,"Chair Car (CC) without catering (opted out), KYN-DR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",345.00,INR
-22226_KYN_DR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KYN-DR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",671.00,INR
-22226_KYN_CSMT_CC_no_meal,"Chair Car (CC) without catering (opted out), KYN-CSMT (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",397.00,INR
-22226_KYN_CSMT_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KYN-CSMT (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",780.00,INR
-22226_TNA_DR_CC_no_meal,"Chair Car (CC) without catering (opted out), TNA-DR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",345.00,INR
-22226_TNA_DR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), TNA-DR (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",671.00,INR
-22226_TNA_CSMT_CC_no_meal,"Chair Car (CC) without catering (opted out), TNA-CSMT (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",345.00,INR
-22226_TNA_CSMT_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), TNA-CSMT (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",671.00,INR
-22226_DR_CSMT_CC_no_meal,"Chair Car (CC) without catering (opted out), DR-CSMT (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",345.00,INR
-22226_DR_CSMT_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DR-CSMT (computed from Railway Board table w.e.f. 26.12.2025; distance from timetable km)",671.00,INR
-22301_HWH_NJP_CC_with_meal,"Chair Car (CC) with catering, HWH-NJP (provisional IRCTC total observed 2026-11-11)",1585.00,INR
-22301_HWH_NJP_EC_with_meal,"Executive Chair Car (EC) with catering, HWH-NJP (provisional IRCTC total observed 2026-11-11)",2845.00,INR
-22436_NDLS_BSB_CC_with_meal,"Chair Car (CC) with catering, NDLS-BSB (provisional IRCTC total observed 2026-11-11)",1835.00,INR
-22436_NDLS_BSB_EC_with_meal,"Executive Chair Car (EC) with catering, NDLS-BSB (provisional IRCTC total observed 2026-11-11)",3385.00,INR
-22225_CSMT_SUR_CC_with_meal,"Chair Car (CC) with catering, CSMT-SUR (provisional IRCTC total observed 2026-11-12)",1315.00,INR
-22225_CSMT_SUR_EC_with_meal,"Executive Chair Car (EC) with catering, CSMT-SUR (provisional IRCTC total observed 2026-11-12)",2380.00,INR
-22226_SUR_CSMT_CC_with_meal,"Chair Car (CC) with catering, SUR-CSMT (provisional IRCTC total observed 2026-11-12)",1165.00,INR
-22226_SUR_CSMT_EC_with_meal,"Executive Chair Car (EC) with catering, SUR-CSMT (provisional IRCTC total observed 2026-11-12)",2205.00,INR
-22225_CSMT_PUNE_CC_with_meal,"Chair Car (CC) with catering, CSMT-PUNE (provisional IRCTC total observed 2026-11-12)",665.00,INR
-22225_CSMT_PUNE_EC_with_meal,"Executive Chair Car (EC) with catering, CSMT-PUNE (provisional IRCTC total observed 2026-11-12)",1280.00,INR
+22301_HWH_NJP_CC_no_meal,"Chair Car (CC) without catering (opted out), HWH-NJP (ESTIMATE, not observed: distance from IRCTC sample, base from scan_table)",1207.00,INR
+22301_HWH_NJP_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), HWH-NJP (ESTIMATE, not observed: distance from IRCTC sample, base from scan_table)",2412.00,INR
+22302_NJP_HWH_CC_no_meal,"Chair Car (CC) without catering (opted out), NJP-HWH (ESTIMATE, not observed: distance mirrored from IRCTC sample, base from scan_table)",1207.00,INR
+22302_NJP_HWH_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), NJP-HWH (ESTIMATE, not observed: distance mirrored from IRCTC sample, base from scan_table)",2412.00,INR
+22435_BSB_NDLS_CC_no_meal,"Chair Car (CC) without catering (opted out), BSB-NDLS (ESTIMATE, not observed: distance mirrored from IRCTC sample, base from scan_table)",1471.00,INR
+22435_BSB_NDLS_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), BSB-NDLS (ESTIMATE, not observed: distance mirrored from IRCTC sample, base from scan_table)",2966.00,INR
+22436_NDLS_BSB_CC_no_meal,"Chair Car (CC) without catering (opted out), NDLS-BSB (ESTIMATE, not observed: distance from IRCTC sample, base from scan_table)",1471.00,INR
+22436_NDLS_BSB_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), NDLS-BSB (ESTIMATE, not observed: distance from IRCTC sample, base from scan_table)",2966.00,INR
+22225_CSMT_PUNE_CC_no_meal,"Chair Car (CC) without catering (opted out), CSMT-PUNE (verified against IR fare enquiry 28 Nov 2026)",580.00,INR
+22225_CSMT_PUNE_CC_with_meal,"Chair Car (CC) with catering, CSMT-PUNE (official IR fare enquiry 28 Nov 2026, catering Rs85 included)",665.00,INR
+22225_CSMT_PUNE_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), CSMT-PUNE (verified against IR fare enquiry 28 Nov 2026)",1156.00,INR
+22225_CSMT_PUNE_EC_with_meal,"Executive Chair Car (EC) with catering, CSMT-PUNE (official IR fare enquiry 28 Nov 2026, catering Rs124 included)",1280.00,INR
+22225_CSMT_DD_CC_no_meal,"Chair Car (CC) without catering (opted out), CSMT-DD (verified against IR fare enquiry 28 Nov 2026)",713.00,INR
+22225_CSMT_DD_CC_with_meal,"Chair Car (CC) with catering, CSMT-DD (official IR fare enquiry 28 Nov 2026, catering Rs307 included)",1020.00,INR
+22225_CSMT_DD_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), CSMT-DD (verified against IR fare enquiry 28 Nov 2026)",1412.00,INR
+22225_CSMT_DD_EC_with_meal,"Executive Chair Car (EC) with catering, CSMT-DD (official IR fare enquiry 28 Nov 2026, catering Rs368 included)",1780.00,INR
+22225_CSMT_KWV_CC_no_meal,"Chair Car (CC) without catering (opted out), CSMT-KWV (verified against IR fare enquiry 28 Nov 2026)",883.00,INR
+22225_CSMT_KWV_CC_with_meal,"Chair Car (CC) with catering, CSMT-KWV (official IR fare enquiry 28 Nov 2026, catering Rs307 included)",1190.00,INR
+22225_CSMT_KWV_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), CSMT-KWV (verified against IR fare enquiry 28 Nov 2026)",1757.00,INR
+22225_CSMT_KWV_EC_with_meal,"Executive Chair Car (EC) with catering, CSMT-KWV (official IR fare enquiry 28 Nov 2026, catering Rs368 included)",2125.00,INR
+22225_CSMT_SUR_CC_no_meal,"Chair Car (CC) without catering (opted out), CSMT-SUR (verified against IR fare enquiry 28 Nov 2026)",1008.00,INR
+22225_CSMT_SUR_CC_with_meal,"Chair Car (CC) with catering, CSMT-SUR (official IR fare enquiry 28 Nov 2026, catering Rs307 included)",1315.00,INR
+22225_CSMT_SUR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), CSMT-SUR (verified against IR fare enquiry 28 Nov 2026)",2012.00,INR
+22225_CSMT_SUR_EC_with_meal,"Executive Chair Car (EC) with catering, CSMT-SUR (official IR fare enquiry 28 Nov 2026, catering Rs368 included)",2380.00,INR
+22225_DR_PUNE_CC_no_meal,"Chair Car (CC) without catering (opted out), DR-PUNE (ESTIMATE, not observed: estimated chargeable distance, base from official_observed)",564.00,INR
+22225_DR_PUNE_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DR-PUNE (ESTIMATE, not observed: estimated chargeable distance, base from official_observed)",1112.00,INR
+22225_DR_DD_CC_no_meal,"Chair Car (CC) without catering (opted out), DR-DD (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",692.00,INR
+22225_DR_DD_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DR-DD (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",1376.00,INR
+22225_DR_KWV_CC_no_meal,"Chair Car (CC) without catering (opted out), DR-KWV (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",868.00,INR
+22225_DR_KWV_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DR-KWV (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",1721.00,INR
+22225_DR_SUR_CC_no_meal,"Chair Car (CC) without catering (opted out), DR-SUR (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",991.00,INR
+22225_DR_SUR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DR-SUR (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",1973.00,INR
+22225_TNA_PUNE_CC_no_meal,"Chair Car (CC) without catering (opted out), TNA-PUNE (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",516.00,INR
+22225_TNA_PUNE_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), TNA-PUNE (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",1022.00,INR
+22225_TNA_DD_CC_no_meal,"Chair Car (CC) without catering (opted out), TNA-DD (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",650.00,INR
+22225_TNA_DD_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), TNA-DD (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",1293.00,INR
+22225_TNA_KWV_CC_no_meal,"Chair Car (CC) without catering (opted out), TNA-KWV (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",833.00,INR
+22225_TNA_KWV_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), TNA-KWV (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",1663.00,INR
+22225_TNA_SUR_CC_no_meal,"Chair Car (CC) without catering (opted out), TNA-SUR (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",960.00,INR
+22225_TNA_SUR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), TNA-SUR (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",1919.00,INR
+22225_KYN_PUNE_CC_no_meal,"Chair Car (CC) without catering (opted out), KYN-PUNE (verified against IR fare enquiry 28 Nov 2026)",485.00,INR
+22225_KYN_PUNE_CC_with_meal,"Chair Car (CC) with catering, KYN-PUNE (official IR fare enquiry 28 Nov 2026, catering Rs85 included)",570.00,INR
+22225_KYN_PUNE_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KYN-PUNE (verified against IR fare enquiry 28 Nov 2026)",956.00,INR
+22225_KYN_PUNE_EC_with_meal,"Executive Chair Car (EC) with catering, KYN-PUNE (official IR fare enquiry 28 Nov 2026, catering Rs124 included)",1080.00,INR
+22225_KYN_DD_CC_no_meal,"Chair Car (CC) without catering (opted out), KYN-DD (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",613.00,INR
+22225_KYN_DD_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KYN-DD (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",1219.00,INR
+22225_KYN_KWV_CC_no_meal,"Chair Car (CC) without catering (opted out), KYN-KWV (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",807.00,INR
+22225_KYN_KWV_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KYN-KWV (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",1597.00,INR
+22225_KYN_SUR_CC_no_meal,"Chair Car (CC) without catering (opted out), KYN-SUR (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",934.00,INR
+22225_KYN_SUR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KYN-SUR (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",1852.00,INR
+22225_PUNE_DD_CC_no_meal,"Chair Car (CC) without catering (opted out), PUNE-DD (verified against IR fare enquiry 28 Nov 2026)",409.00,INR
+22225_PUNE_DD_CC_with_meal,"Chair Car (CC) with catering, PUNE-DD (official IR fare enquiry 28 Nov 2026, catering Rs241 included)",650.00,INR
+22225_PUNE_DD_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), PUNE-DD (verified against IR fare enquiry 28 Nov 2026)",802.00,INR
+22225_PUNE_DD_EC_with_meal,"Executive Chair Car (EC) with catering, PUNE-DD (official IR fare enquiry 28 Nov 2026, catering Rs263 included)",1065.00,INR
+22225_PUNE_KWV_CC_no_meal,"Chair Car (CC) without catering (opted out), PUNE-KWV (verified against IR fare enquiry 28 Nov 2026)",564.00,INR
+22225_PUNE_KWV_CC_with_meal,"Chair Car (CC) with catering, PUNE-KWV (official IR fare enquiry 28 Nov 2026, catering Rs241 included)",805.00,INR
+22225_PUNE_KWV_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), PUNE-KWV (verified against IR fare enquiry 28 Nov 2026)",1112.00,INR
+22225_PUNE_KWV_EC_with_meal,"Executive Chair Car (EC) with catering, PUNE-KWV (official IR fare enquiry 28 Nov 2026, catering Rs263 included)",1375.00,INR
+22225_PUNE_SUR_CC_no_meal,"Chair Car (CC) without catering (opted out), PUNE-SUR (verified against IR fare enquiry 28 Nov 2026)",699.00,INR
+22225_PUNE_SUR_CC_with_meal,"Chair Car (CC) with catering, PUNE-SUR (official IR fare enquiry 28 Nov 2026, catering Rs241 included)",940.00,INR
+22225_PUNE_SUR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), PUNE-SUR (verified against IR fare enquiry 28 Nov 2026)",1392.00,INR
+22225_PUNE_SUR_EC_with_meal,"Executive Chair Car (EC) with catering, PUNE-SUR (official IR fare enquiry 28 Nov 2026, catering Rs263 included)",1655.00,INR
+22225_DD_KWV_CC_no_meal,"Chair Car (CC) without catering (opted out), DD-KWV (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",436.00,INR
+22225_DD_KWV_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DD-KWV (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",869.00,INR
+22225_DD_SUR_CC_no_meal,"Chair Car (CC) without catering (opted out), DD-SUR (verified against IR fare enquiry 28 Nov 2026)",574.00,INR
+22225_DD_SUR_CC_with_meal,"Chair Car (CC) with catering, DD-SUR (official IR fare enquiry 28 Nov 2026, catering Rs241 included)",815.00,INR
+22225_DD_SUR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DD-SUR (verified against IR fare enquiry 28 Nov 2026)",1132.00,INR
+22225_DD_SUR_EC_with_meal,"Executive Chair Car (EC) with catering, DD-SUR (official IR fare enquiry 28 Nov 2026, catering Rs263 included)",1395.00,INR
+22225_KWV_SUR_CC_no_meal,"Chair Car (CC) without catering (opted out), KWV-SUR (verified against IR fare enquiry 28 Nov 2026)",409.00,INR
+22225_KWV_SUR_CC_with_meal,"Chair Car (CC) with catering, KWV-SUR (official IR fare enquiry 28 Nov 2026, catering Rs241 included)",650.00,INR
+22225_KWV_SUR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KWV-SUR (verified against IR fare enquiry 28 Nov 2026)",802.00,INR
+22225_KWV_SUR_EC_with_meal,"Executive Chair Car (EC) with catering, KWV-SUR (official IR fare enquiry 28 Nov 2026, catering Rs263 included)",1065.00,INR
+22226_SUR_KWV_CC_no_meal,"Chair Car (CC) without catering (opted out), SUR-KWV (ESTIMATE, not observed: official chargeable distance, base from official_observed_partner_train)",409.00,INR
+22226_SUR_KWV_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SUR-KWV (ESTIMATE, not observed: official chargeable distance, base from official_observed_partner_train)",802.00,INR
+22226_SUR_DD_CC_no_meal,"Chair Car (CC) without catering (opted out), SUR-DD (ESTIMATE, not observed: official chargeable distance, base from official_observed_partner_train)",574.00,INR
+22226_SUR_DD_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SUR-DD (ESTIMATE, not observed: official chargeable distance, base from official_observed_partner_train)",1132.00,INR
+22226_SUR_PUNE_CC_no_meal,"Chair Car (CC) without catering (opted out), SUR-PUNE (verified against IR fare enquiry 28 Nov 2026)",699.00,INR
+22226_SUR_PUNE_CC_with_meal,"Chair Car (CC) with catering, SUR-PUNE (official IR fare enquiry 28 Nov 2026, catering Rs156 included)",855.00,INR
+22226_SUR_PUNE_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SUR-PUNE (verified against IR fare enquiry 28 Nov 2026)",1396.00,INR
+22226_SUR_PUNE_EC_with_meal,"Executive Chair Car (EC) with catering, SUR-PUNE (official IR fare enquiry 28 Nov 2026, catering Rs189 included)",1585.00,INR
+22226_SUR_KYN_CC_no_meal,"Chair Car (CC) without catering (opted out), SUR-KYN (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",934.00,INR
+22226_SUR_KYN_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SUR-KYN (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",1852.00,INR
+22226_SUR_TNA_CC_no_meal,"Chair Car (CC) without catering (opted out), SUR-TNA (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",960.00,INR
+22226_SUR_TNA_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SUR-TNA (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",1919.00,INR
+22226_SUR_DR_CC_no_meal,"Chair Car (CC) without catering (opted out), SUR-DR (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",991.00,INR
+22226_SUR_DR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SUR-DR (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",1973.00,INR
+22226_SUR_CSMT_CC_no_meal,"Chair Car (CC) without catering (opted out), SUR-CSMT (verified against IR fare enquiry 28 Nov 2026)",1009.00,INR
+22226_SUR_CSMT_CC_with_meal,"Chair Car (CC) with catering, SUR-CSMT (official IR fare enquiry 28 Nov 2026, catering Rs156 included)",1165.00,INR
+22226_SUR_CSMT_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), SUR-CSMT (verified against IR fare enquiry 28 Nov 2026)",2016.00,INR
+22226_SUR_CSMT_EC_with_meal,"Executive Chair Car (EC) with catering, SUR-CSMT (official IR fare enquiry 28 Nov 2026, catering Rs189 included)",2205.00,INR
+22226_KWV_DD_CC_no_meal,"Chair Car (CC) without catering (opted out), KWV-DD (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",436.00,INR
+22226_KWV_DD_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KWV-DD (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",869.00,INR
+22226_KWV_PUNE_CC_no_meal,"Chair Car (CC) without catering (opted out), KWV-PUNE (ESTIMATE, not observed: official chargeable distance, base from official_observed_partner_train)",564.00,INR
+22226_KWV_PUNE_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KWV-PUNE (ESTIMATE, not observed: official chargeable distance, base from official_observed_partner_train)",1112.00,INR
+22226_KWV_KYN_CC_no_meal,"Chair Car (CC) without catering (opted out), KWV-KYN (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",807.00,INR
+22226_KWV_KYN_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KWV-KYN (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",1597.00,INR
+22226_KWV_TNA_CC_no_meal,"Chair Car (CC) without catering (opted out), KWV-TNA (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",833.00,INR
+22226_KWV_TNA_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KWV-TNA (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",1663.00,INR
+22226_KWV_DR_CC_no_meal,"Chair Car (CC) without catering (opted out), KWV-DR (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",868.00,INR
+22226_KWV_DR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KWV-DR (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",1721.00,INR
+22226_KWV_CSMT_CC_no_meal,"Chair Car (CC) without catering (opted out), KWV-CSMT (ESTIMATE, not observed: official chargeable distance, base from official_observed_partner_train)",883.00,INR
+22226_KWV_CSMT_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), KWV-CSMT (ESTIMATE, not observed: official chargeable distance, base from official_observed_partner_train)",1757.00,INR
+22226_DD_PUNE_CC_no_meal,"Chair Car (CC) without catering (opted out), DD-PUNE (ESTIMATE, not observed: official chargeable distance, base from official_observed_partner_train)",409.00,INR
+22226_DD_PUNE_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DD-PUNE (ESTIMATE, not observed: official chargeable distance, base from official_observed_partner_train)",802.00,INR
+22226_DD_KYN_CC_no_meal,"Chair Car (CC) without catering (opted out), DD-KYN (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",613.00,INR
+22226_DD_KYN_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DD-KYN (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",1219.00,INR
+22226_DD_TNA_CC_no_meal,"Chair Car (CC) without catering (opted out), DD-TNA (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",650.00,INR
+22226_DD_TNA_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DD-TNA (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",1293.00,INR
+22226_DD_DR_CC_no_meal,"Chair Car (CC) without catering (opted out), DD-DR (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",692.00,INR
+22226_DD_DR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DD-DR (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",1376.00,INR
+22226_DD_CSMT_CC_no_meal,"Chair Car (CC) without catering (opted out), DD-CSMT (ESTIMATE, not observed: official chargeable distance, base from official_observed_partner_train)",713.00,INR
+22226_DD_CSMT_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), DD-CSMT (ESTIMATE, not observed: official chargeable distance, base from official_observed_partner_train)",1412.00,INR
+22226_PUNE_KYN_CC_no_meal,"Chair Car (CC) without catering (opted out), PUNE-KYN (ESTIMATE, not observed: official chargeable distance, base from official_observed_partner_train)",485.00,INR
+22226_PUNE_KYN_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), PUNE-KYN (ESTIMATE, not observed: official chargeable distance, base from official_observed_partner_train)",956.00,INR
+22226_PUNE_TNA_CC_no_meal,"Chair Car (CC) without catering (opted out), PUNE-TNA (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",516.00,INR
+22226_PUNE_TNA_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), PUNE-TNA (ESTIMATE, not observed: estimated chargeable distance, base from scan_table)",1022.00,INR
+22226_PUNE_DR_CC_no_meal,"Chair Car (CC) without catering (opted out), PUNE-DR (ESTIMATE, not observed: estimated chargeable distance, base from official_observed_partner_train)",564.00,INR
+22226_PUNE_DR_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), PUNE-DR (ESTIMATE, not observed: estimated chargeable distance, base from official_observed_partner_train)",1112.00,INR
+22226_PUNE_CSMT_CC_no_meal,"Chair Car (CC) without catering (opted out), PUNE-CSMT (ESTIMATE, not observed: official chargeable distance, base from official_observed_partner_train)",580.00,INR
+22226_PUNE_CSMT_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), PUNE-CSMT (ESTIMATE, not observed: official chargeable distance, base from official_observed_partner_train)",1156.00,INR
+22301_HWH_NJP_CC_with_meal,"Chair Car (CC) with catering, HWH-NJP (provisional third-party record of IRCTC total, 2026-11-11; unverified)",1585.00,INR
+22301_HWH_NJP_EC_with_meal,"Executive Chair Car (EC) with catering, HWH-NJP (provisional third-party record of IRCTC total, 2026-11-11; unverified)",2845.00,INR
+22436_NDLS_BSB_CC_with_meal,"Chair Car (CC) with catering, NDLS-BSB (provisional third-party record of IRCTC total, 2026-11-11; unverified)",1835.00,INR
+22436_NDLS_BSB_EC_with_meal,"Executive Chair Car (EC) with catering, NDLS-BSB (provisional third-party record of IRCTC total, 2026-11-11; unverified)",3385.00,INR

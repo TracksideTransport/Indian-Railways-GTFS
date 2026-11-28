@@ -1,0 +1,5 @@
+area,station_code,note
+MUMBAI_SUBURBAN,CSMT,Official enquiry (28 Nov 2026): CSMT->DR/TNA/KYN returned SRC DESTINATION PAIR OF SAME SUBURBAN AREA IS INVALID
+MUMBAI_SUBURBAN,DR,Assumed same area as CSMT (only CSMT->DR was tested)
+MUMBAI_SUBURBAN,TNA,Assumed same area as CSMT (only CSMT->TNA was tested)
+MUMBAI_SUBURBAN,KYN,Official enquiry (28 Nov 2026): CSMT->KYN invalid; KYN->PUNE is sold normally

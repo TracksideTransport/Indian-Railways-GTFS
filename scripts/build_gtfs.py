@@ -2,7 +2,7 @@
 """Assemble the pilot GTFS feed (static schedule + GTFS Fares v2) from data/.
 
 Inputs: data/pilot_services.csv, data/timetables/*.csv, data/stations.csv,
-data/shapes.csv + data/stop_shape_dist.csv (from build_shapes.py), data/fares/observed_fares.csv.
+data/shapes.csv + data/stop_shape_dist.csv (from build_shapes.py), data/fares/computed_fares.csv, data/fares/observed_fares.csv.
 Outputs: gtfs/*.txt and release/indian-railways-gtfs-vb.zip
 """
 import csv, datetime, os, zipfile
@@ -60,21 +60,30 @@ wr('shapes.txt', ['shape_id', 'shape_pt_sequence', 'shape_pt_lat', 'shape_pt_lon
    [[r['shape_id'], r['seq'], r['lat'], r['lon'], r['dist_km']] for r in rd(D('shapes.csv'))])
 
 # --- GTFS Fares v2 ---
-# no_meal products: computed from the Railway Board table (scripts/compute_fares.py).
-# with_meal products: only where an IRCTC with-catering total has been observed (provisional).
+# no_meal products: computed by scripts/compute_fares.py (Railway Board table calibrated to official observations).
+# with_meal products: only where a with-catering total has been observed: official (IR enquiry, 28 Nov 2026) rows from
+# computed_fares.csv, plus third-party pilot rows from observed_fares.csv (provisional). No catering is ever extrapolated.
 comp = rd(D('fares', 'computed_fares.csv')); obs = [f for f in rd(D('fares', 'observed_fares.csv')) if f['meal'] == 'with_meal']
 pair_of = {}
 for s in svcs: pair_of[s['train_a']] = pair_of[s['train_b']] = s['pair']
 products, legs = [], []
-BASIS = {'timetable_km': 'distance from timetable km', 'irctc_sample': 'distance from IRCTC sample', 'irctc_sample_mirrored': 'distance mirrored from IRCTC sample'}
+BASIS = {'timetable_km': 'distance from timetable km', 'irctc_sample': 'distance from IRCTC sample', 'irctc_sample_mirrored': 'distance mirrored from IRCTC sample',
+         'official_observed_distance': 'official chargeable distance', 'fitted_chainage_estimate': 'estimated chargeable distance'}
+def leg(f, pid): legs.append([f"vb_{pair_of[f['train_number']]}", f['from_code'], f['to_code'], pid, f"leg_{f['train_number']}_{f['from_code']}_{f['to_code']}"])
 for f in comp:
+    ver = f['fare_status'] == 'verified_official'
     pid = f"{f['train_number']}_{f['from_code']}_{f['to_code']}_{f['class']}_no_meal"
-    products.append([pid, f"{CLASS[f['class']]} {MEAL['no_meal']}, {f['from_code']}-{f['to_code']} (computed from Railway Board table w.e.f. 26.12.2025; {BASIS[f['distance_basis']]})", f"{int(f['total_without_catering_inr']):.2f}", 'INR'])
-    legs.append([f"vb_{pair_of[f['train_number']]}", f['from_code'], f['to_code'], pid, f"leg_{f['train_number']}_{f['from_code']}_{f['to_code']}"])
+    how = 'verified against IR fare enquiry 28 Nov 2026' if ver else f"ESTIMATE, not observed: {BASIS.get(f['distance_basis'], f['distance_basis'])}, base from {f['base_source']}"
+    products.append([pid, f"{CLASS[f['class']]} {MEAL['no_meal']}, {f['from_code']}-{f['to_code']} ({how})", f"{int(f['total_without_catering_inr']):.2f}", 'INR'])
+    leg(f, pid)
+    if f['catering_official_inr'] != '':
+        pid = f"{f['train_number']}_{f['from_code']}_{f['to_code']}_{f['class']}_with_meal"
+        products.append([pid, f"{CLASS[f['class']]} {MEAL['with_meal']}, {f['from_code']}-{f['to_code']} (official IR fare enquiry 28 Nov 2026, catering Rs{f['catering_official_inr']} included)", f"{int(f['total_with_catering_official_inr']):.2f}", 'INR'])
+        leg(f, pid)
 for f in obs:
     pid = f"{f['train_number']}_{f['from_code']}_{f['to_code']}_{f['class']}_with_meal"
-    products.append([pid, f"{CLASS[f['class']]} {MEAL['with_meal']}, {f['from_code']}-{f['to_code']} (provisional IRCTC total observed {f['observed_on']})", f"{int(f['total_inr']):.2f}", 'INR'])
-    legs.append([f"vb_{pair_of[f['train_number']]}", f['from_code'], f['to_code'], pid, f"leg_{f['train_number']}_{f['from_code']}_{f['to_code']}"])
+    products.append([pid, f"{CLASS[f['class']]} {MEAL['with_meal']}, {f['from_code']}-{f['to_code']} (provisional third-party record of IRCTC total, {f['observed_on']}; unverified)", f"{int(f['total_inr']):.2f}", 'INR'])
+    leg(f, pid)
 wr('fare_products.txt', ['fare_product_id', 'fare_product_name', 'amount', 'currency'], products)
 wr('areas.txt', ['area_id', 'area_name'], [[c, st[c]['stop_name']] for c in sorted(used)])
 wr('stop_areas.txt', ['area_id', 'stop_id'], [[c, c] for c in sorted(used)])

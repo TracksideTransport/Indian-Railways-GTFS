@@ -11,13 +11,21 @@
 
 ## Status of rupee amounts
 
+**Official check, 28 Nov 2026.** 24 fares for `22225`/`22226` were read manually by the project owner from the Indian Railways fare enquiry (https://www.indianrail.gov.in/enquiry/FARE/FareEnquiry.html?locale=en; journey date 29 Nov 2026, GN quota; captcha solved by the owner; not scraped). They are in `official_observed.csv` and are reproduced exactly by `scripts/compute_fares.py` (`fare_check.md`). They show that:
+
+- official base fares differ by ₹1–₹4 from the Railway Board scan table in 16 of 22 observed slab cells (the scan transcription itself was re-checked at 400 dpi and is faithful), and `22226` differs from `22225` in some slabs;
+- GST is `S/20` rounded down when `S mod 20` is 0–2 and up otherwise (`S` = base + reservation + superfast), not a plain round-up;
+- charged distance is per origin–destination whole km and can exceed the rounded timetable difference by 1 km (`tariff_chainage.csv`);
+- no ticket is sold between Mumbai suburban stations (`CSMT`, `DR`, `TNA`, `KYN`; `suburban_areas.csv`);
+- catering depends on direction and segment (official values in `official_observed.csv`).
+
 The Railway Board and zonal sites could not be reached from the build host on 28 Nov 2026 (headless Chrome via Playwright: `ERR_CONNECTION_CLOSED`; curl: no response; fetch proxy: 504). The Wayback Machine has no snapshot of the 2025–26 fare PDFs.
 
-The revised Passenger Fare Table w.e.f. 26.12.2025 was instead read from the CommercialPedia-hosted scan of Commercial Circular 24 of 2025 (61 pages, https://pdfs.commercialpedia.in/downloads/railway-letters/2025-commercial-circular-24-passenger-basic-fare-rationalization.pdf):
+The revised Passenger Fare Table w.e.f. 26.12.2025 was therefore read from the CommercialPedia-hosted scan of Commercial Circular 24 of 2025 (61 pages, https://pdfs.commercialpedia.in/downloads/railway-letters/2025-commercial-circular-24-passenger-basic-fare-rationalization.pdf):
 
 - page 4: "Other charges applicable on passenger fares" (AC Chair Car reservation ₹40 / superfast ₹45; Executive Class ₹60 / ₹75);
-- pages 31–32: "Basic fare of Shatabdi, Tejas, Vande Bharat, Gatimaan Express Trains w.e.f. 26.12.2025", Vande Bharat columns (slabs 1–800 km transcribed to `vb_basic_fare_table_2025-12-26.csv`; pages 33–34 cover longer distances and have not been transcribed).
+- pages 31–32: "Basic fare of Shatabdi, Tejas, Vande Bharat, Gatimaan Express Trains w.e.f. 26.12.2025", Vande Bharat columns (slabs 1–800 km transcribed to `vb_basic_fare_table_2025-12-26.csv`; pages 33–34 cover longer distances and have not been transcribed). That file stays a faithful transcription of the scan; official overrides are applied in code from `official_observed.csv`.
 
-The scan was read by OCR plus visual checking. Independent OCR passes saw both values in 100 of 101 rows; the remaining row (51–55 km: ₹293 / ₹607) was confirmed by eye and by a published summary. The table agrees with the Indian Express basic-fare samples of 27 Dec 2025 (50 km ₹243/₹504, 100 km ₹305/₹638, 200 km ₹477, 300 km ₹636) and, with 5% GST rounded up, with 3 of 4 IRCTC totals recorded by a third-party site (the fourth is ₹1 off; see `fare_check.md`). Re-verify against the official PDF when it is reachable.
+The table agrees with the Indian Express basic-fare samples of 27 Dec 2025 (50 km ₹243/₹504, 100 km ₹305/₹638, 200 km ₹477, 300 km ₹636) but, as above, not in every slab with the enquiry.
 
-Fares **without** catering are computed in `computed_fares.csv` by `scripts/compute_fares.py`. Amounts **with** catering exist only as provisional observed IRCTC totals in `observed_fares.csv` (third-party record, 11–12 Nov 2026); no official per-origin–destination catering table was available.
+Fares are in `computed_fares.csv` by `scripts/compute_fares.py` (`fare_status` = `verified_official` or `estimated`). Amounts **with** catering exist only for pairs whose catering was observed: official for `22225`/`22226` (`official_observed.csv`), provisional third-party for `22301` `HWH→NJP` and `22436` `NDLS→BSB` (`observed_fares.csv`, 11 Nov 2026).

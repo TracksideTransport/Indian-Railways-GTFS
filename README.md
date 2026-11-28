@@ -2,7 +2,7 @@
 
 > **UNOFFICIAL.** This project is not produced, endorsed, verified or supported by Indian Railways, the Railway Board, CRIS, IRCTC or any zonal railway. Schedules and fares may be wrong or out of date. **Always confirm times and fares on official channels (IRCTC, NTES, station enquiry) before travelling or buying a ticket.**
 
-A community GTFS feed for Indian Railways, starting with a **Vande Bharat Express pilot** that includes **GTFS Fares v2**. Data is built from open sources: OpenStreetMap, Wikipedia and Government of India circulars and press releases. It does not scrape NTES or IRCTC and does not use any private or unofficial APIs.
+A community GTFS feed for Indian Railways, starting with a **Vande Bharat Express pilot** that includes **GTFS Fares v2**. Data is built from open sources: OpenStreetMap, Wikipedia and Government of India circulars and press releases. It does not scrape NTES or IRCTC and does not use any private or unofficial APIs. A few fares were read manually from the official fare enquiry by a person (see Fares).
 
 ## Scope (feed version `vb-20261128`)
 
@@ -44,33 +44,30 @@ How the fare data is modelled:
 - `fare_leg_rules.txt` maps origin → destination to `fare_products.txt`. Products are per class (Chair Car, Executive) and meal option (with or without catering). Catering is optional per Commercial Circular 19 of 2019 and its charge is set per origin–destination pair.
 - Only adult fares are included. Per Commercial Circular 08 of 2019, Vande Bharat Chair Car has no concession and no child fare.
 
-**Fares without catering are computed from the official Railway Board table.** `scripts/compute_fares.py` uses these inputs:
+#### Fare verification status (as of 28 Nov 2026)
 
-- the basic fare for the distance slab, from the Vande Bharat columns of the revised Passenger Fare Table w.e.f. 26 Dec 2025 (enclosure to Commercial Circular 24 of 2025; slabs 1–800 km transcribed into `data/fares/vb_basic_fare_table_2025-12-26.csv`)
-- the reservation fee (Chair Car ₹40, Executive ₹60)
-- the superfast surcharge (Chair Car ₹45, Executive ₹75)
-- 5% GST on the sum, rounded up to a whole rupee
+| Service | Status |
+|---|---|
+| `22225` / `22226` (Mumbai CSMT ↔ Solapur) | **Verified against the official Indian Railways fare enquiry on 28 Nov 2026** for 24 (train, origin, destination, class) combinations: 20 for `22225` and 4 for `22226` (12 pairs, both classes). Every other stop pair is an **estimate** (product names say so). |
+| `22301` / `22302` (Howrah ↔ New Jalpaiguri) | **Not verified.** Computed from the scan table for the end-to-end trip only; the check value is third-party. |
+| `22435` / `22436` (New Delhi ↔ Varanasi) | **Not verified.** As above. The third-party figure is ₹1 higher than the computed value in both classes. |
 
-The full breakdown is in `data/fares/computed_fares.csv`.
+The 24 official rows (`data/fares/official_observed.csv`) were read **manually by the project owner** from the [Indian Railways fare enquiry](https://www.indianrail.gov.in/enquiry/FARE/FareEnquiry.html?locale=en) (journey date 29 Nov 2026, General quota; fuel, concession, tatkal and dynamic charges all 0). The captcha was solved by the owner, and nothing in this repository queries that site or bypasses its captcha. They cover `22225` for `KYN→PUNE`, `CSMT→PUNE`, `CSMT→DD`, `CSMT→KWV`, `CSMT→SUR`, `PUNE→DD`, `PUNE→KWV`, `PUNE→SUR`, `DD→SUR` and `KWV→SUR`, and `22226` for `SUR→CSMT` and `SUR→PUNE`, in both classes.
 
-Checked against the IRCTC totals recorded by a third-party site (`data/fares/fare_check.md`), **3 of 4 figures match to the rupee** and the fourth differs by ₹1:
+**Method.** `scripts/compute_fares.py` computes `base + reservation + superfast + GST` and **reproduces all 24 official rows exactly** (base, GST and total including the official catering). The result is in `data/fares/fare_check.md`. The model:
 
-| Train | OD | Class | Computed | Observed |
-|---|---|---|---|---|
-| `22301` | `HWH→NJP` | CC | ₹1,207 | ₹1,207 |
-| `22301` | `HWH→NJP` | EC | ₹2,412 | ₹2,412 |
-| `22436` | `NDLS→BSB` | CC | ₹1,472 | ₹1,472 |
-| `22436` | `NDLS→BSB` | EC | ₹2,966 | ₹2,967 |
+- **Base fare.** The slab value from the Vande Bharat columns of the Railway Board table w.e.f. 26 Dec 2025 (Commercial Circular 24 of 2025, `data/fares/vb_basic_fare_table_2025-12-26.csv`), **overridden by the base the official enquiry returned** for that train, class and slab. The scan table and the enquiry disagree: **16 of 22 observed (train, class, slab) cells differ, by ₹1–₹4**. The scan was re-read at 400 dpi and the transcription is faithful (for example 136–140 km shows CC 374 / EC 774, but the enquiry gives CC 377 / EC 775 at 139 km), so the difference is in the source, not a misread. The cause is unknown: the enquiry may apply a later revision or per-train values. `22225` and `22226` differ in the same slab (451–460 km: CC 875 vs 876, EC 1781 vs 1785; 261–265 km EC: 1190 vs 1194), so bases are keyed by train. For an unobserved slab on `22226`, the `22225` observation is used if there is one, and then the scan table; those rows are estimates.
+- **Reservation and superfast.** Chair Car ₹40 + ₹45, Executive ₹60 + ₹75.
+- **GST.** The official GST is **not** a plain round-up of 5%. With `S` = base + reservation + superfast, it is `S/20` rounded down when `S mod 20` is 0, 1 or 2, and rounded up when `S mod 20` is 3 or more (all 24 rows fit; 23.1 → 23, 38.15 → 39). This is an **empirical rule** with an unknown mechanism, and residues 7, 8, 11, 14 and 15 were never observed. Under it, the computed `22436` fares are ₹1 below the third-party figures in both classes.
+- **Distance.** The charged distance is a whole km, **per origin–destination**. It is not the difference of whole-km timetable chainages: for example `CSMT→SUR` is 455 km officially against 454.0 by the timetable, and `PUNE→KWV` is 185 against 184 from the rounded timetable difference (183.6). Official distances behave like `ceil()` of a difference of a finer chainage. `scripts/fit_chainage.py` fits one (`data/fares/tariff_chainage.csv`; KWV +0.5 km and SUR +0.1 km from the timetable, and the other stations unchanged) that reproduces all 12 distinct official distances. Distances for `DR` and `TNA` were never observed, and rows with them are estimates.
+- **Other services.** `22301/22302` and `22435/22436` have fares for the full end-to-end journey only (distance from a published IRCTC sample, mirrored for the reverse direction; `22436` is 771 km against 759 km in the timetable).
+- **No tickets within the Mumbai suburban area.** The enquiry rejects `CSMT→DR`, `CSMT→TNA` and `CSMT→KYN` ("SRC DESTINATION PAIR OF SAME SUBURBAN AREA IS INVALID"). The feed has **no fare rules** among `CSMT`, `DR`, `TNA` and `KYN` (`data/fares/suburban_areas.csv`). Only `CSMT→` was tested, so `DR`/`TNA`/`KYN` among themselves follow the same rule by assumption. `KYN→PUNE` is sold normally, and so are `DR`/`TNA`→ anything beyond (not observed, so those are estimates).
 
-The Indian Express (27 Dec 2025) basic-fare samples at 50, 100, 200 and 300 km also agree with the table.
+**Catering is official but sparse, and depends on direction and segment.** The catering charge is set by origin–destination and by the meal service on that segment (Commercial Circular 19 of 2019); there is no formula. Observed values (CC / EC): `22225` `CSMT`/`KYN`→`PUNE` ₹85 / ₹124; `22225` `CSMT`→`DD`/`KWV`/`SUR` ₹307 / ₹368; `22225` from `PUNE` (and `DD`, `KWV`)→`DD`/`KWV`/`SUR` ₹241 / ₹263; `22226` `SUR`→`PUNE`/`CSMT` ₹156 / ₹189. A "with catering" product is generated **only for the exact pairs observed** (24 official rows, plus 4 provisional third-party rows for `22301` `HWH→NJP` and `22436` `NDLS→BSB`). Every other pair has a "without catering (opted out)" product only; nothing is extrapolated.
 
-**Distances.** Charged distance is the tariff distance, which can differ from timetable km (for `22436`, IRCTC uses 771 km against 759 km in the timetable).
-- `22225/22226`: fares are computed for **every stop pair in both directions**, from timetable km differences (stops involving `DD` use an estimated chainage). Each product name says "distance from timetable km", so treat these as good estimates.
-- `22301/22302` and `22435/22436`: only the full end-to-end journey in both directions, using the IRCTC sample distance. The reverse direction mirrors that distance.
+Only adult fares are included. The full breakdown, including `fare_status` (`verified_official` or `estimated`), `base_source` and `distance_basis` for every row, is in `data/fares/computed_fares.csv`. The remaining unknowns are the cause of the scan/enquiry base differences, the 22226 vs 22225 difference, the GST residues not seen, the DR/TNA distances, and everything for the three unverified services.
 
-**With catering is provisional.** The catering charge is not in any table available to this project. A "with catering" product exists only where an IRCTC with-catering total was observed, as recorded by a third-party site (`data/fares/observed_fares.csv`). Those are `22301` `HWH→NJP`, `22436` `NDLS→BSB`, `22225` `CSMT→SUR` and `CSMT→PUNE`, and `22226` `SUR→CSMT`. The implied catering charges (observed total minus computed fare) are ₹86–₹433, positive in every case, higher in Executive, and different by direction. They are listed in `fare_check.md`.
-
-**Where the official table came from.** The Railway Board and zonal sites (`indianrailways.gov.in`, `rb.indianrailways.gov.in`, `cr.`, `wr.`, `er.`, `nr.`, `scr.` and `ncr.indianrailways.gov.in`) refuse connections from the build host (headless Chrome via Playwright: `ERR_CONNECTION_CLOSED`; curl: no response; fetch proxy: 504). The Wayback Machine has no snapshot of the 2025–26 PDFs. The enclosure was read from the CommercialPedia-hosted scan of Commercial Circular 24 of 2025 (61 pages): the fare table is on pages 31–32 and the "Other charges" table on page 4. The scan was read by OCR plus visual checking, and 100 of 101 slab rows were confirmed by independent OCR. Please re-verify against the official PDF when it is reachable.
+**Where the Railway Board table came from.** The Railway Board and zonal sites (`indianrailways.gov.in`, `rb.indianrailways.gov.in`, `cr.`, `wr.`, `er.`, `nr.`, `scr.` and `ncr.indianrailways.gov.in`) refuse connections from the build host (headless Chrome via Playwright: `ERR_CONNECTION_CLOSED`; curl: no response; fetch proxy: 504). The Wayback Machine has no snapshot of the 2025–26 PDFs. The enclosure was read from the CommercialPedia-hosted scan of Commercial Circular 24 of 2025 (61 pages): the fare table is on pages 31–32 and the "Other charges" table on page 4. The table is now a fallback: wherever the enquiry has been observed, the enquiry wins.
 
 GTFS has nothing that captures the following, so they are only documented here:
 
@@ -137,7 +134,8 @@ Needs Python 3.10+ (standard library only) and Java 17+ for validation.
 ```sh
 python3 scripts/fetch_osm.py          # optional: refresh data/osm/*.json.gz from Overpass (read-only)
 python3 scripts/build_shapes.py       # route shapes over the OSM rail graph (Dijkstra; service track penalised)
-python3 scripts/compute_fares.py      # fares without catering from the Railway Board table -> data/fares/computed_fares.csv
+python3 scripts/fit_chainage.py       # optional: refit tariff chainage to official distances -> data/fares/tariff_chainage.csv
+python3 scripts/compute_fares.py      # fares (no catering) calibrated to official observations -> data/fares/computed_fares.csv, fare_check.md
 python3 scripts/build_gtfs.py         # write gtfs/ and release/indian-railways-gtfs-vb.zip
 java -jar gtfs-validator-cli.jar -i release/indian-railways-gtfs-vb.zip -o release/validation --country_code in
 python3 scripts/crosscheck_services.py  # re-run the Wikipedia vs PIB cross-check
@@ -159,7 +157,8 @@ This is a static feed only; there is **no realtime (GTFS-RT)**. No public, licen
 ## Next steps
 
 - Get current official or zonal timetables for the five other Mumbai-terminus pairs (`data/mumbai_services.csv`), then add them to the feed.
-- Extend the transcribed fare table beyond 800 km (pages 33–34 of the circular enclosure), and re-verify the table against the official PDF.
-- Get per-origin–destination catering charges, so with-catering products can be generated for every pair.
+- Verify `22301/22302` and `22435/22436` (and further `22225/22226` pairs, e.g. `DR`/`TNA`→beyond, `DD→KWV`, `KYN→DD/KWV/SUR`) the same way: a manual, captcha-solved enquiry lookup by a person, saved in `data/fares/official_observed.csv`.
+- Extend the transcribed fare table beyond 800 km (pages 33–34 of the circular enclosure), and explain the 1–4 rupee differences between the scan table and the enquiry.
+- Per-origin–destination catering charges for the unobserved pairs, so with-catering products can be generated for them.
 - Extend to all 81 Chair Car pairs from `data/services.csv` once timetables can be cited from official or zonal sources.
 - Add the Vande Bharat Sleeper fare table (CC 06 of 2026).
