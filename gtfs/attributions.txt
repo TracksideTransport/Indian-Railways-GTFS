@@ -1,0 +1,5 @@
+attribution_id,organization_name,is_producer,is_operator,is_authority,attribution_url
+osm,"© OpenStreetMap contributors, ODbL 1.0 (shapes.txt, stop coordinates)",1,0,0,https://www.openstreetmap.org/copyright
+wikipedia,"Wikipedia contributors, CC BY-SA 4.0 (timetables; see README for article revisions)",1,0,0,https://en.wikipedia.org/wiki/Vande_Bharat_Express
+ir,Indian Railways (operator; fare rules per Railway Board commercial circulars),0,1,1,https://indianrailways.gov.in/
+ttx,Indian-Railways-GTFS contributors (unofficial compilation),1,0,0,https://github.com/TracksideTransport/Indian-Railways-GTFS

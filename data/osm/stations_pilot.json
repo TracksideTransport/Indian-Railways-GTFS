@@ -1,0 +1,273 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-28T05:19:08Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 554257841,
+  "lat": 28.6434826,
+  "lon": 77.2227421,
+  "tags": {
+    "alt_name:ar": "نيودلهي",
+    "alt_name:ks": "نٔو دِل",
+    "alt_name:ur": "نئی دلی",
+    "name": "New Delhi",
+    "name:ar": "دلهي الجديدة",
+    "name:az-Arab": "یئنی دهلی",
+    "name:azb": "یئنی دهلی",
+    "name:de": "Neu-Delhi",
+    "name:el": "Νέο Δελχί",
+    "name:es": "Nueva Delhi",
+    "name:fa": "دهلی نو",
+    "name:grc": "Νεοδελίς",
+    "name:hi": "नई दिल्ली",
+    "name:hy": "Նյու Դելի",
+    "name:hyw": "Նիւ Տելհի",
+    "name:ks": "نٔو دلھی",
+    "name:ml": "ന്യൂ ഡെൽഹി",
+    "name:pa": "ਨਵੀਂ ਦਿੱਲੀ",
+    "name:ru": "Нью-Дели",
+    "name:ug": "يېڭى دېھلى",
+    "name:ur": "نئی دہلی",
+    "name:zh": "新德里",
+    "name:zh-Hans": "新德里",
+    "network": "Delhi Metro",
+    "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+    "operator": "Delhi Metro Rail Corporation Limited",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "NDLS",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q3634456",
+    "wikipedia": "en:New Delhi metro station"
+  }
+},
+{
+  "type": "node",
+  "id": 566718085,
+  "lat": 26.6828552,
+  "lon": 88.4424796,
+  "tags": {
+    "internet_access": "wlan",
+    "name": "New Jalpaiguri Junction",
+    "network": "IR",
+    "operator": "NFR",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "NJP",
+    "wikidata": "Q11790860",
+    "wikipedia": "en:New Jalpaiguri Junction railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 746566731,
+  "lat": 25.0159641,
+  "lon": 88.1305759,
+  "tags": {
+    "IR:zone": "ER:MLDT",
+    "alt_name": "Jhaljhalia",
+    "name": "Malda Town",
+    "name:bn": "মালদা টাউন",
+    "name:hi": "मालदा टाउन",
+    "network": "IR",
+    "operator": "ER",
+    "operator:short": "IR",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "MLDT",
+    "wheelchair": "yes",
+    "wikidata": "Q6742772",
+    "wikipedia": "en:Malda Town railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 1313341537,
+  "lat": 26.0983336,
+  "lon": 87.9504424,
+  "tags": {
+    "IR:zone": "NFR:KIR",
+    "internet_access": "no",
+    "name": "Kishanganj",
+    "name:bn": "কিষানগঞ্জ",
+    "name:hi": "किशनगंज",
+    "name:pa": "ਕਿਸ਼ਨਗੰਜ",
+    "name:ur": "کشن گنج",
+    "network": "IR",
+    "operator": "NFR",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "KNE",
+    "wikidata": "Q6416546",
+    "wikipedia": "en:Kishanganj railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 1865781092,
+  "lat": 23.6580425,
+  "lon": 87.6988279,
+  "tags": {
+    "IR:div": "HWH",
+    "IR:stn_cat": "NSG-4",
+    "IR:zone": "ER",
+    "name": "Bolpur Shantiniketan",
+    "network": "IR",
+    "operator": "ER",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "BHP",
+    "wikidata": "Q25549462",
+    "wikipedia": "en:Bolpur Shantiniketan railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 2669094327,
+  "lat": 25.4454322,
+  "lon": 81.8259580,
+  "tags": {
+    "name": "Prayagraj Junction",
+    "name:hi": "प्रयागराज जंक्शन",
+    "name:ur": "پریاگراج جنکشن",
+    "operator": "NCR",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "PRYJ",
+    "wikidata": "Q15179443",
+    "wikipedia": "en:Allahabad Junction railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 2669094331,
+  "lat": 26.4538613,
+  "lon": 80.3512433,
+  "tags": {
+    "ele": "126.630",
+    "internet_access": "wlan",
+    "name": "Kanpur Central",
+    "network": "IR",
+    "operator": "NCR",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "CNB",
+    "train": "yes",
+    "wheelchair": "limited",
+    "wikidata": "Q3633977",
+    "wikimedia_commons": "File:Kanpur-Central-Railway-Station-Uttar-Pradesh-India.jpg",
+    "wikipedia": "en:Kanpur Central railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 3321321335,
+  "lat": 22.5828709,
+  "lon": 88.3428112,
+  "tags": {
+    "IR:div": "HWH",
+    "IR:stn_cat": "NSG-1",
+    "IR:zone": "ER",
+    "name": "Howrah Junction",
+    "name:ja": "ハウラー",
+    "name:zh": "豪拉火车站",
+    "network": "IR",
+    "operator": "ER",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "HWH",
+    "train": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q986105",
+    "wikipedia": "en:Howrah Junction railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 6131069513,
+  "lat": 28.6419258,
+  "lon": 77.2217499,
+  "tags": {
+    "alt_name:ar": "نيودلهي",
+    "alt_name:ks": "نٔو دِل",
+    "alt_name:ur": "نئی دلی;نئی دِلّی",
+    "internet_access": "wlan",
+    "long_name": "نئی دہلی ریلوے اسٹیشن",
+    "long_name:ur": "نئی دہلی ریلوے اسٹیشن",
+    "name": "New Delhi",
+    "name:ar": "دلهي الجديدة",
+    "name:az-Arab": "یئنی دهلی",
+    "name:azb": "یئنی دهلی",
+    "name:de": "Neu-Delhi",
+    "name:el": "Νέο Δελχί",
+    "name:es": "Nueva Delhi",
+    "name:fa": "دهلی نو",
+    "name:grc": "Νεοδελίς",
+    "name:hi": "नई दिल्ली",
+    "name:hy": "Նյու Դելի",
+    "name:hyw": "Նիւ Տելհի",
+    "name:ks": "نٔو دلھی",
+    "name:ml": "ന്യൂ ഡെൽഹി",
+    "name:pa": "ਨਵੀਂ ਦਿੱਲੀ",
+    "name:ug": "يېڭى دېھلى",
+    "name:ur": "نئی دہلی",
+    "name:zh": "新德里",
+    "name:zh-Hans": "新德里",
+    "network": "IR",
+    "operator": "NR",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "NDLS",
+    "train": "yes",
+    "wheelchair": "yes",
+    "wikimedia_commons": "File:New Delhi railway station from Ajmeri Gate side.jpg",
+    "wikipedia": "en:New Delhi railway station",
+    "wikipedia:ur": "نئی دہلی ریلوے اسٹیشن"
+  }
+},
+{
+  "type": "node",
+  "id": 7618603071,
+  "lat": 25.6509032,
+  "lon": 87.9235811,
+  "tags": {
+    "name": "Barsoi Junction",
+    "operator": "NFR",
+    "railway": "station",
+    "ref": "BOE",
+    "wikidata": "Q15196881",
+    "wikipedia": "en:Barsoi Junction railway station"
+  }
+},
+{
+  "type": "way",
+  "id": 26753079,
+  "center": {
+    "lat": 25.3275545,
+    "lon": 82.9867817
+  },
+  "tags": {
+    "alt_name": "Varanasi Cantonment",
+    "landuse": "railway",
+    "name": "Varanasi Junction",
+    "name:en": "Varanasi Junction Railway Station",
+    "name:hi": "वाराणसी जंक्शन रेलवे स्टेशन",
+    "network": "IR",
+    "operator": "NR",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "BSB",
+    "wikidata": "Q3544938",
+    "wikipedia": "en:Varanasi Junction railway station"
+  }
+}
+
+  ]
+}

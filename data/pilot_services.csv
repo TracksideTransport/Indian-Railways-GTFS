@@ -1,0 +1,3 @@
+pair,train_a,train_b,route_long_name,operating_zone,runs_except,wikipedia_article,wikipedia_revid,timetable_file,pib_sn
+22301_22302,22301,22302,Howrah Junction – New Jalpaiguri Junction Vande Bharat Express,ER,Wednesday,Howrah–New Jalpaiguri Vande Bharat Express,1387091400,22301_22302.csv,7
+22435_22436,22435,22436,Varanasi Junction – New Delhi Vande Bharat Express,NR,Thursday,New Delhi – Varanasi Vande Bharat Express,1388041114,22435_22436.csv,1

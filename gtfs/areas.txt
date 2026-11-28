@@ -1,0 +1,11 @@
+area_id,area_name
+BHP,Bolpur Shantiniketan
+BOE,Barsoi Junction
+BSB,Varanasi Junction
+CNB,Kanpur Central
+HWH,Howrah Junction
+KNE,Kishanganj
+MLDT,Malda Town
+NDLS,New Delhi
+NJP,New Jalpaiguri Junction
+PRYJ,Prayagraj Junction

@@ -1,0 +1,9 @@
+train_number,from_code,to_code,class,meal,total_inr,base_inr,reservation_inr,superfast_inr,gst_inr,catering_inr,distance_km,observed_on,source_url,source_note
+22301,HWH,NJP,CC,with_meal,1585,,,,,,561,2026-11-11,https://vandebharatexpress.info/booking/ticket-price/,IRCTC fare enquiry as recorded by a third-party site; general quota; one adult; re-verify on IRCTC
+22301,HWH,NJP,CC,no_meal,1207,,,,,,561,2026-11-11,https://vandebharatexpress.info/booking/ticket-price/,with_meal total minus catering line from IRCTC breakdown (third-party record)
+22301,HWH,NJP,EC,with_meal,2845,,,,,,561,2026-11-11,https://vandebharatexpress.info/booking/ticket-price/,IRCTC fare enquiry as recorded by a third-party site
+22301,HWH,NJP,EC,no_meal,2412,,,,,,561,2026-11-11,https://vandebharatexpress.info/booking/ticket-price/,with_meal total minus catering line (third-party record)
+22436,NDLS,BSB,CC,with_meal,1835,,,,,,771,2026-11-11,https://vandebharatexpress.info/booking/ticket-price/,IRCTC fare enquiry as recorded by a third-party site
+22436,NDLS,BSB,CC,no_meal,1472,,,,,,771,2026-11-11,https://vandebharatexpress.info/booking/ticket-price/,with_meal total minus catering line (third-party record)
+22436,NDLS,BSB,EC,with_meal,3385,,,,,,771,2026-11-11,https://vandebharatexpress.info/booking/ticket-price/,IRCTC fare enquiry as recorded by a third-party site
+22436,NDLS,BSB,EC,no_meal,2967,,,,,,771,2026-11-11,https://vandebharatexpress.info/booking/ticket-price/,with_meal total minus catering line (third-party record)

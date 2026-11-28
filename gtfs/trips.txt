@@ -1,0 +1,5 @@
+route_id,service_id,trip_id,trip_headsign,trip_short_name,direction_id,shape_id
+VB_22301_22302,except_wednesday,22301,New Jalpaiguri Junction,22301,0,shp_22301
+VB_22301_22302,except_wednesday,22302,Howrah Junction,22302,1,shp_22302
+VB_22435_22436,except_thursday,22435,New Delhi,22435,0,shp_22435
+VB_22435_22436,except_thursday,22436,Varanasi Junction,22436,1,shp_22436

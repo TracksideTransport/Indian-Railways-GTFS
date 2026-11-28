@@ -1,0 +1,3 @@
+service_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date
+except_wednesday,1,1,0,1,1,1,1,20261128,20271127
+except_thursday,1,1,1,0,1,1,1,20261128,20271127

@@ -1,0 +1,801 @@
+{{Short description|Series of Indian semi-high speed EMU train services}}
+{{Redirect|Vande Bharat}}
+{{Use dmy dates|date=November 2026}}
+{{Use Indian English|date=November 2026}}
+{{Infobox rail service
+| name               = Vande Bharat Express
+| color              = 28457D
+| color2             = FF7220
+| image              = {{Photomontage |position=center |photo1a=Vande Bharat Express around Mumbai.jpg |photo2a=Kalaburagi_-_SMVT_Bengaluru_Vande_Bharat_Express.jpg |size=250 |spacing=2 |color=white |border=0}}
+| caption            = Vande Bharat Express trains in different liveries
+| type               = [[Inter-city rail|Inter-city]] [[Higher-speed rail|semi-high-speed rail]]
+| status             = Operating
+| locale             = India
+| predecessor        = [[Shatabdi Express]]
+| first              = {{start date and age|df=yes|2019|02|15}}
+| website            = {{URL|https://indianrail.gov.in}}
+| line_used          = [[#Services|79]]
+| class              = {{ubl|[[Indian Railways coaching stock#AC Executive Class (EC)|AC Executive Class (EC)]]|[[Indian Railways coaching stock#Chair car (CC)|Chair Car (CC)]]}}
+| access             = Yes
+| seating            = {{ubl|[[Train seat#Rotating cross seats|Rotating cross seats]] (EC)|[[Train seat#Cross seats|Cross seats]] (CC)}}
+| catering           = On-board catering
+| observation        = [[Window#Fixed|Wide fixed windows]]
+| entertainment      = {{Hlist|[[AC power plugs and sockets: British and related types#Indian IS 1293|Electric outlets]]|[[infotainment system]]|[[LED|reading light]]|[[Wi-Fi]]}}
+| baggage            = Overhead racks
+| otherfacilities    = {{plainlist|
+*[[Airconditioning]]
+*[[Automatic door]]s
+*[[Future of rail transport in India#Bio-toilets in all trains|Bio-vacuum toilets]]
+*[[Closed-circuit television|CCTV]]
+*[[Odour]] control
+*[[Window blind|Roller blinds]]
+*[[Tap water|Sensor-based water taps]]
+*[[Smoke alarm]]s}}
+| stock              = [[Vande Bharat (trainset)|Vande Bharat]]
+| gauge              = {{track gauge|1,676mm|allk=on}} [[broad gauge]]
+| el                 = {{25 kV 50 Hz}} via [[overhead line]]
+| speed              = {{ubl|{{cvt|160|km/h}} (maximum)|{{cvt|83|km/h}}<ref>{{cite news |title=Vande Bharat Express averages 83 kmph, falls short of its top speed of 130 kmph |url=https://www.livemint.com/news/india/vande-bharat-express-averages-83-kmph-falls-short-of-its-top-speed-of-130-kmph-here-s-why-11681807481923.html |work=[[Livemint]] |date=18 April 2023 |access-date=7 March 2024 |archive-date=17 March 2024 |archive-url=https://web.archive.org/web/20240317062159/https://www.livemint.com/news/india/vande-bharat-express-averages-83-kmph-falls-short-of-its-top-speed-of-130-kmph-here-s-why-11681807481923.html |url-status=live }}</ref><ref>{{cite news |title=Built to hit 180 kmph, Why do Vande Bharat Express trains run at 83 kmph average speed? RTI reply reveals |url=https://www.financialexpress.com/business/railways-built-to-hit-180-kmph-why-do-vande-bharat-express-trains-run-at-83-kmph-average-speed-rti-reply-reveals-3051648/ |newspaper=[[The Financial Express (India)|The Financial Express]] |date=19 April 2023 |access-date=7 March 2024 |archive-date=19 April 2024 |archive-url=https://web.archive.org/web/20240419053810/https://www.financialexpress.com/business/railways-built-to-hit-180-kmph-why-do-vande-bharat-express-trains-run-at-83-kmph-average-speed-rti-reply-reveals-3051648/ |url-status=live }}</ref> (average)}}
+| trainlength        = {{ubl|{{cvt|192|m}} (8 coaches)|{{cvt|384|m}} (16 coaches)|{{cvt|480|m}} (20 coaches)}}
+| owners             = Indian Railways
+}}
+'''Vande Bharat Express''' is a medium to long-distance [[higher-speed rail|semi-high speed]] [[Express trains in India#Superfast|express train]] service operated by the [[Indian Railways]]. It is a [[Indian Railways#Ticketing and fares|reserved]], [[air-conditioned]] [[chair car]] service connecting cities that are less than {{cvt|800|km}} apart or take less than ten hours to travel with existing services. The first commercial service of Vande Bharat was officially inaugurated on 15 February 2019 by Prime Minister [[Narendra Modi]].
+
+The [[Vande Bharat (trainset)|trainsets]] are self-propelling [[electric multiple units]] (EMUs) in eight, sixteen or twenty coach configurations. They were introduced as part of the [[Make in India]] initiative by the [[Government of India|Indian government]], and are designed and manufactured by the state-owned [[Integral Coach Factory]] in [[Chennai]]. Introduced in 2018, the trainsets achieved speeds up to {{cvt|183|km/h}} during trial runs. However, the maximum operational speed is restricted to {{cvt|160|km/h}}, which is achieved by the [[Rani Kamalapati (Habibganj)–Hazrat Nizamuddin Vande Bharat Express|Rani Kamalapati–Hazrat Nizamuddin]] and [[Hazrat Nizamuddin-Khajuraho Vande Bharat Express|Hazrat Nizamuddin-Khajuraho]] services on the [[Tughlakabad railway station|Tughlakabad]]{{ndash}}[[Agra Cantonment railway station|Agra]] section. This is the highest operational speed on the Indian Railways network, shared with [[Gatimaan Express]] over the same section. The train is capable of faster acceleration and deceleration, and it went from [[0 to 60 mph|0 to 100 km/h]] in 52 seconds during trial runs.
+
+[[Vande Bharat Sleeper Express|Vande Bharat sleeper]] services operating dedicated [[Vande Bharat (sleeper trainset)|sleeper trainsets]], were inaugurated in January 2026. These trains consist of sixteen air-conditioned [[Sleeping car|sleeper]] coaches.
+
+== History ==
+=== Efforts to increase speed ===
+In 1960, the [[Indian Railway Board]] commissioned a study to increase the speed of its trains, which was restricted to {{cvt|96|km/h}} on the existent [[broad gauge]] lines.<ref name="HT">{{cite news|url=https://www.hindustantimes.com/india-news/railways-golden-girl-50-years-of-the-rajdhani/story-YycT0iir0GObqjuCUqrhKL.html|title=Railways golden girl: 50 years of the Rajdhani story|newspaper=[[The Hindustan Times]]|date=9 March 2019|access-date=1 December 2023|archive-date=6 January 2024|archive-url=https://web.archive.org/web/20240106142048/https://www.hindustantimes.com/india-news/railways-golden-girl-50-years-of-the-rajdhani/story-YycT0iir0GObqjuCUqrhKL.html|url-status=live}}</ref> The [[Research Design and Standards Organisation]] was tasked with achieving a target speed of {{cvt|160|km/h}} and an intermediate target of {{cvt|120|km/h}} for passenger trains. [[Rajdhani Express]] trains, capable of reaching speeds of up to {{cvt|120|km/h}}, were introduced in 1969. The [[Integral Coach Factory]] (ICF) at [[Madras]] manufactured the coaches, which were hauled by [[diesel locomotive]]s.<ref>{{cite report|url=https://indianrailways.gov.in/railwayboard/uploads/directorate/finance_budget/Previous%20Budget%20Speeches/1969-70.pdf|title=Railway Budget of 1969–70|work=[[Indian Railways]]|access-date=1 December 2023|archive-date=15 April 2015|archive-url=https://web.archive.org/web/20150415063519/http://www.indianrailways.gov.in/railwayboard/uploads/directorate/finance_budget/Previous%20Budget%20Speeches/1969-70.pdf|url-status=live}}</ref><ref>{{cite news|url=https://timesofindia.indiatimes.com/city/kolkata/kolkata-loses-last-connect-to-first-rajdhani/articleshow/52386071.cms|title=Kolkata loses last connect to first Rajdhani|date=22 May 2016|newspaper=[[The Times of India]]|access-date=1 December 2023|archive-date=6 January 2024|archive-url=https://web.archive.org/web/20240106172924/https://timesofindia.indiatimes.com/city/kolkata/kolkata-loses-last-connect-to-first-rajdhani/articleshow/52386071.cms|url-status=live}}</ref> With the introduction of [[Indian locomotive class WAP-1|WAP-1]] [[electric locomotives]], [[Shatabdi Express]] trains, introduced in 1988, were capable of running at a maximum speed of {{cvt|130|km/h}}.<ref>{{cite report|url=https://secr.indianrailways.gov.in/uploads/files/1596785062728-Locomotive_comp.pdf|title=WAP-1 locomotive|work=[[South East Central Railway]]|date=9 October 1989|access-date=1 December 2023|archive-date=15 March 2024|archive-url=https://web.archive.org/web/20240315030913/https://secr.indianrailways.gov.in/uploads/files/1596785062728-Locomotive_comp.pdf|url-status=live}}</ref><ref>{{cite news|url=https://timesofindia.indiatimes.com/india/shatabdi-is-the-heart-of-indian-railways/articleshow/20505432.cms?from=mdr|newspaper=[[The Times of India]]|title='Shatabdi is the heart of Indian railways'|access-date=1 December 2023|date=30 May 2014|archive-date=11 January 2024|archive-url=https://web.archive.org/web/20240111134912/https://timesofindia.indiatimes.com/india/shatabdi-is-the-heart-of-indian-railways/articleshow/20505432.cms?from=mdr|url-status=live}}</ref><ref>{{cite news|url=https://economictimes.indiatimes.com/industry/transportation/railways/trains-faster-than-rajdhani-shatabdi-on-the-cards/next-gen-trains/slideshow/62615006.cms|title=Trains faster than Rajdhani, Shatabdi on the cards|newspaper=[[The Economic Times]]|date=23 January 2018|access-date=5 November 2022|archive-date=5 November 2022|archive-url=https://web.archive.org/web/20221105093109/https://economictimes.indiatimes.com/industry/transportation/railways/trains-faster-than-rajdhani-shatabdi-on-the-cards/next-gen-trains/slideshow/62615006.cms|url-status=live}}</ref> From the late 1990s, the [[ICF coach]]es began to be replaced by the safer [[LHB coach]]es designed by [[Linke-Hofmann-Busch]] of Germany.<ref>{{cite journal|date=April 2017|title=Indian Railways Passenger Coaches: Safety Features and Technologies Adopted|url=http://www.ijetsr.com/images/short_pdf/1492945632_nitttr232_Ijetsr_skype.pdf|journal=International Journal of Engineering Technology Science and Research|access-date=27 February 2018|archive-url=https://web.archive.org/web/20180228041703/http://www.ijetsr.com/images/short_pdf/1492945632_nitttr232_Ijetsr_skype.pdf|archive-date=28 February 2018|url-status=live}}</ref><ref>{{cite news|last=Debroy|first=Bibek|date=9 February 2018|title=A 70-Year-Old Vs a 30-Year-Old: LHB Coaches Perform Better than ICF Ones|newspaper=[[Business Standard]]|url=https://www.business-standard.com/article/opinion/a-70-year-old-vs-a-30-year-old-lhb-coaches-perform-better-than-icf-ones-118020801725_1.html|url-access=subscription|access-date=6 June 2023|archive-date=29 April 2023|archive-url=https://web.archive.org/web/20230429153338/https://www.business-standard.com/article/opinion/a-70-year-old-vs-a-30-year-old-lhb-coaches-perform-better-than-icf-ones-118020801725_1.html|url-status=live}}</ref>
+
+[[File:Spanish Talgo Train is starting its 3rd leg of trial between Delhi and Mumbai, at New Delhi Railway Station on August 01, 2016.jpg|thumb|left|[[Talgo]] train at [[New Delhi railway station]] during trials in 2016]]
+
+In December 2009, the [[Ministry of Railways (India)|Ministry of Railways]] of the [[Government of India]] envisaged the implementation of high-speed rail projects to provide passenger services at {{cvt|250–350|km/h}} through the upgradation of existing tracks, construction of new lines and introduction of high speed trainsets.<ref name="IR9">{{cite report|date=18 December 2009|title=Indian Railways: Vision 2020|url=http://www.indianrailways.gov.in/railwayboard/uploads/directorate/infra/downloads/VISION_2020_Eng_SUBMITTED_TO_PARLIAMENT.pdf|access-date=29 November 2014|work=[[Indian Railways]]|archive-date=3 March 2016|archive-url=https://web.archive.org/web/20160303220915/http://www.indianrailways.gov.in/railwayboard/uploads/directorate/infra/downloads/VISION_2020_Eng_SUBMITTED_TO_PARLIAMENT.pdf|url-status=live}}</ref><ref>{{cite news|title=India getting ready for bullet trains|newspaper=[[Central Chronicle]]|url=http://www.centralchronicle.com/viewnews.asp?articleID=23851|date=18 December 2009|access-date=1 December 2023|archive-url=https://web.archive.org/web/20110717050836/http://www.centralchronicle.com/viewnews.asp?articleID=23851|archive-date=17 July 2011}}</ref> In the 2014 [[Railway budget of India|railway budget]], a proposal was made to introduce services operating at a speed of {{cvt|160–200|km/h}} connecting major cities.<ref>{{cite news|date=8 July 2014|title=Rail Budget 2014: High-speed trains proposed to connect major cities|newspaper=[[The Economic Times]]|url=https://economictimes.indiatimes.com/industry/transportation/railways/rail-budget-2014-high-speed-trains-proposed-to-connect-major-cities/articleshow/38006664.cms|access-date=19 May 2023|issn=0013-0389|archive-date=4 September 2024|archive-url=https://web.archive.org/web/20240904162531/https://economictimes.indiatimes.com/industry/transportation/railways/rail-budget-2014-high-speed-trains-proposed-to-connect-major-cities/articleshow/38006664.cms|url-status=live}}</ref> [[Gatimaan Express]], introduced in 2016, achieved speeds of {{cvt|160|km/h}} in a sector between [[Delhi]] and [[Agra]].<ref>{{cite news|title=200 km in 90 mins: Delhi-Agra high speed train sets new speed record|url=http://articles.economictimes.indiatimes.com/2014-07-03/news/51057656_1_speed-record-fastest-train-passenger-train|access-date=10 July 2014|newspaper=[[The Economic Times]]|date=3 July 2014|archive-date=11 July 2014|archive-url=https://archive.today/20140711111937/http://articles.economictimes.indiatimes.com/2014-07-03/news/51057656_1_speed-record-fastest-train-passenger-train|url-status=dead}}</ref>
+
+In the mid-2010s, the [[Indian Railways]] sought [[request for qualifications]] to jointly manufacture five thousand electric multiple units sets with interested international and domestic parties.<ref>{{cite news|date=2 May 2017|title=Indian Railways to invite bids for manufacturing modern coaches|url=https://www.thestatesman.com/business/indian-railways-to-invite-bids-for-manufacturing-modern-coaches-1493700790.html|access-date=19 May 2023|newspaper=[[The Statesman (India)|The Statesman]]|archive-date=4 September 2024|archive-url=https://web.archive.org/web/20240904162410/https://www.thestatesman.com/business/indian-railways-to-invite-bids-for-manufacturing-modern-coaches-1493700790.html|url-status=live}}</ref> In 2015, [[Talgo]] conducted trial runs on the [[New Delhi–Mumbai main line|Delhi{{ndash}}Mumbai line]], completing the journey in ten hours, almost six hours quicker than the existing fastest train and achieved an average speed of {{cvt|117.5|km/h}}.<ref>{{cite news|last=Dhoot|first=Vikas|date=24 July 2015|title=Train from Spain: Government considering Talgo proposal to run trial runs of faster trains between Mumbai, Delhi|newspaper=[[The Economic Times]]|url=https://economictimes.indiatimes.com/industry/transportation/railways/train-from-spain-government-considering-talgo-proposal-to-run-trial-runs-of-faster-trains-between-mumbai-delhi/articleshow/48195747.cms|access-date=24 July 2015|archive-date=25 July 2015|archive-url=https://web.archive.org/web/20150725225233/http://economictimes.indiatimes.com/industry/transportation/railways/train-from-spain-government-considering-talgo-proposal-to-run-trial-runs-of-faster-trains-between-mumbai-delhi/articleshow/48195747.cms|url-status=live}}</ref><ref>{{cite news |last=K Mehta |first=Manthan |date=11 September 2016 |title=Talgo completes New Delhi-Mumbai Central trial run in less than 12 hours |url=https://timesofindia.indiatimes.com/city/mumbai/talgo-completes-new-delhi-mumbai-central-trial-run-in-less-than-12-hours/articleshow/54273783.cms |location= |work=[[The Times of India]] |url-status=live |archive-url=https://web.archive.org/web/20250715081607/https://timesofindia.indiatimes.com/city/mumbai/talgo-completes-new-delhi-mumbai-central-trial-run-in-less-than-12-hours/articleshow/54273783.cms |archive-date=15 July 2025 |access-date=1 March 2026}}</ref> However, the deal never materialised due to concerns such as the adaptability of [[rolling stock]], higher procurement and maintenance costs and robustness.<ref>{{cite news|first=Rakesh|last=Ranjan|date=2 January 2018|title=Talgo high-speed trains stop in their tracks after government waves red flag|url=https://www.indiatoday.in/mail-today/story/no-talgo-trains-government-tender-process-1120294-2018-01-02|access-date=22 August 2021|work=[[India Today]]|archive-date=22 August 2021|archive-url=https://web.archive.org/web/20210822213349/https://www.indiatoday.in/mail-today/story/no-talgo-trains-government-tender-process-1120294-2018-01-02|url-status=live}}</ref>
+
+=== Vande Bharat trainset ===
+After foreign proposals for the proposed semi-high-speed trains were unsuccessful, the government decided to develop the trainsets locally as a part of the [[Make in India]] campaign.<ref>{{cite news|url=https://timesofindia.indiatimes.com/business/india-business/rdso-design-light-aluminum-coaches-of-train-18-which-can-cruise-at-200-kmph/articleshow/92405563.cms|title=RDSO design light aluminum coaches of Train-18 which can cruise at 200 KMPH|newspaper=[[The Times of India]]|date=23 June 2022|archive-date=4 September 2024|access-date=26 February 2023|archive-url=https://web.archive.org/web/20240904162408/https://timesofindia.indiatimes.com/business/india-business/rdso-design-light-aluminum-coaches-of-train-18-which-can-cruise-at-200-kmph/articleshow/92405563.cms|url-status=live}}</ref> A team led by [[Sudhanshu Mani]] worked on the development of the trainset at ICF. The prototypes were tested in 2018 and reached speeds of up to {{cvt|183|km/h}} in trials.<ref name="Glass">{{cite news|title=Vande Bharat clocks 183 km but glass filled to the brim with water stays stable|url=https://economictimes.indiatimes.com/news/new-updates/watch-vande-bharat-clocks-183-km-but-glass-filled-to-the-brim-with-water-stays-stable/articleshow/94026983.cms|access-date=31 October 2023|newspaper=[[The Economic Times]]|date=6 September 2022|archive-date=4 September 2024|archive-url=https://web.archive.org/web/20240904162431/https://economictimes.indiatimes.com/news/new-updates/watch-vande-bharat-clocks-183-km-but-glass-filled-to-the-brim-with-water-stays-stable/articleshow/94026983.cms|url-status=live}}</ref> Christened as Train 18 initially, these trainsets were later renamed to [[Vande Bharat (trainset)|Vande Bharat]].<ref>{{cite news|date=27 January 2019|title=Train 18 named Vande Bharat Express: Piyush Goyal|newspaper=[[The Economic Times]]|url=https://economictimes.indiatimes.com/industry/transportation/railways/train-18-named-vande-bharat-express-piyush-goyal/articleshow/67709409.cms|access-date=20 May 2023|issn=0013-0389|archive-date=4 September 2024|archive-url=https://web.archive.org/web/20240904152211/https://economictimes.indiatimes.com/industry/transportation/railways/train-18-named-vande-bharat-express-piyush-goyal/articleshow/67709409.cms|url-status=live}}</ref>
+
+[[File:The Prime Minister, Shri Narendra Modi flagging off the first Semi High Speed Train “Vande Bharat Express”, at New Delhi Railway Station on February 15, 2019.jpg|thumb|Inauguration of the first commercial service from [[New Delhi railway station|New Delhi]] to [[Varanasi railway station|Varanasi]] by the [[Prime Minister of India|prime minister]] on 15 February 2019]]
+
+On 15 February 2019, the [[New Delhi–Varanasi Vande Bharat Express|first]] Vande Bharat Express, plying between [[New Delhi railway station|New Delhi]] and [[Varanasi railway station|Varanasi]], was flagged off at the [[New Delhi railway station]] by the [[Prime Minister of India|Indian prime minister]] [[Narendra Modi]].<ref>{{cite news|date=15 February 2019|title=Vande Bharat Express flagged off: How to book, fares and more|url=https://www.hindustantimes.com/india-news/vande-bharat-express-flagged-off-how-to-book-fares-and-more/story-WJIT6vuRhVGZwf1jwdtnKJ.html|access-date=20 May 2023|newspaper=[[The Hindustan Times]]|archive-date=4 September 2024|archive-url=https://web.archive.org/web/20240904154242/https://www.hindustantimes.com/india-news/vande-bharat-express-flagged-off-how-to-book-fares-and-more/story-WJIT6vuRhVGZwf1jwdtnKJ.html|url-status=live}}</ref><ref>{{cite news|url=https://www.businesstoday.in/current/economy-politics/train-18-pm-modi-to-flag-off-vande-bharat-express-on-february-15-from-new-delhi/story/317978.html|title=Train 18: PM Modi to flag off Vande Bharat Express on February 15 from New Delhi|work=[[Business Today (India)|Business Today]]|date=7 February 2019|access-date=17 February 2019|archive-date=7 February 2019|archive-url=https://web.archive.org/web/20190207131914/https://www.businesstoday.in/current/economy-politics/train-18-pm-modi-to-flag-off-vande-bharat-express-on-february-15-from-new-delhi/story/317978.html|url-status=live}}</ref> The train covered a distance of {{cvt|759|km}} in eight hours at an average speed of {{cvt|95|km/h}} and reduced the existing travel time along the route by 15%.<ref>{{cite news|title=Train 18, India's first engine-less train, set to hit tracks on October 29|date=24 October 2018|url=https://indianexpress.com/article/india/train-18-indias-first-engine-less-train-set-to-hit-tracks-on-october-29-5415892/|newspaper=[[The Indian Express]]|access-date=1 December 2023|archive-date=6 November 2018|archive-url=https://web.archive.org/web/20181106233913/https://indianexpress.com/article/india/train-18-indias-first-engine-less-train-set-to-hit-tracks-on-october-29-5415892/|url-status=live}}</ref> In October 2019, the [[New Delhi–Shri Mata Vaishno Devi Katra Vande Bharat Express|second service]] was launched between New Delhi and [[Shri Mata Vaishno Devi Katra railway station|Katra]].<ref>{{cite news|title=Vande Bharat Express: Reach Katra in 8 hours from Delhi - Amit Shah flags off Vande Bharat Express|url=https://economictimes.indiatimes.com/industry/transportation/railways/vande-bharat-express-reach-katra-in-8-hours-from-delhi/amit-shah-flags-off-vande-bharat-express/slideshow/71418210.cms|date=3 October 2019|access-date=20 May 2023|newspaper=[[The Economic Times]]|archive-date=4 September 2024|archive-url=https://web.archive.org/web/20240904154332/https://economictimes.indiatimes.com/videodash.cms?msid=111634658&fullScreenHide=true&autostart=1&poster=https://img.etimg.com/photo/112498152.cms&gaenable=1&skipad=0&section=popupvideo&pagesection=livetv.et-now&title=ETNow%20Live%20Tv&audio=1&tpname=popupvideo|url-status=live}}</ref>
+
+After the inauguration of the first two services, the Indian Railways temporarily halted the production of new train-sets owing to internal issues.<ref>{{cite news|title=Fresh Tender System For Vande Bharat Express After 'Favouritism Charges'|url=https://www.ndtv.com/india-news/railways-introduces-fresh-tender-system-for-vande-bharat-express-after-favouritism-charges-2070639|access-date=30 June 2023|work=[[NDTV]]|agency=[[Press Trust of India]]|date=16 July 2019|archive-date=21 May 2023|archive-url=https://web.archive.org/web/20230521181015/https://www.ndtv.com/india-news/railways-introduces-fresh-tender-system-for-vande-bharat-express-after-favouritism-charges-2070639|url-status=live}}</ref> In 2019, the production resumed after a lower cost revision was agreed for the upgrades required.<ref>{{cite news|date=4 September 2019|title=40 new Vande Bharat Express trains by 2022|url=https://www.hindustantimes.com/india-news/40-new-vande-bharat-express-trains-by-2022/story-jOMnZOLenfRUpZeajC3D7O.html|access-date=20 May 2023|newspaper=[[The Hindustan Times]]|archive-date=4 September 2024|archive-url=https://web.archive.org/web/20240904152245/https://www.hindustantimes.com/india-news/40-new-vande-bharat-express-trains-by-2022/story-jOMnZOLenfRUpZeajC3D7O.html|url-status=live}}</ref> The second generation trainsets entered service in September 2022.<ref>{{cite news|date=30 September 2022|title=Vande Bharat Express 2.0: PM flags off a new train between Gandhinagar and Mumbai, here's all to know|url=https://www.businesstoday.in/latest/economy/story/vande-bharat-express-20-pm-modi-flags-off-new-train-between-gandhinagar-and-mumbai-348690-2022-09-30|access-date=5 December 2022|work=[[Business Today (India)|Business Today]]|archive-date=5 December 2022|archive-url=https://web.archive.org/web/20221205053339/https://www.businesstoday.in/latest/economy/story/vande-bharat-express-20-pm-modi-flags-off-new-train-between-gandhinagar-and-mumbai-348690-2022-09-30|url-status=live}}</ref> In December 2023, the Government announced a target to have 4,500 Vande Bharat trains by 2047.<ref>{{cite news|date=16 December 2023|title=Indian Railways to introduce Vande Bharat Express trains on these routes|url=https://www.livemint.com/news/vande-bharat-express-indian-railways-to-introduce-semi-high-speed-trains-on-these-routes-details-here-11702356159501.html|access-date=5 March 2024|work=[[Livemint]]|archive-date=4 March 2024|archive-url=https://web.archive.org/web/20240304101256/https://www.livemint.com/news/vande-bharat-express-indian-railways-to-introduce-semi-high-speed-trains-on-these-routes-details-here-11702356159501.html|url-status=live}}</ref> As the Vande Bharat trains operated faster services connecting cities, the trains were planned to eventually replace the existing Shatabdi and Rajdhani express trains.<ref name="FE1"/><ref>{{cite web |title=Vande Bharat Express will take the place of Rajdhani and Shatabdi|url=https://navbharattimes.indiatimes.com/business/railway/vande-bharat-trains-to-replace-shatabdi-and-rajdhani-know-what-is-the-plan-of-railway/articleshow/103949723.cms |access-date=2 January 2025 |archive-date=2 January 2025 |archive-url=https://web.archive.org/web/20250102074547/https://navbharattimes.indiatimes.com/business/railway/vande-bharat-trains-to-replace-shatabdi-and-rajdhani-know-what-is-the-plan-of-railway/articleshow/103949723.cms |url-status=live }}</ref>
+
+The ICF was involved in the development a [[Vande Bharat (sleeper trainset)|new version]] of the Vande Bharat trainset equipped with air-conditioned [[Sleeping car|sleeper car]]s.<ref name="FE1">{{cite news|url=https://www.financialexpress.com/business/railways-vande-bharat-may-soon-replace-rajdhani-and-shatabdi-in-conversation-with-bg-mallya-gm-at-icf-chennai-3003676/|title='Vande Bharat may soon replace Rajdhani and Shatabdi' — In conversation with BG Mallya, GM at ICF, Chennai|date=9 March 2023|access-date=1 December 2023|work=[[The Financial Express (India)|The Financial Express]]|archive-date=6 June 2023|archive-url=https://web.archive.org/web/20230606194706/https://www.financialexpress.com/business/railways-vande-bharat-may-soon-replace-rajdhani-and-shatabdi-in-conversation-with-bg-mallya-gm-at-icf-chennai-3003676/|url-status=live}}</ref> The first prototype was rolled out by [[BEML]] in September 2024,<ref name="IE">{{cite news|date=2 September 2024|title=First Vande Bharat sleeper train to run in three months in Karnataka: Vaishnaw|url=https://www.newindianexpress.com/states/karnataka/2024/Sep/02/first-vande-bharat-sleeper-train-to-run-in-three-months-in-karnataka-vaishnaw|access-date=2 September 2024|newspaper=[[The New Indian Express]]|archive-date=3 September 2024|archive-url=https://web.archive.org/web/20240903023937/https://www.newindianexpress.com/states/karnataka/2024/Sep/02/first-vande-bharat-sleeper-train-to-run-in-three-months-in-karnataka-vaishnaw|url-status=live}}</ref><ref name="FE">{{cite news|date=29 August 2024|title=Vande Bharat sleeper coaches to be dispatched from Bengaluru's BEML soon|url=https://www.financialexpress.com/business/railways-vande-bharat-sleeper-coaches-to-be-dispatched-from-bengalurus-beml-soon-check-launch-date-latest-updates-here-3595589/|access-date=2 September 2024|newspaper=[[The Financial Express (India)|The Financial Express]]|archive-date=2 September 2024|archive-url=https://web.archive.org/web/20240902010959/https://www.financialexpress.com/business/railways-vande-bharat-sleeper-coaches-to-be-dispatched-from-bengalurus-beml-soon-check-launch-date-latest-updates-here-3595589/|url-status=live}}</ref><ref>{{cite news|date=1 September 2024|title='Best in the world': Railway minister Ashwini Vaishnav unveils Vande Bharat sleeper coach in Bengaluru|url=https://www.hindustantimes.com/cities/bengaluru-news/best-in-the-world-railway-minister-unveils-vande-bharat-sleeper-coach-in-bengaluru-101725176621433.html|access-date=2 September 2024|newspaper=[[The Hindustan Times]]|archive-date=1 September 2024|archive-url=https://web.archive.org/web/20240901083801/https://www.hindustantimes.com/cities/bengaluru-news/best-in-the-world-railway-minister-unveils-vande-bharat-sleeper-coach-in-bengaluru-101725176621433.html|url-status=live}}</ref> and commercial services began in January 2026.<ref>{{cite news |last=Joshi |first=Mahima |date=17 January 2026 |url=https://www.news18.com/india/pm-modi-flags-off-indias-first-vande-bharat-sleeper-train-between-guwahati-and-howrah-9838298.html |title=PM Modi Flags Off India's First Vande Bharat Sleeper Train Between Guwahati And Howrah |work=[[News 18]] |access-date=17 January 2026}}</ref>
+
+== Rolling stock ==
+{{see|Vande Bharat (trainset)}}
+
+Vande Bharat Express uses electric multiple units trainsets manufactured by the Integral Coach Factory in Chennai.<ref>{{cite report|url=https://rdso.indianrailways.gov.in/works/uploads/File/VANDE_BHARAT_Volume_2.pdf|title=RDSO Specification|access-date=21 March 2023|work=[[Research Design and Standards Organisation]]|archive-date=15 March 2023|archive-url=https://web.archive.org/web/20230315084602/https://rdso.indianrailways.gov.in/works/uploads/File/VANDE_BHARAT_Volume_2.pdf|url-status=live}}</ref> The trainsets have eight, sixteen or twenty [[chair car]]s.<ref>{{cite news|date=27 March 2018|title=Indian Railways enters new league! Swanky 160 kmph engine-less Make in India train is too good; 15 features|url=https://www.financialexpress.com/photos/business-gallery/1112743/train-18-indian-railways-self-propelled-160kmph-speed-features-images-make-in-india/|access-date=20 May 2023|newspaper=[[The Financial Express (India)|The Financial Express]]|archive-date=4 March 2023|archive-url=https://web.archive.org/web/20230304191611/https://www.financialexpress.com/photos/business-gallery/1112743/train-18-indian-railways-self-propelled-160kmph-speed-features-images-make-in-india/|url-status=live}}</ref> A standard sixteen car rake consists of two [[Control car|driving trailer coaches]], one each on every end along with two non-driver trailer coaches, four trailer coaches with [[Pantograph (transport)|pantograph]]s and eight [[Motor coach (rail)|motor coaches]].<ref>{{cite report|url=https://rdso.indianrailways.gov.in/uploads/VBE_Trainset(V2)_Maintenance_Manual_Volume_II_Chapter1_Introduction_Draft(3).pdf|title=VBE Maintenance Manual Volume II|work=[[Indian Railways]]|access-date=1 December 2023|archive-date=4 September 2024|archive-url=https://web.archive.org/web/20240904150833/https://rdso.indianrailways.gov.in/uploads/VBE_Trainset(V2)_Maintenance_Manual_Volume_II_Chapter1_Introduction_Draft(3).pdf|url-status=live}}</ref> A second generation sixteen car trainset weighs 392 tonnes and costs {{INRConvert|115|c}}.<ref>{{cite news|url=https://www.financialexpress.com/infrastructure/railways/new-upgraded-ande-bharat-trains-to-cost-about-rs-115-crore-officials/2540671/|title=New, upgraded Vande Bharat trains to cost about Rs 115 crore: Officials|date=28 May 2022|access-date=20 May 2023|newspaper=[[The Financial Express (India)|The Financial Express]]|archive-date=7 February 2023|archive-url=https://web.archive.org/web/20230207172159/https://www.financialexpress.com/infrastructure/railways/new-upgraded-ande-bharat-trains-to-cost-about-rs-115-crore-officials/2540671/|url-status=live}}</ref><ref>{{cite news|date=10 September 2022|title=Vande Bharat train gets safety nod, likely to be flagged off on September 30|url=https://www.hindustantimes.com/india-news/vande-bharat-train-gets-safety-nod-likely-to-be-flagged-off-on-september-30-101662834491749.html|access-date=5 December 2022|newspaper=[[The Hindustan Times]]|archive-date=5 December 2022|archive-url=https://web.archive.org/web/20221205051831/https://www.hindustantimes.com/india-news/vande-bharat-train-gets-safety-nod-likely-to-be-flagged-off-on-september-30-101662834491749.html|url-status=live}}</ref> The chassis of a coach is {{cvt|23|m}} long, and is made of [[stainless steel]].<ref>{{cite news|last=Gupta|first=Moushumi Das|date=23 October 2022|title=Hi-tech machines, 9,000+ workforce — inside Integral Coach Factory making Vande Bharat trains|url=https://theprint.in/india/hi-tech-machines-9000-workforce-inside-integral-coach-factory-making-vande-bharat-trains/1175653/|access-date=24 October 2022|work=[[The Print]]|archive-date=23 October 2022|archive-url=https://web.archive.org/web/20221023215952/https://theprint.in/india/hi-tech-machines-9000-workforce-inside-integral-coach-factory-making-vande-bharat-trains/1175653/|url-status=live}}</ref>
+
+During the trial runs, the trainsets had clocked speeds of up to {{cvt|183|km/h}} with an acceleration of {{cvt|0-100|km/h}} in 52 seconds.<ref name="Glass"/><ref>{{cite press release|url=https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/jan/doc2023116152601.pdf|title=Vande Bharat Express: A Make in India Success Story|date=16 January 2023|access-date=13 November 2023|work=[[Government of India]]|archive-date=11 November 2023|archive-url=https://web.archive.org/web/20231111130129/http://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/jan/doc2023116152601.pdf|url-status=live}}</ref> The operational speed is limited due to track restrictions, halts and traffic congestion. The maximum operational speed of {{cvt|160|km/h}} is achieved by the [[Rani Kamalapati (Habibganj)–Hazrat Nizamuddin Vande Bharat Express]] and [[Hazrat Nizamuddin-Khajuraho Vande Bharat Express]] on the {{cvt|174|km}} [[Tughlakabad railway station|Tughlakabad]]{{ndash}}[[Agra Cantonment railway station|Agra]] section.<ref>{{cite news|url=https://www.freepressjournal.in/bhopal/vande-bharat-express-trains-running-at-average-speed-of-83-kmph-against-permissible-limit-of-130-kmph-reveals-rti-reply-filed-in-mp|title=Vande Bharat Express trains running at average speed of 83&nbsp;kph against permissible limit of 130&nbsp;kph, reveals RTI reply filed in MP|work=[[Free Press Journal]]|date=17 April 2023|access-date=1 December 2023|archive-date=4 September 2024|archive-url=https://web.archive.org/web/20240904150837/https://www.freepressjournal.in/bhopal/vande-bharat-express-trains-running-at-average-speed-of-83-kmph-against-permissible-limit-of-130-kmph-reveals-rti-reply-filed-in-mp|url-status=live}}</ref>
+
+== Facilities ==
+{{Multiple image
+|image2      = Interiors of the 2nd Generation of the Vande Bharat Express trains.jpg
+|caption2    = AC Chair Car (CC)
+|image1      = Executive Chair Car Interiors of the 2nd Generation of Vande Bharat Express trains.jpg
+|caption1    = AC Executive Class (EC)
+|total_width = 400
+}}
+
+The train has two classes of accommodation with the [[Indian Railways coaching stock#Chair car (CC)|AC Chair Car]] being the standard class and the [[Indian Railways coaching stock#AC Executive Class (EC)|AC Executive Class]] being the premium class. The executive class coach can seat 52 passengers and is equipped with [[rotating seat]]s in a 2x2 configuration.<ref>{{cite news|url=https://www.thehindu.com/news/cities/Madurai/passengers-from-southern-districts-to-get-a-new-travel-experience-on-vande-bharat-express/article67338091.ece|title=Passengers from south T.N. to get a new travel experience on Vande Bharat Expres|date=23 September 2023|newspaper=[[The Hindu]]|access-date=1 December 2023|archive-date=11 October 2023|url-access=limited|archive-url=https://web.archive.org/web/20231011202808/https://www.thehindu.com/news/cities/Madurai/passengers-from-southern-districts-to-get-a-new-travel-experience-on-vande-bharat-express/article67338091.ece|url-status=live}}</ref> The chair car coaches can seat 78 passengers per coach (limited to 44 in first and last trailer coaches) and are equipped with retractable seats in 2x3 configuration.<ref>{{cite news|url=https://timesofindia.indiatimes.com/business/india-business/new-vande-bharat-express-train-photos-features-indian-railways-new-train-2022/articleshow/93449662.cms?from=mdr|title=New Vande Bharat Express features|date=9 August 2022|newspaper=[[The Times of India]]|access-date=1 December 2023|archive-date=7 January 2024|archive-url=https://web.archive.org/web/20240107142327/https://timesofindia.indiatimes.com/business/india-business/new-vande-bharat-express-train-photos-features-indian-railways-new-train-2022/articleshow/93449662.cms?from=mdr|url-status=live}}</ref> The coaches are fully [[air conditioned]] and equipped with [[AC power plugs and sockets: British and related types#Indian IS 1293|electric outlet]]s, reading lights, [[Closed-circuit television|CCTV cameras]], [[automatic door]]s, [[Future of rail transport in India#Bio-toilets in all trains|bio-vacuum toilet]]s, [[Tap water|sensor-based water taps]] and [[Passenger information system]].<ref>{{cite news|date=20 February 2017|title=Indian Railways to roll out 'Make in India' 160 kmph self-propelled 'world-class' train sets at half the cost of import!|url=https://www.financialexpress.com/india-news/indian-railways-to-roll-out-make-in-india-160-kmph-self-propelled-world-class-train-sets-at-half-the-cost-of-imports/558791/|access-date=20 May 2023|newspaper=[[The Financial Express (India)|The Financial Express]]|archive-date=20 May 2023|archive-url=https://web.archive.org/web/20230520143845/https://www.financialexpress.com/india-news/indian-railways-to-roll-out-make-in-india-160-kmph-self-propelled-world-class-train-sets-at-half-the-cost-of-imports/558791/|url-status=live}}</ref> The coaches have wide windows with roller blinds and overhead racks for stowing luggage.<ref>{{cite press release|date=2 August 2023|title=Salient Features of Vande Bharat Express Trains|access-date=24 November 2023|work=[[Government of India]]|url=https://pib.gov.in/PressReleaseIframePage.aspx?PRID=1945080|archive-date=7 December 2023|archive-url=https://web.archive.org/web/20231207163620/https://pib.gov.in/PressReleaseIframePage.aspx?PRID=1945080|url-status=live}}</ref> The service offers onboard [[catering]] with both vegetarian and non-vegetarian meal options included in the fare as standard.<ref>{{cite news|url=https://timesofindia.indiatimes.com/city/mumbai/mumbai-goa-vande-bharat-express-video-flag-off-pm-modi-new-indian-railways-train-features-time-table/articleshow/101292467.cms|title=Mumbai-Goa Vande Bharat express flagged off|date=27 June 2023|newspaper=[[The Times of India]]|access-date=1 December 2023|archive-date=7 January 2024|archive-url=https://web.archive.org/web/20240107142328/https://timesofindia.indiatimes.com/city/mumbai/mumbai-goa-vande-bharat-express-video-flag-off-pm-modi-new-indian-railways-train-features-time-table/articleshow/101292467.cms|url-status=live}}</ref><ref>{{cite news |date=16 September 2024 |title=PM Narendra Modi to flag off 6 new Vande Bharat trains today; 20-coach Varanasi-Delhi train included |url=https://www.zeebiz.com/indian-railways/news-6-new-vande-bharat-trains-to-be-flagged-off-by-pm-narendra-modi-september-16-timings-routes-nagpur-secunderabad-kohlapur-pune-agra-cantt-varanasi-delhi-durg-vizag-pune-hubli-315312 |access-date=16 September 2024 |work=[[Zee News]] |archive-date=16 September 2024 |archive-url=https://web.archive.org/web/20240916100945/https://www.zeebiz.com/indian-railways/news-6-new-vande-bharat-trains-to-be-flagged-off-by-pm-narendra-modi-september-16-timings-routes-nagpur-secunderabad-kohlapur-pune-agra-cantt-varanasi-delhi-durg-vizag-pune-hubli-315312 |url-status=live }}</ref>
+
+== Services ==
+The first service was introduced in February 2019.<ref name="List">{{cite news|first1=Shobit|last1=Gupta|first2=Nisha|last2=Anand|title=Vande Bharat Express trains now operational on over 30 routes in India: See full list|url=https://www.hindustantimes.com/india-news/vande-bharat-express-trains-indian-railways-tarin-18-101684635320397.html|access-date=16 August 2024|newspaper=[[The Hindustan Times]]|archive-date=6 April 2024|archive-url=https://web.archive.org/web/20240406191904/https://www.hindustantimes.com/india-news/vande-bharat-express-trains-indian-railways-tarin-18-101684635320397.html|url-status=live}}</ref> 
+
+{{As of|2026|8|17}}, 81 Vande Bharat trains are in service, which includes 22 twenty-car services, 18 sixteen-car services and 39 eight-car services.<ref>{{cite web |url=https://indiarailinfo.com/trains/vande-bharat-express/vandebharat |title=Vande Bharat Express Trains |work=Indiarailinfo |access-date=17 September 2024 |archive-date=17 September 2024 |archive-url=https://web.archive.org/web/20240917112221/https://indiarailinfo.com/trains/vande-bharat-express/vandebharat |url-status=live }}</ref>
+<!-- README - EDITING GUIDELINES
+
+Please use the table to add a new service only when it starts running.
+
+Do not forget to add a reference. -->
+{{sticky header}}
+{{Static row numbers}}
+
+As of July 2026, 79 pairs of Vande Bharat Chair car trains are in service across the country, covering 79 distinct routes. Two routes—Tatanagar–Patna and Jammu Tawi–Srinagar—are served by two pairs of Vande Bharat services each.<ref>{{Cite web |date=23 July 2026 |title=Indian Railways Focused on Providing Affordable, High-Quality and Passenger-Centric Rail Services to All Sections of Society |url=https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2288381&reg=6&lang=1 |access-date=14 September 2026 |website=Press Information Bureau}}</ref>
+
+On 15 November 2026, the [[Yeswanthpur|Yeshwantpur]]–[[Margao|Madgaon]] Vande Bharat Express (trains 26655/26656) began regular commercial services via [[Mangalore]], replacing the [[Mangalore Central railway station|Mangalore Central]]–[[Margao]] service (trains 20645/20646), which made its final run on 14 November 2026. Covering 671 km with 16 coaches, it is the longest Vande Bharat chair car service in the country.<ref>{{Cite news |last=Sastry |first=Anil Kumar |date=14 November 2026 |title=Mangaluru–Madgaon–Mangaluru Vande Bharat Express does its final run on November 14 |url=https://www.thehindu.com/news/cities/Mangalore/mangaluru-madgaon-mangaluru-vande-bharat-express-does-its-final-run-on-november-14/article71701132.ece |work=The Hindu |issn=0971-751X |url-access=limited |access-date=17 November 2026}}</ref><ref name="DT-VB-Madgaon-2026">{{cite news |title=Bengaluru-Madgaon Vande Bharat Begins Regular Service via Mangaluru |url=https://dottimes.in/mangalore/bengaluru-madgaon-vande-bharat-regular-service-begins |work=Dot Times |date=16 November 2026 |access-date=17 November 2026}}</ref><ref name="DT-VB-FinalRun-2026">{{cite news |title=Mangaluru-Madgaon Vande Bharat Express Makes Final Run as Service Ends After Three Years |url=https://dottimes.in/mangalore/mangaluru-madgaon-vande-bharat-express-final-run-november-14-2026-service-discontinued |work=Dot Times |date=14 November 2026 |access-date=17 November 2026}}</ref>
+
+{|class="wikitable sortable static-row-numbers static-row-numbers-center sticky-header-multi" style="font-size: 90%;"
+|+
+!rowspan="2"|Service
+!rowspan="2"|Zone
+!rowspan="2"|Cars
+!rowspan="2"|Distance
+!rowspan="2"|Travel time
+!colspan="2"|Speed
+!rowspan="2"|Inaugural run
+|- class="static-row-header"
+!Maximum{{efn|Maximum permissible speed over different sections as approved by the [[Commission of Railway Safety|Commissioner of Railway Safety]]}}
+!Average
+|-
+|[[New Delhi–Varanasi Vande Bharat Express|New Delhi–Varanasi]]
+|[[Northern Railway zone|NR]]
+|20
+|{{cvt|759|km}}
+|8h
+|{{cvt|130|km/h}}
+|{{cvt|95|km/h}}
+|15 February 2019<ref name="List"/>
+|-
+|[[New Delhi–Shri Mata Vaishno Devi Katra Vande Bharat Express|New Delhi–SMVD Katra]]
+|[[Northern Railway zone|NR]]
+|20
+|{{cvt|655|km}}
+|8h 05m
+|{{cvt|130|km/h}}
+|{{cvt|81|km/h}}
+|3 October 2019
+|-
+|[[Mumbai Central–Gandhinagar Capital Vande Bharat Express|Mumbai Central–Gandhinagar Capital]]
+|[[Western Railway zone|WR]]
+|20
+|{{cvt|522|km}}
+|6h 25m
+|{{cvt|130|km/h}}
+|{{cvt|81|km/h}}
+|30 September 2022<ref name="List"/>
+|-
+|[[New Delhi–Amb Andaura Vande Bharat Express|New Delhi–Amb Andaura]]
+|[[Northern Railway zone|NR]]
+|16
+|{{cvt|437|km}}
+|5h 20m
+|{{cvt|130|km/h}}
+|{{cvt|79|km/h}}
+|13 October 2022<ref>{{cite press release|url=https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1867466|title=Vande Bharat Express flagged off today by Hon'ble Prime Minister – New Delhi-Amb Andaura route|work=[[Press Information Bureau]]|date=13 October 2022|access-date=17 February 2026}}</ref>
+|-
+|[[MGR Chennai Central–Mysuru Vande Bharat Express|Chennai Central–Mysuru]]
+|[[Southern Railway zone|SR]]
+|16
+|{{cvt|496|km}}
+|6h 30m
+|{{cvt|130|km/h}}
+|{{cvt|76|km/h}}
+|11 November 2022<ref>{{cite news|url=https://www.ndtv.com/south/chennai-mysore-vande-bharat-express-services-to-begin-from-november-11-3496818|title=Chennai-Mysore Vande Bharat Express Services To Begin From November 11|work=[[NDTV]]|date=7 November 2022|access-date=17 February 2026}}</ref>
+|-
+|[[Bilaspur–Nagpur Vande Bharat Express|Bilaspur–Nagpur]]
+|[[South East Central Railway zone|SECR]]
+|16
+|{{cvt|412|km}}
+|5h 30m
+|{{cvt|130|km/h}}
+|{{cvt|75|km/h}}
+|11 December 2022<ref>{{cite news|url=https://www.financialexpress.com/business/railways-indian-railways-temporarily-replaces-nagpur-bilaspur-vande-bharat-express-train-with-tejas-rake-details-inside-3089134/|title=Indian Railways temporarily replaces country's 6th Vande Bharat Express with Tejas rake|work=[[The Financial Express (India)|The Financial Express]]|date=16 May 2023|access-date=17 February 2026}}</ref>
+|-
+|[[Howrah–New Jalpaiguri Vande Bharat Express|Howrah–New Jalpaiguri]]
+|[[Eastern Railway zone|ER]]
+|16
+|{{cvt|566|km}}
+|7h 30m
+|{{cvt|130|km/h}}
+|{{cvt|75|km/h}}
+|30 December 2022<ref name="List"/>
+|-
+|[[Visakhapatnam–Secunderabad Vande Bharat Express|Visakhapatnam–Secunderabad]]
+|[[South Coast Railway zone|SCoR]]
+|20
+|{{cvt|698|km}}
+|8h 35m
+|{{cvt|130|km/h}}
+|{{cvt|81|km/h}}
+|15 January 2023<ref>{{cite news|url=https://timesofindia.indiatimes.com/city/visakhapatnam/visakhapatnam-secunderabad-vande-bharat-express-train-from-january-16/articleshow/96970189.cms|title=Visakhapatnam-Secunderabad Vande Bharat Express train from January 16|work=[[The Times of India]]|date=13 January 2023|access-date=17 February 2026}}</ref>
+|-
+|[[Mumbai CSMT–Solapur Vande Bharat Express|Mumbai CSMT–Solapur]]
+|[[Central Railway zone|CR]]
+|20
+|{{cvt|457|km}}
+|6h 30m
+|{{cvt|130|km/h}}
+|{{cvt|70|km/h}}
+|rowspan="2"|10 February 2023<ref>{{cite news |last=K Mehta |first=Manthan |date=10 February 2023 |title=Mumbai Vande Bharat Train: PM Modi flags off Vande Bharat Express trains from Mumbai to Shirdi and Solapur |url=https://timesofindia.indiatimes.com/city/mumbai/pm-modi-flags-off-vande-bharat-express-trains-from-mumbai-to-shirdi-and-solapur/articleshow/97800785.cms |work=[[Times of India]] |location= |publisher= |url-status=live |archive-url=https://web.archive.org/web/20230211030031/https://timesofindia.indiatimes.com/city/mumbai/pm-modi-flags-off-vande-bharat-express-trains-from-mumbai-to-shirdi-and-solapur/articleshow/97800785.cms |archive-date=11 February 2023 |access-date=11 March 2026}}</ref>
+|-
+|[[Mumbai CSMT–Sainagar Shirdi Vande Bharat Express|Mumbai CSMT–Sainagar Shirdi]]
+|[[Central Railway zone|CR]]
+|16
+|{{cvt|343|km}}
+|5h 10m
+|{{cvt|130|km/h}}
+|{{cvt|66|km/h}}
+|-
+|[[Rani Kamalapati (Habibganj)–Hazrat Nizamuddin Vande Bharat Express|Rani Kamalapati (Habibganj)–Hazrat Nizamuddin]]
+|[[West Central Railway zone|WCR]]
+|16
+|{{cvt|702|km}}
+|7h 36m
+|{{cvt|160|km/h}}
+|{{cvt|92|km/h}}
+|1 April 2023
+|-
+|[[Secunderabad–Tirupati Vande Bharat Express|Secunderabad–Tirupati]]
+|[[South Central Railway zone|SCR]]
+|20
+|{{cvt|662|km}}
+|8h 19m
+|{{cvt|130|km/h}}
+|{{cvt|80|km/h}}
+|rowspan="2"|8 April 2023
+|-
+|[[MGR Chennai Central–Coimbatore Vande Bharat Express|Chennai Central–Coimbatore]]
+|[[Southern Railway zone|SR]]
+|8
+|{{cvt|495|km}}
+|6h
+|{{cvt|130|km/h}}
+|{{cvt|82|km/h}}
+|-
+|[[Ajmer–Chandigarh Vande Bharat Express|Ajmer–Chandigarh]]
+|[[North Western Railway zone|NWR]]
+|20
+|{{cvt|678|km}}
+|8h 25m
+|{{cvt|130|km/h}}
+|{{cvt|81|km/h}}
+|12 April 2023
+|-
+|[[Kasaragod–Thiruvananthapuram Vande Bharat Express|Kasaragod–Thiruvananthapuram]]
+|[[Southern Railway zone|SR]]
+|20
+|{{cvt|586|km}}
+|8h 10m
+|{{cvt|110|km/h}}
+|{{cvt|72|km/h}}
+|25 April 2023
+|-
+|[[Howrah–Puri Vande Bharat Express|Howrah–Puri]]
+|[[South Eastern Railway zone|SER]]
+|20
+|{{cvt|500|km}}
+|6h 25m
+|{{cvt|130|km/h}}
+|{{cvt|78|km/h}}
+|18 May 2023
+|-
+|[[Dehradun–Anand Vihar Terminal Vande Bharat Express|Dehradun–Anand Vihar Terminal]]
+|[[Northern Railway zone|NR]]
+|8
+|{{cvt|302|km}}
+|4h 45m
+|{{cvt|110|km/h}}
+|{{cvt|64|km/h}}
+|25 May 2023
+|-
+|[[New Jalpaiguri–Guwahati Vande Bharat Express|New Jalpaiguri–Guwahati]]
+|[[Northeast Frontier Railway zone|NFR]]
+|8
+|{{cvt|407|km}}
+|5h 30m
+|{{cvt|110|km/h}}
+|{{cvt|74|km/h}}
+|29 May 2023
+|-
+|[[Mumbai CSMT–Madgaon Vande Bharat Express|Mumbai CSMT–Madgaon]]
+|[[Central Railway zone|CR]]
+|8
+|{{cvt|580|km}}
+|7h 45m
+|{{cvt|120|km/h}}
+|{{cvt|75|km/h}}
+|rowspan="5"|27 June 2023<ref>{{cite press release|url=https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1935639&reg=3&lang=2|title=Goa (Madgaon) – Mumbai Vande Bharat among 5 Vande Bharat trains flagged off by Prime Minister Narendra Modi|date=27 June 2023|access-date=1 June 2025|work=[[Press Information Bureau]]}}</ref>
+|-
+|[[Patna–Ranchi Vande Bharat Express|Patna–Ranchi]]
+|[[East Central Railway zone|ECR]]
+|8
+|{{cvt|380|km}}
+|6h
+|{{cvt|130|km/h}}
+|{{cvt|63|km/h}}
+|-
+|[[KSR Bengaluru–Dharwad Vande Bharat Express|KSR Bengaluru–Dharwad]]
+|[[South Western Railway zone|SWR]]
+|8
+|{{cvt|490|km}}
+|6h 25m
+|{{cvt|110|km/h}}
+|{{cvt|76|km/h}}
+|-
+|[[Rani Kamalapati (Habibganj)–Rewa Vande Bharat Express|Rani Kamalapati (Habibganj)–Rewa]]
+|[[West Central Railway zone|WCR]]
+|8
+|{{cvt|568|km}}
+|8h
+|{{cvt|110|km/h}}
+|{{cvt|71|km/h}}
+|-
+|[[Indore–Nagpur Vande Bharat Express|Indore–Nagpur]]
+|[[Western Railway zone|WR]]
+|16
+|{{cvt|636|km}}
+|8h 20m
+|{{cvt|130|km/h}}
+|{{cvt|76|km/h}}
+|-
+|[[Jodhpur–Sabarmati (Ahmedabad) Vande Bharat Express|Jodhpur–Sabarmati (Ahmedabad)]]
+|[[North Western Railway zone|NWR]]
+|8
+|{{cvt|449|km}}
+|6h
+|{{cvt|130|km/h}}
+|{{cvt|75|km/h}}
+|rowspan="2"|7 July 2023<ref>{{cite news|url=https://www.ndtv.com/india-news/pm-modi-to-flag-off-2-new-vande-bharat-express-trains-in-gorakhpur-4185501|title=PM Modi To Flag Off 2 New Vande Bharat Express Trains In Gorakhpur|work=[[NDTV]]|date=7 July 2023|access-date=1 August 2025}}</ref>
+|-
+|[[Gorakhpur–Prayagraj Vande Bharat Express|Gorakhpur–Prayagraj]]
+|[[North Eastern Railway zone|NER]]
+|16
+|{{cvt|500|km}}
+|7h 25m
+|{{cvt|110|km/h}}
+|{{cvt|67|km/h}}
+|-
+|[[MGR Chennai Central–Narasapur Vande Bharat Express|Chennai Central–Narasapur]]
+|[[Southern Railway zone|SR]]
+|8
+|{{cvt|653|km}}
+|8h 40m
+|{{cvt|130|km/h}}
+|{{cvt|75|km/h}}
+|rowspan="8"|24 September 2023<Ref name="Flag">{{cite news|url=https://timesofindia.indiatimes.com/business/india-business/pm-modi-9-new-vande-bharat-express-trains-flag-off-routes-timetable-stoppages-full-details-indian-railways-orange-vande-bharat/articleshow/103903169.cms|title=PM Modi flags off 9 new Vande Bharat Express trains for 11 states; check routes, timetable, stoppages full details|date=24 September 2023|newspaper=[[The Times of India]]|last=Jain|first=Smriti|access-date=1 December 2023|archive-date=4 December 2023|archive-url=https://web.archive.org/web/20231204062700/https://timesofindia.indiatimes.com/business/india-business/pm-modi-9-new-vande-bharat-express-trains-flag-off-routes-timetable-stoppages-full-details-indian-railways-orange-vande-bharat/articleshow/103903169.cms|url-status=live}}</ref>
+|-
+|[[Chennai Egmore–Tirunelveli Vande Bharat Express|Chennai Egmore–Tirunelveli]]
+|[[Southern Railway zone|SR]]
+|20
+|{{cvt|650|km}}
+|7h 50m
+|{{cvt|110|km/h}}
+|{{cvt|83|km/h}}
+|-
+|[[Kacheguda–Yesvantpur Vande Bharat Express|Kacheguda–Yesvantpur]]
+|[[South Central Railway zone|SCR]]
+|16
+|{{cvt|612|km}}
+|8h 15m
+|{{cvt|130|km/h}}
+|{{cvt|74|km/h}}
+|-
+|[[Patna–Howrah Vande Bharat Express|Patna–Howrah]]
+|[[East Central Railway zone|ECR]]
+|20
+|{{cvt|532|km}}
+|6h 35m
+|{{cvt|130|km/h}}
+|{{cvt|81|km/h}}
+|-
+|[[Ranchi–Howrah Vande Bharat Express|Ranchi–Howrah]]
+|[[South Eastern Railway zone|SER]]
+|8
+|{{cvt|458|km}}
+|7h 10m
+|{{cvt|130|km/h}}
+|{{cvt|64|km/h}}
+|-
+|[[Puri–Rourkela Vande Bharat Express|Puri–Rourkela]]
+|[[East Coast Railway zone|ECoR]]
+|16
+|{{cvt|506|km}}
+|7h 45m
+|{{cvt|130|km/h}}
+|{{cvt|65|km/h}}
+|-
+|[[Mangaluru Central–Thiruvananthapuram Vande Bharat Express|Mangaluru Central–Thiruvananthapuram]]
+|[[South Western Railway zone|SWR]]
+|20
+|{{cvt|620|km}}
+|8h 40m
+|{{cvt|110|km/h}}
+|{{cvt|72|km/h}}
+|-
+|[[Ahmedabad–Okha Vande Bharat Express|Ahmedabad–Okha]]
+|[[Western Railway zone|WR]]
+|8
+|{{cvt|499|km}}
+|6h 30m
+|{{cvt|110|km/h}}
+|{{cvt|77|km/h}}
+|-
+|[[Varanasi–New Delhi Vande Bharat Express|Varanasi–New Delhi]]
+|[[Northern Railway zone|NR]]
+|20
+|{{cvt|759|km}}
+|8h 05m
+|{{cvt|130|km/h}}
+|{{cvt|94|km/h}}
+|18 December 2023<ref>{{cite news|last=Athrady|first=Ajith|title=PM Modi flags off second Vande Bharat train between Varanasi and Delhi|url=https://www.deccanherald.com/india/uttar-pradesh/pm-modi-flags-off-second-vande-bharat-train-between-varanasi-and-delhi-2815547|access-date=31 December 2023|date=18 December 2023|newspaper=[[Deccan Herald]]|archive-date=4 September 2024|archive-url=https://web.archive.org/web/20240904160648/https://www.deccanherald.com/india/uttar-pradesh/pm-modi-flags-off-second-vande-bharat-train-between-varanasi-and-delhi-2815547|url-status=live}}</ref>
+|-
+|[[Anand Vihar Terminal–Ayodhya Cantonment Vande Bharat Express|Anand Vihar Terminal–Ayodhya Cantt.]]
+|[[Northern Railway zone|NR]]
+|20
+|{{cvt|629|km}}
+|8h 20m
+|{{cvt|130|km/h}}
+|{{cvt|75|km/h}}
+|rowspan="5"|30 December 2023<ref>{{cite news|date=30 December 2023|title=PM Modi flags off 2 new Amrit Bharat, 6 Vande Bharat Express trains during Ayodhya visit; check routes & other details|newspaper=[[The Times of India]]|url=https://timesofindia.indiatimes.com/business/india-business/pm-narendra-modi-ayodhya-amrit-bharat-vande-bharat-trains-flag-off-full-list-of-new-routes-indian-railways/articleshow/106393567.cms|access-date=31 December 2023|issn=0971-8257|archive-date=31 December 2023|archive-url=https://web.archive.org/web/20231231011922/https://timesofindia.indiatimes.com/business/india-business/pm-narendra-modi-ayodhya-amrit-bharat-vande-bharat-trains-flag-off-full-list-of-new-routes-indian-railways/articleshow/106393567.cms|url-status=live}}</ref>
+|-
+|[[SMVD Katra–New Delhi Vande Bharat Express|SMVD Katra–New Delhi]]
+|[[Northern Railway zone|NR]]
+|20
+|{{cvt|655|km}}
+|8h 10m
+|{{cvt|130|km/h}}
+|{{cvt|80|km/h}}
+|-
+|[[Amritsar–Delhi Junction Vande Bharat Express|Amritsar–Delhi Junction]]
+|[[Northern Railway zone|NR]]
+|16
+|{{cvt|447|km}}
+|5h 30m
+|{{cvt|130|km/h}}
+|{{cvt|81|km/h}}
+|-
+|[[Coimbatore–Bengaluru Cantonment Vande Bharat Express|Coimbatore–Bengaluru Cantt.]]
+|[[Southern Railway zone|SR]]
+|8
+|{{cvt|374|km}}
+|6h 25m
+|{{cvt|110|km/h}}
+|{{cvt|58|km/h}}
+|-
+|[[Hazur Sahib Nanded–Mumbai CSMT Vande Bharat Express|Hazur Sahib Nanded–Mumbai CSMT]]
+|[[South Central Railway zone|SCR]]
+|20
+|{{cvt|609|km}}
+|9h 40m
+|{{cvt|130|km/h}}
+|{{cvt|64|km/h}}
+|-
+|[[Kalaburagi (Gulbarga)–SMVT Bengaluru Vande Bharat Express|Kalaburagi–SMVT Bengaluru]]
+|[[Central Railway zone|CR]]
+|8
+|{{cvt|548|km}}
+|8h 45m
+|{{cvt|130|km/h}}
+|{{cvt|63|km/h}}
+| rowspan="10" |12 March 2024<ref>{{cite news |date=12 March 2024 |title=PM Modi flags off 10 new Vande Bharat Express trains today, four existing routes extended – Check full routes, new destinations and more |url=https://www.financialexpress.com/business/railways-pm-modi-to-flag-off-10-new-vande-bharat-express-trains-today-four-existing-routes-to-see-expansion-check-full-routes-new-destinations-and-more-3421885/ |access-date=12 March 2024 |newspaper=[[The Financial Express (India)|The Financial Express]] |archive-date=4 September 2024 |archive-url=https://web.archive.org/web/20240904154057/https://www.financialexpress.com/business/railways-pm-modi-to-flag-off-10-new-vande-bharat-express-trains-today-four-existing-routes-to-see-expansion-check-full-routes-new-destinations-and-more-3421885/ |url-status=live }}</ref><ref>{{cite news |last=Mukhopadhyay |first=Sounak |date=12 March 2024 |title=Watch: PM Modi flags off 10 new Vande Bharat trains |url=https://www.livemint.com/news/india/watch-prime-minister-narendra-modi-flags-off-10-new-vande-bharat-trains-11710214806246.html |access-date=12 March 2024 |work=[[Livemint]] |archive-date=12 March 2024 |archive-url=https://web.archive.org/web/20240312051539/https://www.livemint.com/news/india/watch-prime-minister-narendra-modi-flags-off-10-new-vande-bharat-trains-11710214806246.html |url-status=live }}</ref>
+|-
+|[[New Jalpaiguri–Patna Vande Bharat Express|New Jalpaiguri–Patna]]
+|[[Northeast Frontier Railway zone|NFR]]
+|8
+|{{cvt|473|km}}
+|6h 55m
+|{{cvt|130|km/h}}
+|{{cvt|68|km/h}}
+|-
+|[[Lucknow–Dehradun Vande Bharat Express|Lucknow–Dehradun]]
+|[[North Eastern Railway Zone|NER]]
+|16
+|{{cvt|545|km}}
+|8h 20m
+|{{cvt|110|km/h}}
+|{{cvt|65|km/h}}
+|-
+|[[Ahmedabad–Mumbai Central Vande Bharat Express|Ahmedabad–Mumbai Central]]
+|[[Western Railway zone|WR]]
+|20
+|{{cvt|493|km}}
+|5h 25m
+|{{cvt|130|km/h}}
+|{{cvt|91|km/h}}
+|-
+|[[Mysuru Junction–MGR Chennai Central Vande Bharat Express|Mysuru–Chennai Central]]
+|[[South Western Railway zone|SWR]]
+|8
+|{{cvt|497|km}}
+|6h 25m
+|{{cvt|130|km/h}}
+|{{cvt|77|km/h}}
+|-
+|[[Hazrat Nizamuddin–Khajuraho Vande Bharat Express|Hazrat Nizamuddin–Khajuraho]]
+|[[Northern Railway zone|NR]]
+|16
+|{{cvt|660|km}}
+|8h 20m
+|{{cvt|160|km/h}}
+|{{cvt|79|km/h}}
+|-
+|[[Secunderabad–Visakhapatnam Vande Bharat Express|Secunderabad–Visakhapatnam]]
+|[[South Central Railway zone|SCR]]
+|20
+|{{cvt|698|km}}
+|8h 45m
+|{{cvt|130|km/h}}
+|{{cvt|80|km/h}}
+|-
+|[[Ranchi–Varanasi Vande Bharat Express|Ranchi–Varanasi]]
+|[[South Eastern Railway zone|SER]]
+|8
+|{{cvt|539|km}}
+|7h 50m
+|{{cvt|130|km/h}}
+|{{cvt|69|km/h}}
+|-
+|[[Bhubaneswar–Visakhapatnam Vande Bharat Express|Bhubaneswar–Visakhapatnam]]
+|[[East Coast Railway zone|ECoR]]
+|8
+|{{cvt|444|km}}
+|5h 45m
+|{{cvt|130|km/h}}
+|{{cvt|77|km/h}}
+|-
+|[[Patna–Gomti Nagar (Lucknow) Vande Bharat Express|Patna–Gomti Nagar (Lucknow)]]
+|[[East Central Railway zone|ECR]]
+|8
+|{{cvt|545|km}}
+|8h 25m
+|{{cvt|130|km/h}}
+|{{cvt|65|km/h}}
+|-
+|[[Chennai Egmore–Nagercoil Junction Vande Bharat Express|Chennai Egmore–Nagercoil]]
+|[[Southern Railway zone|SR]]
+|20
+|{{cvt|724|km}}
+|8h 50m
+|{{cvt|110|km/h}}
+|{{cvt|82|km/h}}
+| rowspan="3" |31 August 2024<ref>{{cite news|title=PM Modi Flags Off Three New Vande Bharat Express Trains|url=https://www.news18.com/india/pm-modi-flags-off-three-new-vande-bharat-express-trains-9034319.html|work=[[News18]]|date=31 August 2024|access-date=31 August 2024|archive-date=31 August 2024|archive-url=https://web.archive.org/web/20240831101122/https://www.news18.com/india/pm-modi-flags-off-three-new-vande-bharat-express-trains-9034319.html|url-status=live}}</ref>
+|-
+|[[Madurai Junction–Bengaluru Cantonment Vande Bharat Express|Madurai–Bengaluru Cantt.]]
+|[[Southern Railway zone|SR]]
+|16
+|{{cvt|573|km}}
+|7h 45m
+|{{cvt|130|km/h}}
+|{{cvt|74|km/h}}
+|-
+|[[Meerut City–Varanasi Vande Bharat Express|Meerut City–Varanasi]] 
+|[[Northern Railway zone|NR]]
+|8
+|{{cvt|782|km}}
+|11h 55m
+|{{cvt|110|km/h}}
+|{{cvt|65|km/h}}
+|-
+|[[Tatanagar–Patna Vande Bharat Express|Tatanagar–Patna]]
+|[[South Eastern Railway zone|SER]]
+|8
+|{{cvt|451|km}}
+|7h 15m
+|{{cvt|130|km/h}}
+|{{cvt|62|km/h}}
+| rowspan="6" |15 September 2024<ref>{{cite news |last=Athrady |first=Ajith |title=PM Modi flags off six Vande Bharat Express trains in poll-bound Jharkhand |url=https://www.deccanherald.com/india/jharkhand/pm-modi-flags-off-six-vande-bharat-express-trains-in-poll-bound-jharkhand-3191585 |access-date=15 September 2024 |work=[[Deccan Herald]] |archive-date=15 September 2024 |archive-url=https://web.archive.org/web/20240915062508/https://www.deccanherald.com/india/jharkhand/pm-modi-flags-off-six-vande-bharat-express-trains-in-poll-bound-jharkhand-3191585 |url-status=live }}</ref>
+|-
+|[[Tatanagar–Brahmapur Vande Bharat Express|Tatanagar–Brahmapur]]
+|[[South Eastern Railway zone|SER]]
+|8
+|{{cvt|587|km}}
+|9h 05m
+|{{cvt|130|km/h}}
+|{{cvt|65|km/h}}
+|-
+|[[Howrah–Rourkela Vande Bharat Express|Howrah–Rourkela]]
+|[[South Eastern Railway zone|SER]]
+|16
+|{{cvt|412|km}}
+|5h 50m
+|{{cvt|130|km/h}}
+|{{cvt|71|km/h}}
+|-
+|[[Howrah–Gaya Vande Bharat Express|Howrah–Gaya]]
+|[[Eastern Railway zone|ER]]
+|16
+|{{cvt|459|km}}
+|5h 45m
+|{{cvt|130|km/h}}
+|{{cvt|81|km/h}}
+|-
+|[[Howrah–Jamalpur Vande Bharat Express|Howrah–Jamalpur]]
+|[[Eastern Railway zone|ER]]
+|8
+|{{cvt|441|km}}
+|6h 35m
+|{{cvt|130|km/h}}
+|{{cvt|65|km/h}}
+|-
+|[[Varanasi–Deoghar Vande Bharat Express|Varanasi–Deoghar]]
+|[[Northern Railway zone|NR]]
+|8
+|{{cvt|456|km}}
+|7h 20m
+|{{cvt|130|km/h}}
+|{{cvt|62|km/h}}
+|-
+|[[SSS Hubballi–Pune Vande Bharat Express|SSS Hubballi–Pune]]
+|[[South Western Railway zone|SWR]]
+|8
+|{{cvt|559|km}}
+|8h 30m
+|{{cvt|110|km/h}}
+|{{cvt|66|km/h}}
+| rowspan="5" |16 September 2024<ref>{{cite press release|url=https://www.pib.gov.in/PressReleasePage.aspx?PRID=2055415&reg=3&lang=2|title=Prime Minister Shri Narendra Modi Flags Off 6 New Vande Bharat Express Trains|work=[[Press Information Bureau]]|date=16 September 2024|access-date=16 September 2024}}</ref>
+|-
+|[[SCSMT Kolhapur–Pune Vande Bharat Express|SCSMT Kolhapur–Pune]]
+|[[South Western Railway zone|SWR]]
+|8
+|{{cvt|326|km}}
+|5h 15m
+|{{cvt|110|km/h}}
+|{{cvt|62|km/h}}
+|-
+|[[Agra Cantonment–Banaras Vande Bharat Express|Agra Cantt.–Banaras]]
+|[[North Central Railway|NCR]]
+|16
+|{{cvt|574|km}}
+|7h 00m
+|{{cvt|130|km/h}}
+|{{cvt|82|km/h}}
+|-
+|[[Nagpur–Secunderabad Vande Bharat Express|Nagpur–Secunderabad]]
+|[[Central Railway zone|CR]]
+|8
+|{{cvt|581|km}}
+|7h 15m
+|{{cvt|130|km/h}}
+|{{cvt|80|km/h}}
+|-
+|[[Durg–Visakhapatnam Vande Bharat Express|Durg–Visakhapatnam]]
+|[[South East Central Railway zone|SECR]]
+|8
+|{{cvt|567|km}}
+|8h
+|{{cvt|130|km/h}}
+|{{cvt|71|km/h}}
+|-
+|[[Sabarmati (Ahmedabad) – Veraval Vande Bharat Express|Sabarmati (Ahmedabad)–Veraval]]
+|[[Western Railway zone|WR]]
+|8
+|{{cvt|439|km}}
+|6h 55m
+|{{cvt|110|km/h}}
+|{{cvt|62|km/h}}
+|26 May 2025<ref>{{cite news |date=25 May 2025 |title=Narendra Modi Gujarat Visit: PM Modi to flag off two new trains including Vande Bharat Express on May 26 – Route, Timings, Stoppages and more |url=https://www.etnownews.com/infrastructure/narendra-modi-gujarat-visit-pm-modi-to-flag-off-two-new-trains-including-vande-bharat-express-on-may-26-route-timings-stoppages-and-more-article-151712876 |access-date=25 May 2025 |work=ET Now }}</ref>
+|-
+|[[Jammu Tawi–Srinagar Vande Bharat Express|Jammu Tawi–Srinagar]]
+|[[Northern Railway zone|NR]]
+|20
+|{{cvt|267|km}}
+|4h 50m
+|{{cvt|110|km/h}}
+|{{cvt|64|km/h}}
+| rowspan="2" |6 June 2025<ref>{{Cite web |date=5 June 2025 |title=Narendra Modi katra Visit: PM Modi to flag off two new Vande Bharat Express on june 6 – Route, Timings, Stoppages and more |url=https://www.indiatvnews.com/news/india/katra-srinagar-vande-bharat-express-train-to-start-operations-from-june-7-check-timings-route-and-other-details-latest-update-2025-06-05-993419 |access-date=5 June 2025 |website=India TV News |language=en |archive-date=6 June 2025 |archive-url=https://web.archive.org/web/20250606061549/https://www.indiatvnews.com/news/india/katra-srinagar-vande-bharat-express-train-to-start-operations-from-june-7-check-timings-route-and-other-details-latest-update-2025-06-05-993419 |url-status=live }}</ref>
+|-
+|[[Srinagar–Jammu Tawi Vande Bharat Express|Srinagar–Jammu Tawi]]
+|[[Northern Railway zone|NR]]
+|20
+|{{cvt|267|km}}
+|4h 45m
+|{{cvt|110|km/h}}
+|{{cvt|64|km/h}}
+|-
+|[[Gorakhpur–Patliputra Vande Bharat Express|Gorakhpur–Patliputra]]
+|[[North Eastern Railway Zone|NER]]
+|8
+|{{cvt|384|km}}
+|7h
+|{{cvt|110|km/h}}
+|{{cvt|55|km/h}}
+|20 June 2025<ref>{{cite news |title=Good news for Bihar ahead of elections as PM Modi to launch new Vande Bharat Express from Patna to..., important stations on route include... |url=https://www.india.com/business/good-news-for-bihar-ahead-of-elections-as-pm-modi-to-launch-new-vande-bharat-express-from-patna-to-gorakhpur-important-stations-on-route-hajipur-muzaffarpur-bapudham-motihari-bettiahnarkatiaganj-7885844/ |access-date=19 June 2025 |work=India.com |archive-date=17 June 2025 |archive-url=https://web.archive.org/web/20250617100043/https://www.india.com/business/good-news-for-bihar-ahead-of-elections-as-pm-modi-to-launch-new-vande-bharat-express-from-patna-to-gorakhpur-important-stations-on-route-hajipur-muzaffarpur-bapudham-motihari-bettiahnarkatiaganj-7885844/ |url-status=live }}</ref>
+|-
+|[[Belagavi (Belgaum)–KSR Bengaluru Vande Bharat Express|Belagavi–KSR Bengaluru]]
+|[[South Western Railway zone|SWR]]
+|8
+|{{cvt|616|km}}
+|8h 20m
+|{{cvt|110|km/h}}
+|{{cvt|73|km/h}}
+| rowspan="3" |10 August 2025<ref>{{cite news |last=Mondal |first=Anish |date=7 August 2025 |title=Indian Railways to launch three new Vande Bharat Express trains – Check routes |url=https://indianexpress.com/article/india/railways-to-launch-three-new-vande-bharat-trains-check-routes-10175660/ |work=[[The Indian Express]] |access-date=7 August 2025 |archive-date=8 August 2025 |archive-url=https://web.archive.org/web/20250808135345/https://indianexpress.com/article/india/railways-to-launch-three-new-vande-bharat-trains-check-routes-10175660/ |url-status=live }}</ref>
+|-
+|[[SMVD Katra–Amritsar Vande Bharat Express|SMVD Katra–Amritsar]]
+|[[Northern Railway zone|NR]]
+|8
+|{{cvt|368|km}}
+|5h 40m
+|{{cvt|110|km/h}}
+|{{cvt|65|km/h}}
+|-
+|[[Ajni (Nagpur)–Pune Vande Bharat Express|Ajni (Nagpur)–Pune]]
+|[[Central Railway zone|CR]]
+|8
+|{{cvt|882|km}}
+|12h
+|{{cvt|130|km/h}}
+|{{cvt|73|km/h}}
+|-
+|[[Jogbani–Danapur Vande Bharat Express|Jogbani–Danapur]]
+|[[East Central Railway zone|ECR]]
+|8
+|{{cvt|451|km}}
+|8h 05m
+|{{cvt|130|km/h}}
+|{{cvt|56|km/h}}
+|15 September 2025<ref>{{cite web |title=Jogbani-Danapur Vande Bharat train: Check route, travel time, stoppages, timings, ticket price |date=13 September 2025 |url=https://indianexpress.com/article/india/jogbani-danapur-vande-bharat-train-route-travel-time-stops-ticket-price-10247524/ |work=[[The Indian Express]] |access-date=19 September 2025 |archive-date=18 September 2025 |archive-url=https://web.archive.org/web/20250918035437/https://indianexpress.com/article/india/jogbani-danapur-vande-bharat-train-route-travel-time-stops-ticket-price-10247524/ |url-status=live }}</ref>
+|-
+|[[Jodhpur–Delhi Cantonment Vande Bharat Express|Jodhpur–Delhi Cantt.]]
+|[[North Western Railway zone|NWR]]
+|20
+|{{cvt|604|km}}
+|8h 05m
+|{{cvt|130|km/h}}
+|{{cvt|75|km/h}}
+| rowspan="2" |25 September 2025<ref>{{cite news |date=19 September 2025 |title=Rajasthan to get 2 new Vande Bharat trains next week; check routes |url=https://indianexpress.com/article/india/rajasthan-to-get-2-new-vande-bharat-trains-next-week-check-routes-10259238/ |access-date=19 September 2025 |work=[[The Indian Express]] |archive-date=19 September 2025 |archive-url=https://web.archive.org/web/20250919094729/https://indianexpress.com/article/india/rajasthan-to-get-2-new-vande-bharat-trains-next-week-check-routes-10259238/ |url-status=live }}</ref>
+|-
+|[[Bikaner–Delhi Cantonment Vande Bharat Express|Bikaner–Delhi Cantt.]]
+|[[North Western Railway zone|NWR]]
+|8
+|{{cvt|447|km}}
+|6h 15m
+|{{cvt|110|km/h}}
+|{{cvt|72|km/h}}
+|-
+|[[Banaras–Khajuraho Vande Bharat Express|Banaras–Khajuraho]]
+|[[North Eastern Railway zone|NER]]
+|8
+|{{cvt|465|km}}
+|7h 40m
+|{{cvt|130|km/h}}
+|{{cvt|61|km/h}}
+| rowspan="4" |8 November 2025<ref>{{cite news |title=PM Modi to Flag Off 4 New Vande Bharat Trains Including Ernakulam–Bengaluru Route |url=https://www.deccanherald.com/india/pm-modi-to-flag-off-4-new-vande-bharat-trains-including-one-on-ernakulambengaluru-route-3790494 |access-date=7 November 2025 |date=7 November 2025 |work=[[Deccan Herald]]}}</ref><ref>{{cite news |date=6 November 2025 |title=PM Modi to visit Varanasi, flag off 4 Vande Bharat trains on Nov 8 |url=https://thefederal.com/category/news/pm-modi-varanasi-visit-4-vande-bharat-trains-nov-8-214981 |access-date=7 November 2025 |work=The federal}}</ref>
+|-
+|[[KSR Bengaluru–Ernakulam Junction Vande Bharat Express|KSR Bengaluru–Ernakulam Junction]]
+|[[South Western Railway zone|SWR]]
+|16
+|{{cvt|625|km}}
+|8h 40m
+|{{cvt|130|km/h}}
+|{{cvt|72|km/h}}
+|-
+|[[Firozpur Cantonment–Delhi Junction Vande Bharat Express|Firozpur Cantt.–Delhi Junction]] 
+|[[Northern Railway zone|NR]]
+|8
+|{{cvt|487|km}}
+|6h 35m
+|{{cvt|130|km/h}}
+|{{cvt|74|km/h}}
+|-
+|[[Gomti Nagar (Lucknow)–Saharanpur Vande Bharat Express|Gomti Nagar (Lucknow)–Saharanpur]]
+|[[Northern Railway zone|NR]]
+|8
+|{{cvt|535|km}}
+|8h 40m
+|{{cvt|110|km/h}}
+|{{cvt|62|km/h}}
+|-
+|[[Surat – Udaipur City Vande Bharat Express|Surat–Udaipur City]]
+|[[Western Railway zone|WR]]
+|8
+|{{cvt|528|km}}
+|7h 30m
+|{{cvt|130|km/h}}
+|{{cvt|70|km/h}}
+| 4 October 2026<ref>{{cite news|url=https://www.ndtv.com/travel/gujarat-to-get-6th-vande-bharat-as-ahmedabad-udaipur-train-rolls-out-today-11009080|title=Gujarat to get 6th Vande Bharat|work=[[NDTV]]|date=16 February 2026|access-date=16 February 2026}}</ref>
+|-
+|[[Yesvantpur–Madgaon Vande Bharat Express|Yesvantpur–Madgaon]]
+|[[South Western Railway zone|SWR]]
+|16
+|{{cvt|671|km}}
+|13h 20m
+|{{cvt|120|km/h}}
+|{{cvt|50|km/h}}
+|15 November 2026 <ref>{{cite web | title=The Hindu (@the_hindu) on X | date=31 October 2026 | url=https://x.com/the_hindu/status/2116442523178807445?a=AxlH6gcHzCWZi0MlDww&s=19 }}</ref>
+|}
+
+== See also ==
+* [[Future of rail transport in India#Trains|Future of rail transport in India]]
+* {{anl|Amrit Bharat Express}}
+* {{anl|High-speed rail in India}}
+* {{anl|Namo Bharat Rapid Rail}}
+* {{anl|Rail transport in India}}
+
+== Notes ==
+{{Notelist}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+{{Commons category-inline|Vande Bharat Express trains}}
+{{Vande Bharat Express|state=collapsed}}{{Indian Railways|state=collapsed}}
+[[Category:Named passenger trains of India]]
+[[Category:Higher-speed rail]]
+[[Category:Express trains in India]]
+[[Category:Railway services introduced in 2019]]

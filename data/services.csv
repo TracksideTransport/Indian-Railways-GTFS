@@ -1,0 +1,80 @@
+article,service,zone,cars,distance_km,travel_time,max_kmh,avg_kmh,inaugural,train_numbers,article_revid,timetable_times_in_article,pib_sn,pib_name,pib_status
+New Delhi–Varanasi Vande Bharat Express,New Delhi–Varanasi,NR,20,759,8h,130,95,15 February 2019,22436/22435,1388041114,12,1,Varanasi - New Delhi Vande Bharat Express,in_pib
+New Delhi–Shri Mata Vaishno Devi Katra Vande Bharat Express,New Delhi–SMVD Katra,NR,20,655,8h 05m,130,81,3 October 2019,22439/22440,1387085462,0,2,New Delhi - Sri Mata Vaishno Devi Katra Vande Bharat Express,in_pib
+Mumbai Central–Gandhinagar Capital Vande Bharat Express,Mumbai Central–Gandhinagar Capital,WR,20,522,6h 25m,130,81,30 September 2022,20901/20902,1387085544,0,3,Mumbai Central - Gandhinagar Capital Vande Bharat Express,in_pib
+New Delhi–Amb Andaura Vande Bharat Express,New Delhi–Amb Andaura,NR,16,437,5h 20m,130,79,13 October 2022,22447/22448,1387085626,0,4,New Delhi – Amb Andura Vande Bharat Express,in_pib
+MGR Chennai Central–Mysuru Vande Bharat Express,Chennai Central–Mysuru,SR,16,496,6h 30m,130,76,11 November 2022,20607/20608,1387085693,0,5,MGR Chennai Central – Mysuru Vande Bharat Express,in_pib
+Bilaspur–Nagpur Vande Bharat Express,Bilaspur–Nagpur,SECR,16,412,5h 30m,130,75,11 December 2022,20825/20826,1388118111,0,6,Bilaspur - Nagpur Vande Bharat Express,in_pib
+Howrah–New Jalpaiguri Vande Bharat Express,Howrah–New Jalpaiguri,ER,16,566,7h 30m,130,75,30 December 2022,22301/22302,1387091400,21,7,Howrah - New Jalpaiguri Vande Bharat Express,in_pib
+Visakhapatnam–Secunderabad Vande Bharat Express,Visakhapatnam–Secunderabad,SCoR,20,698,8h 35m,130,81,15 January 2023,20833/20834,1387768446,0,8,Visakhapatnam - Secunderabad Vande Bharat Express,in_pib
+Mumbai CSMT–Solapur Vande Bharat Express,Mumbai CSMT–Solapur,CR,20,457,6h 30m,130,70,10 February 2023,22225/22226,1387725930,27,10,Chhatrapati Shivaji Maharaj (T) – Solapur Vande Bharat Express,in_pib
+Mumbai CSMT–Sainagar Shirdi Vande Bharat Express,Mumbai CSMT–Sainagar Shirdi,CR,16,343,5h 10m,130,66,,22223/22224,1388209969,0,9,Chhatrapati Shivaji Maharaj (T) – Sainagar Shirdi Vande Bharat Express,in_pib
+Rani Kamalapati (Habibganj)–Hazrat Nizamuddin Vande Bharat Express,Rani Kamalapati (Habibganj)–Hazrat Nizamuddin,WCR,16,702,7h 36m,160,92,1 April 2023,20171/20172,1387745871,0,11,Rani Kamlapati – Nizamuddin Vande Bharat Express,in_pib
+Secunderabad–Tirupati Vande Bharat Express,Secunderabad–Tirupati,SCR,20,662,8h 19m,130,80,8 April 2023,20701/20702,1387092443,0,12,Secunderabad - Tirupati Vande Bharat Express,in_pib
+MGR Chennai Central–Coimbatore Vande Bharat Express,Chennai Central–Coimbatore,SR,8,495,6h,130,82,,20643/20644,1387722864,0,13,Chennai - Coimbatore Vande Bharat Express,in_pib
+Ajmer–Chandigarh Vande Bharat Express,Ajmer–Chandigarh,NWR,20,678,8h 25m,130,81,12 April 2023,20977/20978,1387093447,0,14,Ajmer - Chandigarh Vande Bharat Express,in_pib
+Kasaragod–Thiruvananthapuram Vande Bharat Express,Kasaragod–Thiruvananthapuram,SR,20,586,8h 10m,110,72,25 April 2023,20633/20634,1387703369,0,15,Kasargod - Thiruvananthapuram Vande Bharat Express,in_pib
+Howrah–Puri Vande Bharat Express,Howrah–Puri,SER,20,500,6h 25m,130,78,18 May 2023,22895/22896,1387093776,0,16,Howrah - Puri Vande Bharat Express,in_pib
+Dehradun–Anand Vihar Terminal Vande Bharat Express,Dehradun–Anand Vihar Terminal,NR,8,302,4h 45m,110,64,25 May 2023,22458/22457,1387993564,0,17,Anand Vihar - Dehradun Vande Bharat Express,in_pib
+New Jalpaiguri–Guwahati Vande Bharat Express,New Jalpaiguri–Guwahati,NFR,8,407,5h 30m,110,74,29 May 2023,22227/22228,1388041127,0,18,New Jalpaiguri - Guwahati Vande Bharat Express,in_pib
+Mumbai CSMT–Madgaon Vande Bharat Express,Mumbai CSMT–Madgaon,CR,8,580,7h 45m,120,75,27 June 2023,22229/22230,1370481189,0,20,Chhatrapati Shivaji Maharaj (T) - Madgaon Vande Bharat Express,in_pib
+Patna–Ranchi Vande Bharat Express,Patna–Ranchi,ECR,8,380,6h,130,63,,22349/22350,1383898376,0,21,Patna - Ranchi Vande Bharat Express,in_pib
+KSR Bengaluru–Dharwad Vande Bharat Express,KSR Bengaluru–Dharwad,SWR,8,490,6h 25m,110,76,,20661/20662,1381289310,0,22,Bengaluru - Dharwar Vande Bharat Express,in_pib
+Rani Kamalapati (Habibganj)–Rewa Vande Bharat Express,Rani Kamalapati (Habibganj)–Rewa,WCR,8,568,8h,110,71,,20173/20174,1387104703,0,23,Rani Kamlapati - Rewa Vande Bharat Express,in_pib
+Indore–Nagpur Vande Bharat Express,Indore–Nagpur,WR,16,636,8h 20m,130,76,,20911/20912,1387105550,1,19,Indore - Nagpur Vande Bharat Express,in_pib
+Jodhpur–Sabarmati (Ahmedabad) Vande Bharat Express,Jodhpur–Sabarmati (Ahmedabad),NWR,8,449,6h,130,75,7 July 2023,12461/12462,1358087283,0,25,Jodhpur - Sabarmati Vande Bharat Express,in_pib
+Gorakhpur–Prayagraj Vande Bharat Express,Gorakhpur–Prayagraj,NER,16,500,7h 25m,110,67,,22549/22550,1381442589,0,24,Gorakhpur – Prayagraj Vande Bharat Express,in_pib
+MGR Chennai Central–Narasapur Vande Bharat Express,Chennai Central–Narasapur,SR,8,653,8h 40m,130,75,"24 September 2023<Ref name=""Flag""></ref>",20677/20678,1388143215,0,28,Chennai – Narsapur Vande Bharat Express,in_pib
+Chennai Egmore–Tirunelveli Vande Bharat Express,Chennai Egmore–Tirunelveli,SR,20,650,7h 50m,110,83,,20665/20666,1387674249,1,27,Chennai Egmore - Tirunelveli Vande Bharat Express,in_pib
+Kacheguda–Yesvantpur Vande Bharat Express,Kacheguda–Yesvantpur,SCR,16,612,8h 15m,130,74,,20703/20704,1387700458,0,29,Kacheguda - Yesvantpur Vande Bharat Express,in_pib
+Patna–Howrah Vande Bharat Express,Patna–Howrah,ECR,20,532,6h 35m,130,81,,22348/22347,1384724902,0,32,Howrah - Patna Vande Bharat Express,in_pib
+Ranchi–Howrah Vande Bharat Express,Ranchi–Howrah,SER,8,458,7h 10m,130,64,,20898/20897,1358662879,0,34,Howrah - Ranchi Vande Bharat Express,in_pib
+Puri–Rourkela Vande Bharat Express,Puri–Rourkela,ECoR,16,506,7h 45m,130,65,,20836/20835,1368249199,0,33,Rourkela - Puri Vande Bharat Express,in_pib
+Mangaluru Central–Thiruvananthapuram Vande Bharat Express,Mangaluru Central–Thiruvananthapuram,SWR,20,620,8h 40m,110,72,,26659/26660,1388141710,40,,,not_in_pib
+Ahmedabad–Okha Vande Bharat Express,Ahmedabad–Okha,WR,8,499,6h 30m,110,77,,22925/22926,1372094704,1,26,Ahmedabad – Okha Vande Bharat Express,in_pib
+Varanasi–New Delhi Vande Bharat Express,Varanasi–New Delhi,NR,20,759,8h 05m,130,94,18 December 2023,22415/22416,1316790254,0,35,Varanasi - New Delhi Vande Bharat Express,in_pib
+Anand Vihar Terminal–Ayodhya Cantonment Vande Bharat Express,Anand Vihar Terminal–Ayodhya Cantt.,NR,20,629,8h 20m,130,75,30 December 2023,22426/22425,1380964864,0,40,AyodhyaCantt. – Anand Vihar Vande Bharat Express,in_pib
+SMVD Katra–New Delhi Vande Bharat Express,SMVD Katra–New Delhi,NR,20,655,8h 10m,130,80,,22477/22478,1384069322,0,39,New Delhi - Sri Mata Vaishno Devi Katra Vande Bharat Express,in_pib
+Amritsar–Delhi Junction Vande Bharat Express,Amritsar–Delhi Junction,NR,16,447,5h 30m,130,81,,22488/22487,1356988061,0,41,Delhi - Amritsar Vande Bharat Express,in_pib
+Coimbatore–Bengaluru Cantonment Vande Bharat Express,Coimbatore–Bengaluru Cantt.,SR,8,374,6h 25m,110,58,,20642/20641,1387990261,0,36,Bengaluru Cantt. - Coimbatore Vande Bharat Express,in_pib
+Hazur Sahib Nanded–Mumbai CSMT Vande Bharat Express,Hazur Sahib Nanded–Mumbai CSMT,SCR,20,609,9h 40m,130,64,,20705/20706,1357136060,0,38,Nanded – Chhatrapati Shivaji Maharaj (T) Vande Bharat Express,in_pib
+Kalaburagi (Gulbarga)–SMVT Bengaluru Vande Bharat Express,Kalaburagi–SMVT Bengaluru,CR,8,548,8h 45m,130,63,12 March 2024,22231/22232,1381285025,0,47,Kalaburagi - Bengaluru Vande Bharat Express,in_pib
+New Jalpaiguri–Patna Vande Bharat Express,New Jalpaiguri–Patna,NFR,8,473,6h 55m,130,68,,22233/22234,1387543497,0,45,New Jalpaiguri - Patna Vande Bharat Express,in_pib
+Lucknow–Dehradun Vande Bharat Express,Lucknow–Dehradun,NER,16,545,8h 20m,110,65,,22545/22546,1384721712,24,51,LucknowJn - Dehradun Vande Bharat Express,in_pib
+Ahmedabad–Mumbai Central Vande Bharat Express,Ahmedabad–Mumbai Central,WR,20,493,5h 25m,130,91,,22962/22961,1381904781,0,42,Mumbai Central - Ahmedabad Vande Bharat Express,in_pib
+Mysuru Junction–MGR Chennai Central Vande Bharat Express,Mysuru–Chennai Central,SWR,8,497,6h 25m,130,77,,20663/20664,1387447756,0,44,Mysuru - Chennai Vande Bharat Express,in_pib
+Hazrat Nizamuddin–Khajuraho Vande Bharat Express,Hazrat Nizamuddin–Khajuraho,NR,16,660,8h 20m,160,79,,22470/22469,1374077208,0,46,Khajuraho – Nizamuddin Vande Bharat Express,in_pib
+Secunderabad–Visakhapatnam Vande Bharat Express,Secunderabad–Visakhapatnam,SCR,20,698,8h 45m,130,80,,20707/20708,1388157813,0,43,Secunderabad - Visakhapatnam Vande Bharat Express,in_pib
+Ranchi–Varanasi Vande Bharat Express,Ranchi–Varanasi,SER,8,539,7h 50m,130,69,,20887/20888,1384725901,0,50,Ranchi - Varanasi Vande Bharat Express,in_pib
+Bhubaneswar–Visakhapatnam Vande Bharat Express,Bhubaneswar–Visakhapatnam,ECoR,8,444,5h 45m,130,77,,20841/20842,1387670044,0,48,Bhubaneswar - Visakhapatnam Vande Bharat Express,in_pib
+Patna–Gomti Nagar (Lucknow) Vande Bharat Express,Patna–Gomti Nagar (Lucknow),ECR,8,545,8h 25m,130,65,,22345/22346,1387579962,24,49,Patna - Gomti Nagar Vande Bharat Express,in_pib
+Chennai Egmore–Nagercoil Junction Vande Bharat Express,Chennai Egmore–Nagercoil,SR,20,724,8h 50m,110,82,31 August 2024,20627/20628,1388119888,0,53,Chennai Egmore - Nagercoil Vande Bharat Express,in_pib
+Madurai Junction–Bengaluru Cantonment Vande Bharat Express,Madurai–Bengaluru Cantt.,SR,16,573,7h 45m,130,74,,20671/20672,1387794479,0,54,Madurai - Bengaluru Cantt. Vande Bharat Express,in_pib
+Meerut City–Varanasi Vande Bharat Express,Meerut City–Varanasi,NR,8,782,11h 55m,110,65,,22490/22489,1381386138,24,52,Varanasi - Meerut City Vande Bharat Express,in_pib
+Tatanagar–Patna Vande Bharat Express,Tatanagar–Patna,SER,8,451,7h 15m,130,62,15 September 2024,20893/20894/21895/21896/21893/21894,1381877605,96,58;65;66,Tatanagar - Patna Vande Bharat Express; Tatanagar - Patna Vande Bharat Express; Tatanagar - Patna Vande Bharat Express,in_pib
+Tatanagar–Brahmapur Vande Bharat Express,Tatanagar–Brahmapur,SER,8,587,9h 05m,130,65,,20891/20892,1358361545,0,59,Tatanagar – Brahmapur Vande Bharat Express,in_pib
+Howrah–Rourkela Vande Bharat Express,Howrah–Rourkela,SER,16,412,5h 50m,130,71,,20871/20872,1339589532,0,57,Howrah - Rourkela Vande Bharat Express,in_pib
+Howrah–Gaya Vande Bharat Express,Howrah–Gaya,ER,16,459,5h 45m,130,81,,22303/22304,1326113562,0,60,Howrah - Gaya Vande Bharat Express,in_pib
+Howrah–Jamalpur Vande Bharat Express,Howrah–Jamalpur,ER,8,441,6h 35m,130,65,,22309/22310,1382075193,36,56,Howrah – Jamalpur Vande Bharat Express,in_pib
+Varanasi–Deoghar Vande Bharat Express,Varanasi–Deoghar,NR,8,456,7h 20m,130,62,,22500/22499,1317986920,0,55,Deoghar - Varanasi Vande Bharat Express,in_pib
+SSS Hubballi–Pune Vande Bharat Express,SSS Hubballi–Pune,SWR,8,559,8h 30m,110,66,16 September 2024,20669/20670,1388160780,0,61,Hubballi - Pune Vande Bharat Express,in_pib
+SCSMT Kolhapur–Pune Vande Bharat Express,SCSMT Kolhapur–Pune,SWR,8,326,5h 15m,110,62,,20673/20674,1381300367,0,62,Chhatrapati Shahu Maharaj (T) Kolhapur - Pune Vande Bharat Express,in_pib
+Agra Cantonment–Banaras Vande Bharat Express,Agra Cantt.–Banaras,NCR,16,574,7h 00m,130,82,,20176/20175,1379004886,0,67,Banaras - Agra Cantt. Vande Bharat Express,in_pib
+Nagpur–Secunderabad Vande Bharat Express,Nagpur–Secunderabad,CR,8,581,7h 15m,130,80,,20101/20102,1378840066,0,63,Secunderabad - Nagpur Vande Bharat Express,in_pib
+Durg–Visakhapatnam Vande Bharat Express,Durg–Visakhapatnam,SECR,8,567,8h,130,71,,20829/20830,1387682542,0,64,Durg - Visakhapatnam Vande Bharat Express,in_pib
+Sabarmati (Ahmedabad) – Veraval Vande Bharat Express,Sabarmati (Ahmedabad)–Veraval,WR,8,439,6h 55m,110,62,26 May 2025,26901/26902,1381158978,0,68,Sabarmati - Veraval Vande Bharat Express,in_pib
+Jammu Tawi–Srinagar Vande Bharat Express,Jammu Tawi–Srinagar,NR,20,267,4h 50m,110,64,6 June 2025,26401/26402,1388174429,0,69,Jammu Tawi - Srinagar Vande Bharat Express,in_pib
+Srinagar–Jammu Tawi Vande Bharat Express,Srinagar–Jammu Tawi,NR,20,267,4h 45m,110,64,,26404/26403,1388072860,0,70,Jammu Tawi - Srinagar Vande Bharat Express,in_pib
+Gorakhpur–Patliputra Vande Bharat Express,Gorakhpur–Patliputra,NER,8,384,7h,110,55,20 June 2025,26502/26501,1371818692,36,71,Patliputra - Gorakhpur Vande Bharat Express,in_pib
+Belagavi (Belgaum)–KSR Bengaluru Vande Bharat Express,Belagavi–KSR Bengaluru,SWR,8,616,8h 20m,110,73,10 August 2025,26751/26752,1388117326,0,72,Belagavi - KSR Bengaluru Vande Bharat Express,in_pib
+SMVD Katra–Amritsar Vande Bharat Express,SMVD Katra–Amritsar,NR,8,368,5h 40m,110,65,,26406/26405,1381286147,0,73,Amritsar - Shri Mata Vaishno Devi Katra Vande Bharat Express,in_pib
+Ajni (Nagpur)–Pune Vande Bharat Express,Ajni (Nagpur)–Pune,CR,8,882,12h,130,73,,26102/26101,1368410603,0,74,Pune - Ajni Vande Bharat Express,in_pib
+Jogbani–Danapur Vande Bharat Express,Jogbani–Danapur,ECR,8,451,8h 05m,130,56,15 September 2025,26301/26302,1387349372,52,75,Jogbani - Danapur Vande Bharat Express,in_pib
+Jodhpur–Delhi Cantonment Vande Bharat Express,Jodhpur–Delhi Cantt.,NWR,20,604,8h 05m,130,75,25 September 2025,26481/26482,1388014264,40,76,Jodhpur - Delhi Cantt. Vande Bharat Express,in_pib
+Bikaner–Delhi Cantonment Vande Bharat Express,Bikaner–Delhi Cantt.,NWR,8,447,6h 15m,110,72,,26471/26472,1387439460,32,77,Bikaner - Delhi Cantt. Vande Bharat Express,in_pib
+Banaras–Khajuraho Vande Bharat Express,Banaras–Khajuraho,NER,8,465,7h 40m,130,61,8 November 2025,26506/26505,1387981347,0,80,Khajuraho - Banaras Vande Bharat Express,in_pib
+KSR Bengaluru–Ernakulam Junction Vande Bharat Express,KSR Bengaluru–Ernakulam Junction,SWR,16,625,8h 40m,130,72,,26651/26652,1387708394,0,79,KSR Bengaluru - Ernakulam Vande Bharat Express,in_pib
+Firozpur Cantonment–Delhi Junction Vande Bharat Express,Firozpur Cantt.–Delhi Junction,NR,8,487,6h 35m,130,74,,26462/26461,1388001067,0,78,Delhi - Firozpur Cantt. Vande Bharat Express,in_pib
+Gomti Nagar (Lucknow)–Saharanpur Vande Bharat Express,Gomti Nagar (Lucknow)–Saharanpur,NR,8,535,8h 40m,110,62,,26504/26503,1387687969,0,81,Saharanpur - Gomtinagar Vande Bharat Express,in_pib
+Surat – Udaipur City Vande Bharat Express,Surat–Udaipur City,WR,8,528,7h 30m,130,70,4 October 2026,26903/26904,1384300713,0,,,not_in_pib
+Yesvantpur–Madgaon Vande Bharat Express,Yesvantpur–Madgaon,SWR,16,671,13h 20m,120,50,15 November 2026,26655/26656,1388169277,0,,,not_in_pib

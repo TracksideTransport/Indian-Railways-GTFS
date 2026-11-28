@@ -1,0 +1,9 @@
+fare_product_id,fare_product_name,amount,currency
+22301_HWH_NJP_CC_with_meal,"Chair Car (CC) with catering, HWH-NJP (provisional 2026-11-11)",1585.00,INR
+22301_HWH_NJP_CC_no_meal,"Chair Car (CC) without catering (opted out), HWH-NJP (provisional 2026-11-11)",1207.00,INR
+22301_HWH_NJP_EC_with_meal,"Executive Chair Car (EC) with catering, HWH-NJP (provisional 2026-11-11)",2845.00,INR
+22301_HWH_NJP_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), HWH-NJP (provisional 2026-11-11)",2412.00,INR
+22436_NDLS_BSB_CC_with_meal,"Chair Car (CC) with catering, NDLS-BSB (provisional 2026-11-11)",1835.00,INR
+22436_NDLS_BSB_CC_no_meal,"Chair Car (CC) without catering (opted out), NDLS-BSB (provisional 2026-11-11)",1472.00,INR
+22436_NDLS_BSB_EC_with_meal,"Executive Chair Car (EC) with catering, NDLS-BSB (provisional 2026-11-11)",3385.00,INR
+22436_NDLS_BSB_EC_no_meal,"Executive Chair Car (EC) without catering (opted out), NDLS-BSB (provisional 2026-11-11)",2967.00,INR

@@ -1,0 +1,4 @@
+22301: OSM route 567.8 km (simplified 567.7 km, 426 pts); timetable km n/a; OSM base 2026-11-28T05:21:18Z
+22302: OSM route 567.8 km (simplified 567.7 km, 426 pts); timetable km n/a; OSM base 2026-11-28T05:21:18Z
+22435: OSM route 758.2 km (simplified 758.1 km, 213 pts); timetable km 759.0; OSM base 2026-11-28T05:21:18Z
+22436: OSM route 758.2 km (simplified 758.1 km, 213 pts); timetable km 759.0; OSM base 2026-11-28T05:21:18Z

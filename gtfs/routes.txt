@@ -1,0 +1,3 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_url,network_id
+VB_22301_22302,IR,22301/22302,Howrah Junction – New Jalpaiguri Junction Vande Bharat Express,2,,vb_22301_22302
+VB_22435_22436,IR,22435/22436,Varanasi Junction – New Delhi Vande Bharat Express,2,,vb_22435_22436

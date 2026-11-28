@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/osm/*.json
+!data/osm/stations_pilot.json
+validation-tmp/

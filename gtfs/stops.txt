@@ -1,0 +1,11 @@
+stop_id,stop_code,stop_name,stop_lat,stop_lon,location_type
+BHP,BHP,Bolpur Shantiniketan,23.6580425,87.6988279,0
+BOE,BOE,Barsoi Junction,25.6509032,87.9235811,0
+BSB,BSB,Varanasi Junction,25.3275545,82.9867817,0
+CNB,CNB,Kanpur Central,26.4538613,80.3512433,0
+HWH,HWH,Howrah Junction,22.5828709,88.3428112,0
+KNE,KNE,Kishanganj,26.0983336,87.9504424,0
+MLDT,MLDT,Malda Town,25.0159641,88.1305759,0
+NDLS,NDLS,New Delhi,28.6434826,77.2227421,0
+NJP,NJP,New Jalpaiguri Junction,26.6828552,88.4424796,0
+PRYJ,PRYJ,Prayagraj Junction,25.4454322,81.825958,0
