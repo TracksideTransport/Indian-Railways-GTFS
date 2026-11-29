@@ -1,5 +1,7 @@
 # Indian-Railways-GTFS
 
+[![Validate GTFS](https://github.com/TracksideTransport/Indian-Railways-GTFS/actions/workflows/validate.yml/badge.svg)](https://github.com/TracksideTransport/Indian-Railways-GTFS/actions/workflows/validate.yml)
+
 > **UNOFFICIAL.** This project is not produced, endorsed, verified or supported by Indian Railways, the Railway Board, CRIS, IRCTC or any zonal railway. Schedules and fares may be wrong or out of date. **Always confirm times and fares on official channels (IRCTC, NTES, station enquiry) before travelling or buying a ticket.**
 
 A community GTFS feed for Indian Railways, starting with a **Vande Bharat Express pilot** that includes **GTFS Fares v2**. Data is built from open sources: OpenStreetMap, Wikipedia and Government of India circulars and press releases. It does not scrape NTES or IRCTC and does not use any private or unofficial APIs. A few fares were read manually from the official fare enquiry by a person (see Fares).
